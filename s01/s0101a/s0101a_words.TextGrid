@@ -1,0 +1,4882 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0.0
+xmax = 623.108043
+tiers? <exists>
+size = 1
+item []:
+    item [1]:
+        class = "IntervalTier"
+        name = "words"
+        xmin = 0.0
+        xmax = 623.108043
+        intervals: size = 1217
+        intervals [1]:
+            xmin = 0.0
+            xmax = 0.102385
+            text = "{B_TRANS}"
+        intervals [2]:
+            xmin = 0.102385
+            xmax = 4.275744
+            text = "<SIL>"
+        intervals [3]:
+            xmin = 4.275744
+            xmax = 8.513518
+            text = "<NOISE>"
+        intervals [4]:
+            xmin = 8.513518
+            xmax = 32.216575
+            text = "<IVER>"
+        intervals [5]:
+            xmin = 32.216575
+            xmax = 32.622045
+            text = "okay"
+        intervals [6]:
+            xmin = 32.622045
+            xmax = 37.129002
+            text = "<IVER>"
+        intervals [7]:
+            xmin = 37.129002
+            xmax = 38.123014
+            text = "<VOCNOISE>"
+        intervals [8]:
+            xmin = 38.123014
+            xmax = 44.617996
+            text = "<IVER>"
+        intervals [9]:
+            xmin = 44.617996
+            xmax = 44.946848
+            text = "um"
+        intervals [10]:
+            xmin = 44.946848
+            xmax = 45.355708
+            text = "<SIL>"
+        intervals [11]:
+            xmin = 45.355708
+            xmax = 45.501487
+            text = "i'm"
+        intervals [12]:
+            xmin = 45.501487
+            xmax = 46.266905
+            text = "<EXCLUDE-name>"
+        intervals [13]:
+            xmin = 46.266905
+            xmax = 46.423155
+            text = "<VOCNOISE>"
+        intervals [14]:
+            xmin = 46.423155
+            xmax = 46.616192
+            text = "<SIL>"
+        intervals [15]:
+            xmin = 46.616192
+            xmax = 47.307796
+            text = "<EXT-I've>"
+        intervals [16]:
+            xmin = 47.307796
+            xmax = 47.530873
+            text = "lived"
+        intervals [17]:
+            xmin = 47.530873
+            xmax = 47.658958
+            text = "in"
+        intervals [18]:
+            xmin = 47.658958
+            xmax = 48.144502
+            text = "columbus"
+        intervals [19]:
+            xmin = 48.144502
+            xmax = 48.311979
+            text = "my"
+        intervals [20]:
+            xmin = 48.311979
+            xmax = 48.737113
+            text = "entire"
+        intervals [21]:
+            xmin = 48.737113
+            xmax = 49.021891
+            text = "life"
+        intervals [22]:
+            xmin = 49.021891
+            xmax = 49.287684
+            text = "thirty"
+        intervals [23]:
+            xmin = 49.287684
+            xmax = 49.506014
+            text = "four"
+        intervals [24]:
+            xmin = 49.506014
+            xmax = 50.171175
+            text = "years"
+        intervals [25]:
+            xmin = 50.171175
+            xmax = 50.239658
+            text = "<VOCNOISE>"
+        intervals [26]:
+            xmin = 50.239658
+            xmax = 50.556982
+            text = "um"
+        intervals [27]:
+            xmin = 50.556982
+            xmax = 50.764464
+            text = "born"
+        intervals [28]:
+            xmin = 50.764464
+            xmax = 50.899394
+            text = "and"
+        intervals [29]:
+            xmin = 50.899394
+            xmax = 51.171968
+            text = "raised"
+        intervals [30]:
+            xmin = 51.171968
+            xmax = 51.237738
+            text = "on"
+        intervals [31]:
+            xmin = 51.237738
+            xmax = 51.309697
+            text = "the"
+        intervals [32]:
+            xmin = 51.309697
+            xmax = 51.503531
+            text = "west"
+        intervals [33]:
+            xmin = 51.503531
+            xmax = 51.689214
+            text = "side"
+        intervals [34]:
+            xmin = 51.689214
+            xmax = 51.800884
+            text = "of"
+        intervals [35]:
+            xmin = 51.800884
+            xmax = 52.473163
+            text = "columbus"
+        intervals [36]:
+            xmin = 52.473163
+            xmax = 53.265089
+            text = "<VOCNOISE>"
+        intervals [37]:
+            xmin = 53.265089
+            xmax = 53.707174
+            text = "um"
+        intervals [38]:
+            xmin = 53.707174
+            xmax = 55.424049
+            text = "<SIL>"
+        intervals [39]:
+            xmin = 55.424049
+            xmax = 56.341985
+            text = "<IVER>"
+        intervals [40]:
+            xmin = 56.341985
+            xmax = 56.598353
+            text = "<SIL>"
+        intervals [41]:
+            xmin = 56.598353
+            xmax = 56.898726
+            text = "um"
+        intervals [42]:
+            xmin = 56.898726
+            xmax = 57.171978
+            text = "i'm"
+        intervals [43]:
+            xmin = 57.171978
+            xmax = 57.482522
+            text = "a"
+        intervals [44]:
+            xmin = 57.482522
+            xmax = 57.890248
+            text = "um"
+        intervals [45]:
+            xmin = 57.890248
+            xmax = 58.363304
+            text = "<VOCNOISE>"
+        intervals [46]:
+            xmin = 58.363304
+            xmax = 59.79872
+            text = "<SIL>"
+        intervals [47]:
+            xmin = 59.79872
+            xmax = 59.938397
+            text = "it's"
+        intervals [48]:
+            xmin = 59.938397
+            xmax = 60.118078
+            text = "kind"
+        intervals [49]:
+            xmin = 60.118078
+            xmax = 60.212326
+            text = "of"
+        intervals [50]:
+            xmin = 60.212326
+            xmax = 60.318101
+            text = "a"
+        intervals [51]:
+            xmin = 60.318101
+            xmax = 60.585251
+            text = "unique"
+        intervals [52]:
+            xmin = 60.585251
+            xmax = 61.142603
+            text = "position"
+        intervals [53]:
+            xmin = 61.142603
+            xmax = 61.299525
+            text = "<HES-I>"
+        intervals [54]:
+            xmin = 61.299525
+            xmax = 61.444179
+            text = "i"
+        intervals [55]:
+            xmin = 61.444179
+            xmax = 61.676901
+            text = "guess"
+        intervals [56]:
+            xmin = 61.676901
+            xmax = 61.864041
+            text = "i'm"
+        intervals [57]:
+            xmin = 61.864041
+            xmax = 61.982332
+            text = "a"
+        intervals [58]:
+            xmin = 61.982332
+            xmax = 62.302058
+            text = "um"
+        intervals [59]:
+            xmin = 62.302058
+            xmax = 62.518464
+            text = "<SIL>"
+        intervals [60]:
+            xmin = 62.518464
+            xmax = 62.779446
+            text = "my"
+        intervals [61]:
+            xmin = 62.779446
+            xmax = 63.01875
+            text = "<VOCNOISE>"
+        intervals [62]:
+            xmin = 63.01875
+            xmax = 63.292002
+            text = "job"
+        intervals [63]:
+            xmin = 63.292002
+            xmax = 63.530028
+            text = "title"
+        intervals [64]:
+            xmin = 63.530028
+            xmax = 63.609188
+            text = "is"
+        intervals [65]:
+            xmin = 63.609188
+            xmax = 63.669188
+            text = "a"
+        intervals [66]:
+            xmin = 63.669188
+            xmax = 64.019188
+            text = "senior"
+        intervals [67]:
+            xmin = 64.019188
+            xmax = 64.551129
+            text = "research"
+        intervals [68]:
+            xmin = 64.551129
+            xmax = 65.178319
+            text = "associate"
+        intervals [69]:
+            xmin = 65.178319
+            xmax = 65.298333
+            text = "<SIL>"
+        intervals [70]:
+            xmin = 65.298333
+            xmax = 65.606843
+            text = "um"
+        intervals [71]:
+            xmin = 65.606843
+            xmax = 66.096391
+            text = "<VOCNOISE>"
+        intervals [72]:
+            xmin = 66.096391
+            xmax = 66.445583
+            text = "<SIL>"
+        intervals [73]:
+            xmin = 66.445583
+            xmax = 66.670016
+            text = "i"
+        intervals [74]:
+            xmin = 66.670016
+            xmax = 67.053789
+            text = "received"
+        intervals [75]:
+            xmin = 67.053789
+            xmax = 67.409762
+            text = "my"
+        intervals [76]:
+            xmin = 67.409762
+            xmax = 67.754208
+            text = "um"
+        intervals [77]:
+            xmin = 67.754208
+            xmax = 68.211888
+            text = "bachelors"
+        intervals [78]:
+            xmin = 68.211888
+            xmax = 68.683806
+            text = "masters"
+        intervals [79]:
+            xmin = 68.683806
+            xmax = 68.843824
+            text = "p"
+        intervals [80]:
+            xmin = 68.843824
+            xmax = 69.018082
+            text = "h"
+        intervals [81]:
+            xmin = 69.018082
+            xmax = 69.137979
+            text = "d"
+        intervals [82]:
+            xmin = 69.137979
+            xmax = 69.210835
+            text = "and"
+        intervals [83]:
+            xmin = 69.210835
+            xmax = 69.354062
+            text = "nurse"
+        intervals [84]:
+            xmin = 69.354062
+            xmax = 69.894114
+            text = "practitioner"
+        intervals [85]:
+            xmin = 69.894114
+            xmax = 70.094137
+            text = "all"
+        intervals [86]:
+            xmin = 70.094137
+            xmax = 70.28738
+            text = "from"
+        intervals [87]:
+            xmin = 70.28738
+            xmax = 70.51249
+            text = "here"
+        intervals [88]:
+            xmin = 70.51249
+            xmax = 70.698952
+            text = "from"
+        intervals [89]:
+            xmin = 70.698952
+            xmax = 70.843376
+            text = "o"
+        intervals [90]:
+            xmin = 70.843376
+            xmax = 71.105779
+            text = "s"
+        intervals [91]:
+            xmin = 71.105779
+            xmax = 71.387845
+            text = "u"
+        intervals [92]:
+            xmin = 71.387845
+            xmax = 71.944519
+            text = "<VOCNOISE>"
+        intervals [93]:
+            xmin = 71.944519
+            xmax = 72.467
+            text = "and"
+        intervals [94]:
+            xmin = 72.467
+            xmax = 72.8036
+            text = "i'm"
+        intervals [95]:
+            xmin = 72.8036
+            xmax = 73.087701
+            text = "working"
+        intervals [96]:
+            xmin = 73.087701
+            xmax = 73.289758
+            text = "down"
+        intervals [97]:
+            xmin = 73.289758
+            xmax = 73.396211
+            text = "at"
+        intervals [98]:
+            xmin = 73.396211
+            xmax = 73.612507
+            text = "dodd"
+        intervals [99]:
+            xmin = 73.612507
+            xmax = 74.007
+            text = "hall"
+        intervals [100]:
+            xmin = 74.007
+            xmax = 74.171215
+            text = "in"
+        intervals [101]:
+            xmin = 74.171215
+            xmax = 74.239019
+            text = "a"
+        intervals [102]:
+            xmin = 74.239019
+            xmax = 74.601095
+            text = "research"
+        intervals [103]:
+            xmin = 74.601095
+            xmax = 75.210563
+            text = "position"
+        intervals [104]:
+            xmin = 75.210563
+            xmax = 75.369318
+            text = "i'm"
+        intervals [105]:
+            xmin = 75.369318
+            xmax = 75.654775
+            text = "also"
+        intervals [106]:
+            xmin = 75.654775
+            xmax = 75.69817
+            text = "a"
+        intervals [107]:
+            xmin = 75.69817
+            xmax = 75.907685
+            text = "nurse"
+        intervals [108]:
+            xmin = 75.907685
+            xmax = 76.568778
+            text = "practitioner"
+        intervals [109]:
+            xmin = 76.568778
+            xmax = 76.822366
+            text = "down"
+        intervals [110]:
+            xmin = 76.822366
+            xmax = 77.107823
+            text = "there"
+        intervals [111]:
+            xmin = 77.107823
+            xmax = 77.37565
+            text = "that"
+        intervals [112]:
+            xmin = 77.37565
+            xmax = 77.427859
+            text = "<SIL>"
+        intervals [113]:
+            xmin = 77.427859
+            xmax = 77.709248
+            text = "um"
+        intervals [114]:
+            xmin = 77.709248
+            xmax = 77.824515
+            text = "<SIL>"
+        intervals [115]:
+            xmin = 77.824515
+            xmax = 77.99606
+            text = "sees"
+        intervals [116]:
+            xmin = 77.99606
+            xmax = 78.465266
+            text = "patients"
+        intervals [117]:
+            xmin = 78.465266
+            xmax = 78.573075
+            text = "in"
+        intervals [118]:
+            xmin = 78.573075
+            xmax = 78.920912
+            text = "follow"
+        intervals [119]:
+            xmin = 78.920912
+            xmax = 79.211115
+            text = "up"
+        intervals [120]:
+            xmin = 79.211115
+            xmax = 79.301973
+            text = "and"
+        intervals [121]:
+            xmin = 79.301973
+            xmax = 79.438937
+            text = "in"
+        intervals [122]:
+            xmin = 79.438937
+            xmax = 79.769562
+            text = "clinic"
+        intervals [123]:
+            xmin = 79.769562
+            xmax = 80.571707
+            text = "<VOCNOISE>"
+        intervals [124]:
+            xmin = 80.571707
+            xmax = 80.792312
+            text = "um"
+        intervals [125]:
+            xmin = 80.792312
+            xmax = 80.9008
+            text = "they"
+        intervals [126]:
+            xmin = 80.9008
+            xmax = 81.062174
+            text = "sort"
+        intervals [127]:
+            xmin = 81.062174
+            xmax = 81.14693
+            text = "of"
+        intervals [128]:
+            xmin = 81.14693
+            xmax = 81.473069
+            text = "created"
+        intervals [129]:
+            xmin = 81.473069
+            xmax = 81.532737
+            text = "the"
+        intervals [130]:
+            xmin = 81.532737
+            xmax = 82.008723
+            text = "position"
+        intervals [131]:
+            xmin = 82.008723
+            xmax = 82.206712
+            text = "for"
+        intervals [132]:
+            xmin = 82.206712
+            xmax = 82.475218
+            text = "me"
+        intervals [133]:
+            xmin = 82.475218
+            xmax = 82.85899
+            text = "<VOCNOISE>"
+        intervals [134]:
+            xmin = 82.85899
+            xmax = 83.07054
+            text = "about"
+        intervals [135]:
+            xmin = 83.07054
+            xmax = 83.120715
+            text = "a"
+        intervals [136]:
+            xmin = 83.120715
+            xmax = 83.269207
+            text = "year"
+        intervals [137]:
+            xmin = 83.269207
+            xmax = 83.493639
+            text = "ago"
+        intervals [138]:
+            xmin = 83.493639
+            xmax = 83.781808
+            text = "after"
+        intervals [139]:
+            xmin = 83.781808
+            xmax = 83.819101
+            text = "i"
+        intervals [140]:
+            xmin = 83.819101
+            xmax = 83.934368
+            text = "had"
+        intervals [141]:
+            xmin = 83.934368
+            xmax = 84.061375
+            text = "my"
+        intervals [142]:
+            xmin = 84.061375
+            xmax = 84.257117
+            text = "little"
+        intervals [143]:
+            xmin = 84.257117
+            xmax = 84.512061
+            text = "boy"
+        intervals [144]:
+            xmin = 84.512061
+            xmax = 90.45715
+            text = "<IVER>"
+        intervals [145]:
+            xmin = 90.45715
+            xmax = 90.797528
+            text = "um"
+        intervals [146]:
+            xmin = 90.797528
+            xmax = 90.89042
+            text = "<VOCNOISE>"
+        intervals [147]:
+            xmin = 90.89042
+            xmax = 91.127735
+            text = "working"
+        intervals [148]:
+            xmin = 91.127735
+            xmax = 91.292437
+            text = "on"
+        intervals [149]:
+            xmin = 91.292437
+            xmax = 91.482437
+            text = "three"
+        intervals [150]:
+            xmin = 91.482437
+            xmax = 92.07903
+            text = "different"
+        intervals [151]:
+            xmin = 92.07903
+            xmax = 92.238371
+            text = "<SIL>"
+        intervals [152]:
+            xmin = 92.238371
+            xmax = 92.640451
+            text = "um"
+        intervals [153]:
+            xmin = 92.640451
+            xmax = 92.721816
+            text = "<SIL>"
+        intervals [154]:
+            xmin = 92.721816
+            xmax = 93.060838
+            text = "research"
+        intervals [155]:
+            xmin = 93.060838
+            xmax = 93.572437
+            text = "projects"
+        intervals [156]:
+            xmin = 93.572437
+            xmax = 93.676502
+            text = "with"
+        intervals [157]:
+            xmin = 93.676502
+            xmax = 93.804652
+            text = "three"
+        intervals [158]:
+            xmin = 93.804652
+            xmax = 94.102437
+            text = "different"
+        intervals [159]:
+            xmin = 94.102437
+            xmax = 94.806123
+            text = "physicians"
+        intervals [160]:
+            xmin = 94.806123
+            xmax = 95.130228
+            text = "<VOCNOISE>"
+        intervals [161]:
+            xmin = 95.130228
+            xmax = 95.370933
+            text = "two"
+        intervals [162]:
+            xmin = 95.370933
+            xmax = 95.466537
+            text = "are"
+        intervals [163]:
+            xmin = 95.466537
+            xmax = 95.551971
+            text = "<CUTOFF-l=?>"
+        intervals [164]:
+            xmin = 95.551971
+            xmax = 95.986597
+            text = "<SIL>"
+        intervals [165]:
+            xmin = 95.986597
+            xmax = 96.372404
+            text = "um"
+        intervals [166]:
+            xmin = 96.372404
+            xmax = 96.759567
+            text = "<SIL>"
+        intervals [167]:
+            xmin = 96.759567
+            xmax = 97.262676
+            text = "specific"
+        intervals [168]:
+            xmin = 97.262676
+            xmax = 97.388114
+            text = "to"
+        intervals [169]:
+            xmin = 97.388114
+            xmax = 97.468813
+            text = "the"
+        intervals [170]:
+            xmin = 97.468813
+            xmax = 97.876305
+            text = "traumatic"
+        intervals [171]:
+            xmin = 97.876305
+            xmax = 98.065479
+            text = "brain"
+        intervals [172]:
+            xmin = 98.065479
+            xmax = 98.339409
+            text = "injury"
+        intervals [173]:
+            xmin = 98.339409
+            xmax = 98.929985
+            text = "service"
+        intervals [174]:
+            xmin = 98.929985
+            xmax = 99.170691
+            text = "looking"
+        intervals [175]:
+            xmin = 99.170691
+            xmax = 99.258813
+            text = "at"
+        intervals [176]:
+            xmin = 99.258813
+            xmax = 99.419533
+            text = "long"
+        intervals [177]:
+            xmin = 99.419533
+            xmax = 99.611419
+            text = "term"
+        intervals [178]:
+            xmin = 99.611419
+            xmax = 100.068421
+            text = "outcomes"
+        intervals [179]:
+            xmin = 100.068421
+            xmax = 100.149786
+            text = "in"
+        intervals [180]:
+            xmin = 100.149786
+            xmax = 100.39456
+            text = "people"
+        intervals [181]:
+            xmin = 100.39456
+            xmax = 100.490164
+            text = "that"
+        intervals [182]:
+            xmin = 100.490164
+            xmax = 100.618315
+            text = "have"
+        intervals [183]:
+            xmin = 100.618315
+            xmax = 101.095937
+            text = "sustained"
+        intervals [184]:
+            xmin = 101.095937
+            xmax = 101.395937
+            text = "traumatic"
+        intervals [185]:
+            xmin = 101.395937
+            xmax = 101.613683
+            text = "brain"
+        intervals [186]:
+            xmin = 101.613683
+            xmax = 102.131708
+            text = "injuries"
+        intervals [187]:
+            xmin = 102.131708
+            xmax = 102.649056
+            text = "<VOCNOISE>"
+        intervals [188]:
+            xmin = 102.649056
+            xmax = 102.732455
+            text = "the"
+        intervals [189]:
+            xmin = 102.732455
+            xmax = 102.889761
+            text = "other"
+        intervals [190]:
+            xmin = 102.889761
+            xmax = 103.014521
+            text = "one"
+        intervals [191]:
+            xmin = 103.014521
+            xmax = 103.134264
+            text = "is"
+        intervals [192]:
+            xmin = 103.134264
+            xmax = 103.195117
+            text = "a"
+        intervals [193]:
+            xmin = 103.195117
+            xmax = 103.415245
+            text = "drug"
+        intervals [194]:
+            xmin = 103.415245
+            xmax = 103.850062
+            text = "study"
+        intervals [195]:
+            xmin = 103.850062
+            xmax = 104.167196
+            text = "<VOCNOISE>"
+        intervals [196]:
+            xmin = 104.167196
+            xmax = 104.439092
+            text = "um"
+        intervals [197]:
+            xmin = 104.439092
+            xmax = 104.679119
+            text = "looking"
+        intervals [198]:
+            xmin = 104.679119
+            xmax = 104.769977
+            text = "at"
+        intervals [199]:
+            xmin = 104.769977
+            xmax = 105.117135
+            text = "control"
+        intervals [200]:
+            xmin = 105.117135
+            xmax = 105.220062
+            text = "of"
+        intervals [201]:
+            xmin = 105.220062
+            xmax = 106.008763
+            text = "agitation"
+        intervals [202]:
+            xmin = 106.008763
+            xmax = 106.562047
+            text = "<VOCNOISE>"
+        intervals [203]:
+            xmin = 106.562047
+            xmax = 106.64748
+            text = "and"
+        intervals [204]:
+            xmin = 106.64748
+            xmax = 106.736982
+            text = "the"
+        intervals [205]:
+            xmin = 106.736982
+            xmax = 106.888864
+            text = "other"
+        intervals [206]:
+            xmin = 106.888864
+            xmax = 107.046848
+            text = "one"
+        intervals [207]:
+            xmin = 107.046848
+            xmax = 107.26111
+            text = "is"
+        intervals [208]:
+            xmin = 107.26111
+            xmax = 107.419772
+            text = "a"
+        intervals [209]:
+            xmin = 107.419772
+            xmax = 107.660062
+            text = "um"
+        intervals [210]:
+            xmin = 107.660062
+            xmax = 108.032046
+            text = "spinal"
+        intervals [211]:
+            xmin = 108.032046
+            xmax = 108.19681
+            text = "cord"
+        intervals [212]:
+            xmin = 108.19681
+            xmax = 108.63008
+            text = "injury"
+        intervals [213]:
+            xmin = 108.63008
+            xmax = 109.319651
+            text = "<VOCNOISE>"
+        intervals [214]:
+            xmin = 109.319651
+            xmax = 109.719019
+            text = "research"
+        intervals [215]:
+            xmin = 109.719019
+            xmax = 110.163138
+            text = "study"
+        intervals [216]:
+            xmin = 110.163138
+            xmax = 113.951368
+            text = "<IVER>"
+        intervals [217]:
+            xmin = 113.951368
+            xmax = 114.308698
+            text = "it's"
+        intervals [218]:
+            xmin = 114.308698
+            xmax = 115.015219
+            text = "<EXT-a>"
+        intervals [219]:
+            xmin = 115.015219
+            xmax = 115.256603
+            text = "<VOCNOISE>"
+        intervals [220]:
+            xmin = 115.256603
+            xmax = 115.596938
+            text = "no"
+        intervals [221]:
+            xmin = 115.596938
+            xmax = 115.818701
+            text = "it's"
+        intervals [222]:
+            xmin = 115.818701
+            xmax = 116.026183
+            text = "a"
+        intervals [223]:
+            xmin = 116.026183
+            xmax = 116.296938
+            text = "uh"
+        intervals [224]:
+            xmin = 116.296938
+            xmax = 116.733382
+            text = "<VOCNOISE>"
+        intervals [225]:
+            xmin = 116.733382
+            xmax = 117.137496
+            text = "clinical"
+        intervals [226]:
+            xmin = 117.137496
+            xmax = 117.570766
+            text = "study"
+        intervals [227]:
+            xmin = 117.570766
+            xmax = 117.81215
+            text = "where"
+        intervals [228]:
+            xmin = 117.81215
+            xmax = 117.945725
+            text = "we're"
+        intervals [229]:
+            xmin = 117.945725
+            xmax = 118.345771
+            text = "seeing"
+        intervals [230]:
+            xmin = 118.345771
+            xmax = 118.843455
+            text = "how"
+        intervals [231]:
+            xmin = 118.843455
+            xmax = 119.414368
+            text = "treadmill"
+        intervals [232]:
+            xmin = 119.414368
+            xmax = 119.991383
+            text = "training"
+        intervals [233]:
+            xmin = 119.991383
+            xmax = 120.330405
+            text = "<VOCNOISE>"
+        intervals [234]:
+            xmin = 120.330405
+            xmax = 120.672793
+            text = "effects"
+        intervals [235]:
+            xmin = 120.672793
+            xmax = 121.161687
+            text = "ambulation"
+        intervals [236]:
+            xmin = 121.161687
+            xmax = 121.245813
+            text = "in"
+        intervals [237]:
+            xmin = 121.245813
+            xmax = 121.453245
+            text = "people"
+        intervals [238]:
+            xmin = 121.453245
+            xmax = 121.525813
+            text = "with"
+        intervals [239]:
+            xmin = 121.525813
+            xmax = 121.784809
+            text = "spinal"
+        intervals [240]:
+            xmin = 121.784809
+            xmax = 121.935335
+            text = "cord"
+        intervals [241]:
+            xmin = 121.935335
+            xmax = 122.302834
+            text = "injury"
+        intervals [242]:
+            xmin = 122.302834
+            xmax = 123.748424
+            text = "<IVER>"
+        intervals [243]:
+            xmin = 123.748424
+            xmax = 123.901662
+            text = "so"
+        intervals [244]:
+            xmin = 123.901662
+            xmax = 124.010827
+            text = "they're"
+        intervals [245]:
+            xmin = 124.010827
+            xmax = 124.198645
+            text = "kind"
+        intervals [246]:
+            xmin = 124.198645
+            xmax = 124.240684
+            text = "of"
+        intervals [247]:
+            xmin = 124.240684
+            xmax = 124.475187
+            text = "spread"
+        intervals [248]:
+            xmin = 124.475187
+            xmax = 124.566823
+            text = "out"
+        intervals [249]:
+            xmin = 124.566823
+            xmax = 124.801426
+            text = "twenty"
+        intervals [250]:
+            xmin = 124.801426
+            xmax = 124.983259
+            text = "five"
+        intervals [251]:
+            xmin = 124.983259
+            xmax = 125.194319
+            text = "twenty"
+        intervals [252]:
+            xmin = 125.194319
+            xmax = 125.400984
+            text = "five"
+        intervals [253]:
+            xmin = 125.400984
+            xmax = 125.60084
+            text = "ten"
+        intervals [254]:
+            xmin = 125.60084
+            xmax = 125.9541
+            text = "percent"
+        intervals [255]:
+            xmin = 125.9541
+            xmax = 126.100241
+            text = "that's"
+        intervals [256]:
+            xmin = 126.100241
+            xmax = 126.268035
+            text = "kind"
+        intervals [257]:
+            xmin = 126.268035
+            xmax = 126.362283
+            text = "of"
+        intervals [258]:
+            xmin = 126.362283
+            xmax = 126.485187
+            text = "how"
+        intervals [259]:
+            xmin = 126.485187
+            xmax = 126.641637
+            text = "it's"
+        intervals [260]:
+            xmin = 126.641637
+            xmax = 127.013205
+            text = "divided"
+        intervals [261]:
+            xmin = 127.013205
+            xmax = 127.328495
+            text = "out"
+        intervals [262]:
+            xmin = 127.328495
+            xmax = 127.519704
+            text = "<VOCNOISE>"
+        intervals [263]:
+            xmin = 127.519704
+            xmax = 127.83635
+            text = "between"
+        intervals [264]:
+            xmin = 127.83635
+            xmax = 127.900764
+            text = "the"
+        intervals [265]:
+            xmin = 127.900764
+            xmax = 128.541516
+            text = "projects"
+        intervals [266]:
+            xmin = 128.541516
+            xmax = 134.866308
+            text = "<IVER>"
+        intervals [267]:
+            xmin = 134.866308
+            xmax = 135.076502
+            text = "um-hum"
+        intervals [268]:
+            xmin = 135.076502
+            xmax = 141.945086
+            text = "<IVER>"
+        intervals [269]:
+            xmin = 141.945086
+            xmax = 142.288176
+            text = "um"
+        intervals [270]:
+            xmin = 142.288176
+            xmax = 144.551487
+            text = "<IVER>"
+        intervals [271]:
+            xmin = 144.551487
+            xmax = 144.614545
+            text = "a"
+        intervals [272]:
+            xmin = 144.614545
+            xmax = 144.788124
+            text = "nurse"
+        intervals [273]:
+            xmin = 144.788124
+            xmax = 145.438368
+            text = "practitioner"
+        intervals [274]:
+            xmin = 145.438368
+            xmax = 145.946223
+            text = "has"
+        intervals [275]:
+            xmin = 145.946223
+            xmax = 146.361186
+            text = "more"
+        intervals [276]:
+            xmin = 146.361186
+            xmax = 147.174838
+            text = "authority"
+        intervals [277]:
+            xmin = 147.174838
+            xmax = 147.253491
+            text = "i"
+        intervals [278]:
+            xmin = 147.253491
+            xmax = 147.658283
+            text = "guess"
+        intervals [279]:
+            xmin = 147.658283
+            xmax = 148.115285
+            text = "to"
+        intervals [280]:
+            xmin = 148.115285
+            xmax = 148.791973
+            text = "diagnose"
+        intervals [281]:
+            xmin = 148.791973
+            xmax = 148.922835
+            text = "and"
+        intervals [282]:
+            xmin = 148.922835
+            xmax = 149.100483
+            text = "see"
+        intervals [283]:
+            xmin = 149.100483
+            xmax = 149.817175
+            text = "patients"
+        intervals [284]:
+            xmin = 149.817175
+            xmax = 149.875487
+            text = "<SIL>"
+        intervals [285]:
+            xmin = 149.875487
+            xmax = 150.11875
+            text = "um"
+        intervals [286]:
+            xmin = 150.11875
+            xmax = 150.158909
+            text = "the"
+        intervals [287]:
+            xmin = 150.158909
+            xmax = 150.369781
+            text = "state"
+        intervals [288]:
+            xmin = 150.369781
+            xmax = 150.45657
+            text = "of"
+        intervals [289]:
+            xmin = 150.45657
+            xmax = 150.839665
+            text = "ohio"
+        intervals [290]:
+            xmin = 150.839665
+            xmax = 151.17875
+            text = "is"
+        intervals [291]:
+            xmin = 151.17875
+            xmax = 151.595006
+            text = "<VOCNOISE>"
+        intervals [292]:
+            xmin = 151.595006
+            xmax = 151.65942
+            text = "i"
+        intervals [293]:
+            xmin = 151.65942
+            xmax = 151.837746
+            text = "think"
+        intervals [294]:
+            xmin = 151.837746
+            xmax = 151.90894
+            text = "the"
+        intervals [295]:
+            xmin = 151.90894
+            xmax = 152.117
+            text = "only"
+        intervals [296]:
+            xmin = 152.117
+            xmax = 152.458156
+            text = "state"
+        intervals [297]:
+            xmin = 152.458156
+            xmax = 152.635125
+            text = "that"
+        intervals [298]:
+            xmin = 152.635125
+            xmax = 152.907
+            text = "has"
+        intervals [299]:
+            xmin = 152.907
+            xmax = 152.951772
+            text = "a"
+        intervals [300]:
+            xmin = 152.951772
+            xmax = 153.442675
+            text = "given"
+        intervals [301]:
+            xmin = 153.442675
+            xmax = 153.882726
+            text = "<VOCNOISE>"
+        intervals [302]:
+            xmin = 153.882726
+            xmax = 154.225138
+            text = "um"
+        intervals [303]:
+            xmin = 154.225138
+            xmax = 154.392615
+            text = "<SIL>"
+        intervals [304]:
+            xmin = 154.392615
+            xmax = 154.592638
+            text = "nurse"
+        intervals [305]:
+            xmin = 154.592638
+            xmax = 155.405016
+            text = "practitioners"
+        intervals [306]:
+            xmin = 155.405016
+            xmax = 155.952312
+            text = "prescriptive"
+        intervals [307]:
+            xmin = 155.952312
+            xmax = 156.346059
+            text = "authority"
+        intervals [308]:
+            xmin = 156.346059
+            xmax = 156.502009
+            text = "where"
+        intervals [309]:
+            xmin = 156.502009
+            xmax = 156.584052
+            text = "we"
+        intervals [310]:
+            xmin = 156.584052
+            xmax = 156.737375
+            text = "can"
+        intervals [311]:
+            xmin = 156.737375
+            xmax = 156.870865
+            text = "write"
+        intervals [312]:
+            xmin = 156.870865
+            xmax = 156.975962
+            text = "our"
+        intervals [313]:
+            xmin = 156.975962
+            xmax = 157.077375
+            text = "own"
+        intervals [314]:
+            xmin = 157.077375
+            xmax = 157.774697
+            text = "prescriptions"
+        intervals [315]:
+            xmin = 157.774697
+            xmax = 158.305707
+            text = "<VOCNOISE>"
+        intervals [316]:
+            xmin = 158.305707
+            xmax = 158.655476
+            text = "so"
+        intervals [317]:
+            xmin = 158.655476
+            xmax = 158.755088
+            text = "we"
+        intervals [318]:
+            xmin = 158.755088
+            xmax = 158.96263
+            text = "can"
+        intervals [319]:
+            xmin = 158.96263
+            xmax = 159.161297
+            text = "see"
+        intervals [320]:
+            xmin = 159.161297
+            xmax = 159.639996
+            text = "patients"
+        intervals [321]:
+            xmin = 159.639996
+            xmax = 159.781029
+            text = "do"
+        intervals [322]:
+            xmin = 159.781029
+            xmax = 159.866463
+            text = "the"
+        intervals [323]:
+            xmin = 159.866463
+            xmax = 160.584511
+            text = "physicals"
+        intervals [324]:
+            xmin = 160.584511
+            xmax = 161.310696
+            text = "<VOCNOISE>"
+        intervals [325]:
+            xmin = 161.310696
+            xmax = 161.442236
+            text = "we"
+        intervals [326]:
+            xmin = 161.442236
+            xmax = 161.917545
+            text = "can"
+        intervals [327]:
+            xmin = 161.917545
+            xmax = 162.049086
+            text = "<HES-uh>"
+        intervals [328]:
+            xmin = 162.049086
+            xmax = 162.598979
+            text = "suggest"
+        intervals [329]:
+            xmin = 162.598979
+            xmax = 163.411954
+            text = "medications"
+        intervals [330]:
+            xmin = 163.411954
+            xmax = 163.517729
+            text = "i"
+        intervals [331]:
+            xmin = 163.517729
+            xmax = 163.710293
+            text = "guess"
+        intervals [332]:
+            xmin = 163.710293
+            xmax = 163.883194
+            text = "per"
+        intervals [333]:
+            xmin = 163.883194
+            xmax = 164.085251
+            text = "se"
+        intervals [334]:
+            xmin = 164.085251
+            xmax = 164.226284
+            text = "but"
+        intervals [335]:
+            xmin = 164.226284
+            xmax = 164.384269
+            text = "then"
+        intervals [336]:
+            xmin = 164.384269
+            xmax = 164.455463
+            text = "the"
+        intervals [337]:
+            xmin = 164.455463
+            xmax = 164.848051
+            text = "physician"
+        intervals [338]:
+            xmin = 164.848051
+            xmax = 165.074517
+            text = "has"
+        intervals [339]:
+            xmin = 165.074517
+            xmax = 165.136897
+            text = "to"
+        intervals [340]:
+            xmin = 165.136897
+            xmax = 165.343701
+            text = "come"
+        intervals [341]:
+            xmin = 165.343701
+            xmax = 165.470375
+            text = "in"
+        intervals [342]:
+            xmin = 165.470375
+            xmax = 165.915292
+            text = "confirm"
+        intervals [343]:
+            xmin = 165.915292
+            xmax = 166.031915
+            text = "our"
+        intervals [344]:
+            xmin = 166.031915
+            xmax = 166.518073
+            text = "findings"
+        intervals [345]:
+            xmin = 166.518073
+            xmax = 166.606218
+            text = "and"
+        intervals [346]:
+            xmin = 166.606218
+            xmax = 166.729622
+            text = "then"
+        intervals [347]:
+            xmin = 166.729622
+            xmax = 166.853026
+            text = "he"
+        intervals [348]:
+            xmin = 166.853026
+            xmax = 167.185946
+            text = "actually"
+        intervals [349]:
+            xmin = 167.185946
+            xmax = 167.463266
+            text = "writes"
+        intervals [350]:
+            xmin = 167.463266
+            xmax = 167.545987
+            text = "the"
+        intervals [351]:
+            xmin = 167.545987
+            xmax = 168.275562
+            text = "prescriptions"
+        intervals [352]:
+            xmin = 168.275562
+            xmax = 175.951018
+            text = "<IVER>"
+        intervals [353]:
+            xmin = 175.951018
+            xmax = 176.374118
+            text = "yes"
+        intervals [354]:
+            xmin = 176.374118
+            xmax = 176.705681
+            text = "<VOCNOISE>"
+        intervals [355]:
+            xmin = 176.705681
+            xmax = 176.780944
+            text = "and"
+        intervals [356]:
+            xmin = 176.780944
+            xmax = 176.976899
+            text = "that's"
+        intervals [357]:
+            xmin = 176.976899
+            xmax = 177.0535
+            text = "what"
+        intervals [358]:
+            xmin = 177.0535
+            xmax = 177.128781
+            text = "i"
+        intervals [359]:
+            xmin = 177.128781
+            xmax = 177.442715
+            text = "like"
+        intervals [360]:
+            xmin = 177.442715
+            xmax = 180.855309
+            text = "<IVER>"
+        intervals [361]:
+            xmin = 180.855309
+            xmax = 181.458768
+            text = "correct"
+        intervals [362]:
+            xmin = 181.458768
+            xmax = 195.227805
+            text = "<IVER>"
+        intervals [363]:
+            xmin = 195.227805
+            xmax = 195.708538
+            text = "exactly"
+        intervals [364]:
+            xmin = 195.708538
+            xmax = 196.318099
+            text = "<IVER>"
+        intervals [365]:
+            xmin = 196.318099
+            xmax = 196.785949
+            text = "exactly"
+        intervals [366]:
+            xmin = 196.785949
+            xmax = 196.995465
+            text = "<IVER>"
+        intervals [367]:
+            xmin = 196.995465
+            xmax = 197.193454
+            text = "but"
+        intervals [368]:
+            xmin = 197.193454
+            xmax = 197.275497
+            text = "<SIL>"
+        intervals [369]:
+            xmin = 197.275497
+            xmax = 197.381272
+            text = "we're"
+        intervals [370]:
+            xmin = 197.381272
+            xmax = 197.661304
+            text = "working"
+        intervals [371]:
+            xmin = 197.661304
+            xmax = 197.735211
+            text = "on"
+        intervals [372]:
+            xmin = 197.735211
+            xmax = 197.856581
+            text = "it"
+        intervals [373]:
+            xmin = 197.856581
+            xmax = 197.984731
+            text = "we've"
+        intervals [374]:
+            xmin = 197.984731
+            xmax = 198.173227
+            text = "gotta"
+        intervals [375]:
+            xmin = 198.173227
+            xmax = 198.414611
+            text = "couple"
+        intervals [376]:
+            xmin = 198.414611
+            xmax = 198.637009
+            text = "house"
+        intervals [377]:
+            xmin = 198.637009
+            xmax = 198.895344
+            text = "bills"
+        intervals [378]:
+            xmin = 198.895344
+            xmax = 199.05265
+            text = "in"
+        intervals [379]:
+            xmin = 199.05265
+            xmax = 199.193005
+            text = "right"
+        intervals [380]:
+            xmin = 199.193005
+            xmax = 199.479139
+            text = "now"
+        intervals [381]:
+            xmin = 199.479139
+            xmax = 199.70086
+            text = "and"
+        intervals [382]:
+            xmin = 199.70086
+            xmax = 200.313811
+            text = "<VOCNOISE>"
+        intervals [383]:
+            xmin = 200.313811
+            xmax = 200.524683
+            text = "see"
+        intervals [384]:
+            xmin = 200.524683
+            xmax = 200.702625
+            text = "how"
+        intervals [385]:
+            xmin = 200.702625
+            xmax = 200.957953
+            text = "things"
+        intervals [386]:
+            xmin = 200.957953
+            xmax = 201.15323
+            text = "go"
+        intervals [387]:
+            xmin = 201.15323
+            xmax = 202.162159
+            text = "<IVER>"
+        intervals [388]:
+            xmin = 202.162159
+            xmax = 202.307938
+            text = "be"
+        intervals [389]:
+            xmin = 202.307938
+            xmax = 202.748667
+            text = "exciting"
+        intervals [390]:
+            xmin = 202.748667
+            xmax = 205.323877
+            text = "<IVER>"
+        intervals [391]:
+            xmin = 205.323877
+            xmax = 205.774098
+            text = "yes"
+        intervals [392]:
+            xmin = 205.774098
+            xmax = 207.016953
+            text = "<IVER>"
+        intervals [393]:
+            xmin = 207.016953
+            xmax = 207.070518
+            text = "i"
+        intervals [394]:
+            xmin = 207.070518
+            xmax = 207.264439
+            text = "love"
+        intervals [395]:
+            xmin = 207.264439
+            xmax = 207.545827
+            text = "ohio"
+        intervals [396]:
+            xmin = 207.545827
+            xmax = 207.913327
+            text = "state"
+        intervals [397]:
+            xmin = 207.913327
+            xmax = 208.181832
+            text = "but"
+        intervals [398]:
+            xmin = 208.181832
+            xmax = 208.297099
+            text = "i"
+        intervals [399]:
+            xmin = 208.297099
+            xmax = 208.458474
+            text = "don't"
+        intervals [400]:
+            xmin = 208.458474
+            xmax = 208.860554
+            text = "<HES-I>"
+        intervals [401]:
+            xmin = 208.860554
+            xmax = 208.998197
+            text = "i"
+        intervals [402]:
+            xmin = 208.998197
+            xmax = 209.234937
+            text = "guess"
+        intervals [403]:
+            xmin = 209.234937
+            xmax = 209.394174
+            text = "from"
+        intervals [404]:
+            xmin = 209.394174
+            xmax = 209.439603
+            text = "a"
+        intervals [405]:
+            xmin = 209.439603
+            xmax = 209.689123
+            text = "career"
+        intervals [406]:
+            xmin = 209.689123
+            xmax = 210.270207
+            text = "perspective"
+        intervals [407]:
+            xmin = 210.270207
+            xmax = 210.374937
+            text = "they"
+        intervals [408]:
+            xmin = 210.374937
+            xmax = 210.564937
+            text = "say"
+        intervals [409]:
+            xmin = 210.564937
+            xmax = 210.721784
+            text = "it's"
+        intervals [410]:
+            xmin = 210.721784
+            xmax = 210.853325
+            text = "not"
+        intervals [411]:
+            xmin = 210.853325
+            xmax = 210.891973
+            text = "a"
+        intervals [412]:
+            xmin = 210.891973
+            xmax = 211.009275
+            text = "good"
+        intervals [413]:
+            xmin = 211.009275
+            xmax = 211.318463
+            text = "idea"
+        intervals [414]:
+            xmin = 211.318463
+            xmax = 211.397794
+            text = "to"
+        intervals [415]:
+            xmin = 211.397794
+            xmax = 211.54832
+            text = "get"
+        intervals [416]:
+            xmin = 211.54832
+            xmax = 211.677148
+            text = "all"
+        intervals [417]:
+            xmin = 211.677148
+            xmax = 211.805298
+            text = "your"
+        intervals [418]:
+            xmin = 211.805298
+            xmax = 212.136862
+            text = "degrees"
+        intervals [419]:
+            xmin = 212.136862
+            xmax = 212.279929
+            text = "from"
+        intervals [420]:
+            xmin = 212.279929
+            xmax = 212.422318
+            text = "one"
+        intervals [421]:
+            xmin = 212.422318
+            xmax = 212.746423
+            text = "place"
+        intervals [422]:
+            xmin = 212.746423
+            xmax = 212.928817
+            text = "but"
+        intervals [423]:
+            xmin = 212.928817
+            xmax = 213.472608
+            text = "<IVER>"
+        intervals [424]:
+            xmin = 213.472608
+            xmax = 213.557363
+            text = "i"
+        intervals [425]:
+            xmin = 213.557363
+            xmax = 213.773437
+            text = "don't"
+        intervals [426]:
+            xmin = 213.773437
+            xmax = 214.086916
+            text = "intend"
+        intervals [427]:
+            xmin = 214.086916
+            xmax = 214.15472
+            text = "to"
+        intervals [428]:
+            xmin = 214.15472
+            xmax = 214.31406
+            text = "ever"
+        intervals [429]:
+            xmin = 214.31406
+            xmax = 214.493064
+            text = "leave"
+        intervals [430]:
+            xmin = 214.493064
+            xmax = 214.657151
+            text = "here"
+        intervals [431]:
+            xmin = 214.657151
+            xmax = 214.937861
+            text = "so"
+        intervals [432]:
+            xmin = 214.937861
+            xmax = 218.326046
+            text = "<IVER>"
+        intervals [433]:
+            xmin = 218.326046
+            xmax = 218.398596
+            text = "i"
+        intervals [434]:
+            xmin = 218.398596
+            xmax = 218.619639
+            text = "love"
+        intervals [435]:
+            xmin = 218.619639
+            xmax = 218.977646
+            text = "<LAUGH-it>"
+        intervals [436]:
+            xmin = 218.977646
+            xmax = 219.29158
+            text = "<LAUGH>"
+        intervals [437]:
+            xmin = 219.29158
+            xmax = 220.61241
+            text = "<IVER>"
+        intervals [438]:
+            xmin = 220.61241
+            xmax = 221.051782
+            text = "yes"
+        intervals [439]:
+            xmin = 221.051782
+            xmax = 222.622131
+            text = "<IVER>"
+        intervals [440]:
+            xmin = 222.622131
+            xmax = 223.024211
+            text = "yes"
+        intervals [441]:
+            xmin = 223.024211
+            xmax = 225.26718
+            text = "<IVER>"
+        intervals [442]:
+            xmin = 225.26718
+            xmax = 225.627222
+            text = "yes"
+        intervals [443]:
+            xmin = 225.627222
+            xmax = 225.701807
+            text = "<VOCNOISE>"
+        intervals [444]:
+            xmin = 225.701807
+            xmax = 225.874708
+            text = "i"
+        intervals [445]:
+            xmin = 225.874708
+            xmax = 225.953361
+            text = "uh"
+        intervals [446]:
+            xmin = 225.953361
+            xmax = 225.993365
+            text = "<SIL>"
+        intervals [447]:
+            xmin = 225.993365
+            xmax = 226.267295
+            text = "um"
+        intervals [448]:
+            xmin = 226.267295
+            xmax = 227.122308
+            text = "<SIL>"
+        intervals [449]:
+            xmin = 227.122308
+            xmax = 227.525744
+            text = "uh"
+        intervals [450]:
+            xmin = 227.525744
+            xmax = 227.935283
+            text = "<VOCNOISE>"
+        intervals [451]:
+            xmin = 227.935283
+            xmax = 228.220739
+            text = "lordy"
+        intervals [452]:
+            xmin = 228.220739
+            xmax = 228.332617
+            text = "<VOCNOISE>"
+        intervals [453]:
+            xmin = 228.332617
+            xmax = 228.543488
+            text = "um"
+        intervals [454]:
+            xmin = 228.543488
+            xmax = 228.867593
+            text = "<VOCNOISE>"
+        intervals [455]:
+            xmin = 228.867593
+            xmax = 229.01375
+            text = "grew"
+        intervals [456]:
+            xmin = 229.01375
+            xmax = 229.133386
+            text = "up"
+        intervals [457]:
+            xmin = 229.133386
+            xmax = 229.21882
+            text = "on"
+        intervals [458]:
+            xmin = 229.21882
+            xmax = 229.282556
+            text = "the"
+        intervals [459]:
+            xmin = 229.282556
+            xmax = 229.681924
+            text = "westside"
+        intervals [460]:
+            xmin = 229.681924
+            xmax = 229.796513
+            text = "i"
+        intervals [461]:
+            xmin = 229.796513
+            xmax = 229.917205
+            text = "went"
+        intervals [462]:
+            xmin = 229.917205
+            xmax = 229.99179
+            text = "to"
+        intervals [463]:
+            xmin = 229.99179
+            xmax = 230.757301
+            text = "<EXCLUDE-name>"
+        intervals [464]:
+            xmin = 230.757301
+            xmax = 231.092933
+            text = "my"
+        intervals [465]:
+            xmin = 231.092933
+            xmax = 231.706563
+            text = "husband"
+        intervals [466]:
+            xmin = 231.706563
+            xmax = 232.002868
+            text = "went"
+        intervals [467]:
+            xmin = 232.002868
+            xmax = 232.13373
+            text = "to"
+        intervals [468]:
+            xmin = 232.13373
+            xmax = 232.673453
+            text = "<EXCLUDE-name>"
+        intervals [469]:
+            xmin = 232.673453
+            xmax = 233.06975
+            text = "um"
+        intervals [470]:
+            xmin = 233.06975
+            xmax = 233.325731
+            text = "<SIL>"
+        intervals [471]:
+            xmin = 233.325731
+            xmax = 233.80575
+            text = "proximity"
+        intervals [472]:
+            xmin = 233.80575
+            xmax = 234.035643
+            text = "wise"
+        intervals [473]:
+            xmin = 234.035643
+            xmax = 234.119721
+            text = "is"
+        intervals [474]:
+            xmin = 234.119721
+            xmax = 234.366529
+            text = "probably"
+        intervals [475]:
+            xmin = 234.366529
+            xmax = 234.572654
+            text = "within"
+        intervals [476]:
+            xmin = 234.572654
+            xmax = 234.603166
+            text = "a"
+        intervals [477]:
+            xmin = 234.603166
+            xmax = 234.856076
+            text = "mile"
+        intervals [478]:
+            xmin = 234.856076
+            xmax = 234.925915
+            text = "of"
+        intervals [479]:
+            xmin = 234.925915
+            xmax = 235.110343
+            text = "each"
+        intervals [480]:
+            xmin = 235.110343
+            xmax = 235.35575
+            text = "other"
+        intervals [481]:
+            xmin = 235.35575
+            xmax = 235.473096
+            text = "we"
+        intervals [482]:
+            xmin = 235.473096
+            xmax = 235.532086
+            text = "were"
+        intervals [483]:
+            xmin = 235.532086
+            xmax = 235.709055
+            text = "kind"
+        intervals [484]:
+            xmin = 235.709055
+            xmax = 235.790421
+            text = "of"
+        intervals [485]:
+            xmin = 235.790421
+            xmax = 235.917893
+            text = "high"
+        intervals [486]:
+            xmin = 235.917893
+            xmax = 236.11575
+            text = "school"
+        intervals [487]:
+            xmin = 236.11575
+            xmax = 236.788501
+            text = "sweethearts"
+        intervals [488]:
+            xmin = 236.788501
+            xmax = 237.002085
+            text = "and"
+        intervals [489]:
+            xmin = 237.002085
+            xmax = 237.339751
+            text = "<VOCNOISE>"
+        intervals [490]:
+            xmin = 237.339751
+            xmax = 237.465867
+            text = "the"
+        intervals [491]:
+            xmin = 237.465867
+            xmax = 237.585203
+            text = "whole"
+        intervals [492]:
+            xmin = 237.585203
+            xmax = 237.893713
+            text = "bit"
+        intervals [493]:
+            xmin = 237.893713
+            xmax = 237.954737
+            text = "<SIL>"
+        intervals [494]:
+            xmin = 237.954737
+            xmax = 238.180525
+            text = "um"
+        intervals [495]:
+            xmin = 238.180525
+            xmax = 238.50463
+            text = "<VOCNOISE>"
+        intervals [496]:
+            xmin = 238.50463
+            xmax = 238.647697
+            text = "his"
+        intervals [497]:
+            xmin = 238.647697
+            xmax = 238.981973
+            text = "dad"
+        intervals [498]:
+            xmin = 238.981973
+            xmax = 239.294551
+            text = "still"
+        intervals [499]:
+            xmin = 239.294551
+            xmax = 239.606451
+            text = "lives"
+        intervals [500]:
+            xmin = 239.606451
+            xmax = 239.705446
+            text = "in"
+        intervals [501]:
+            xmin = 239.705446
+            xmax = 239.86343
+            text = "grove"
+        intervals [502]:
+            xmin = 239.86343
+            xmax = 240.157701
+            text = "city"
+        intervals [503]:
+            xmin = 240.157701
+            xmax = 240.310261
+            text = "my"
+        intervals [504]:
+            xmin = 240.310261
+            xmax = 240.606566
+            text = "mom"
+        intervals [505]:
+            xmin = 240.606566
+            xmax = 240.809979
+            text = "lives"
+        intervals [506]:
+            xmin = 240.809979
+            xmax = 241.183581
+            text = "still"
+        intervals [507]:
+            xmin = 241.183581
+            xmax = 241.495482
+            text = "<SIL>"
+        intervals [508]:
+            xmin = 241.495482
+            xmax = 241.645313
+            text = "at"
+        intervals [509]:
+            xmin = 241.645313
+            xmax = 241.925361
+            text = "our"
+        intervals [510]:
+            xmin = 241.925361
+            xmax = 242.025034
+            text = "old"
+        intervals [511]:
+            xmin = 242.025034
+            xmax = 242.325313
+            text = "family"
+        intervals [512]:
+            xmin = 242.325313
+            xmax = 242.673244
+            text = "house"
+        intervals [513]:
+            xmin = 242.673244
+            xmax = 242.83394
+            text = "there"
+        intervals [514]:
+            xmin = 242.83394
+            xmax = 242.922086
+            text = "on"
+        intervals [515]:
+            xmin = 242.922086
+            xmax = 242.997349
+            text = "the"
+        intervals [516]:
+            xmin = 242.997349
+            xmax = 243.519442
+            text = "westside"
+        intervals [517]:
+            xmin = 243.519442
+            xmax = 243.985937
+            text = "<VOCNOISE>"
+        intervals [518]:
+            xmin = 243.985937
+            xmax = 244.116799
+            text = "and"
+        intervals [519]:
+            xmin = 244.116799
+            xmax = 244.259866
+            text = "we"
+        intervals [520]:
+            xmin = 244.259866
+            xmax = 244.769755
+            text = "moved"
+        intervals [521]:
+            xmin = 244.769755
+            xmax = 244.858579
+            text = "<SIL>"
+        intervals [522]:
+            xmin = 244.858579
+            xmax = 245.158274
+            text = "um"
+        intervals [523]:
+            xmin = 245.158274
+            xmax = 245.40237
+            text = "<SIL>"
+        intervals [524]:
+            xmin = 245.40237
+            xmax = 245.658671
+            text = "also"
+        intervals [525]:
+            xmin = 245.658671
+            xmax = 245.73868
+            text = "on"
+        intervals [526]:
+            xmin = 245.73868
+            xmax = 245.815299
+            text = "the"
+        intervals [527]:
+            xmin = 245.815299
+            xmax = 246.211954
+            text = "westside"
+        intervals [528]:
+            xmin = 246.211954
+            xmax = 246.624205
+            text = "probably"
+        intervals [529]:
+            xmin = 246.624205
+            xmax = 246.889562
+            text = "couple"
+        intervals [530]:
+            xmin = 246.889562
+            xmax = 247.144943
+            text = "miles"
+        intervals [531]:
+            xmin = 247.144943
+            xmax = 247.25682
+            text = "from"
+        intervals [532]:
+            xmin = 247.25682
+            xmax = 247.388361
+            text = "my"
+        intervals [533]:
+            xmin = 247.388361
+            xmax = 247.699562
+            text = "mom"
+        intervals [534]:
+            xmin = 247.699562
+            xmax = 251.297961
+            text = "<IVER>"
+        intervals [535]:
+            xmin = 251.297961
+            xmax = 251.415941
+            text = "no"
+        intervals [536]:
+            xmin = 251.415941
+            xmax = 254.427134
+            text = "<IVER>"
+        intervals [537]:
+            xmin = 254.427134
+            xmax = 254.603425
+            text = "no"
+        intervals [538]:
+            xmin = 254.603425
+            xmax = 256.527713
+            text = "<IVER>"
+        intervals [539]:
+            xmin = 256.527713
+            xmax = 256.687732
+            text = "no"
+        intervals [540]:
+            xmin = 256.687732
+            xmax = 266.802112
+            text = "<IVER>"
+        intervals [541]:
+            xmin = 266.802112
+            xmax = 266.955349
+            text = "for"
+        intervals [542]:
+            xmin = 266.955349
+            xmax = 267.144524
+            text = "me"
+        intervals [543]:
+            xmin = 267.144524
+            xmax = 267.878167
+            text = "personally"
+        intervals [544]:
+            xmin = 267.878167
+            xmax = 268.282563
+            text = "<SIL>"
+        intervals [545]:
+            xmin = 268.282563
+            xmax = 268.651815
+            text = "um"
+        intervals [546]:
+            xmin = 268.651815
+            xmax = 269.060676
+            text = "<SIL>"
+        intervals [547]:
+            xmin = 269.060676
+            xmax = 269.363083
+            text = "family"
+        intervals [548]:
+            xmin = 269.363083
+            xmax = 269.650574
+            text = "being"
+        intervals [549]:
+            xmin = 269.650574
+            xmax = 270.262847
+            text = "close"
+        intervals [550]:
+            xmin = 270.262847
+            xmax = 270.70561
+            text = "<SIL>"
+        intervals [551]:
+            xmin = 270.70561
+            xmax = 270.906311
+            text = "uh"
+        intervals [552]:
+            xmin = 270.906311
+            xmax = 271.135158
+            text = "both"
+        intervals [553]:
+            xmin = 271.135158
+            xmax = 271.344327
+            text = "sides"
+        intervals [554]:
+            xmin = 271.344327
+            xmax = 271.439253
+            text = "of"
+        intervals [555]:
+            xmin = 271.439253
+            xmax = 271.470443
+            text = "the"
+        intervals [556]:
+            xmin = 271.470443
+            xmax = 271.755563
+            text = "family"
+        intervals [557]:
+            xmin = 271.755563
+            xmax = 271.855572
+            text = "are"
+        intervals [558]:
+            xmin = 271.855572
+            xmax = 272.216292
+            text = "here"
+        intervals [559]:
+            xmin = 272.216292
+            xmax = 272.652274
+            text = "<VOCNOISE>"
+        intervals [560]:
+            xmin = 272.652274
+            xmax = 272.995364
+            text = "um"
+        intervals [561]:
+            xmin = 272.995364
+            xmax = 273.470187
+            text = "<SIL>"
+        intervals [562]:
+            xmin = 273.470187
+            xmax = 273.568311
+            text = "for"
+        intervals [563]:
+            xmin = 273.568311
+            xmax = 273.761553
+            text = "me"
+        intervals [564]:
+            xmin = 273.761553
+            xmax = 274.210418
+            text = "familiar"
+        intervals [565]:
+            xmin = 274.210418
+            xmax = 274.678269
+            text = "<VOCNOISE>"
+        intervals [566]:
+            xmin = 274.678269
+            xmax = 275.863489
+            text = "<HES-familiarity>"
+        intervals [567]:
+            xmin = 275.863489
+            xmax = 275.99164
+            text = "i"
+        intervals [568]:
+            xmin = 275.99164
+            xmax = 276.235735
+            text = "don't"
+        intervals [569]:
+            xmin = 276.235735
+            xmax = 276.666293
+            text = "like"
+        intervals [570]:
+            xmin = 276.666293
+            xmax = 276.699517
+            text = "a"
+        intervals [571]:
+            xmin = 276.699517
+            xmax = 276.843263
+            text = "lot"
+        intervals [572]:
+            xmin = 276.843263
+            xmax = 276.894794
+            text = "of"
+        intervals [573]:
+            xmin = 276.894794
+            xmax = 277.230426
+            text = "change"
+        intervals [574]:
+            xmin = 277.230426
+            xmax = 277.268396
+            text = "a"
+        intervals [575]:
+            xmin = 277.268396
+            xmax = 277.387732
+            text = "lot"
+        intervals [576]:
+            xmin = 277.387732
+            xmax = 277.460283
+            text = "of"
+        intervals [577]:
+            xmin = 277.460283
+            xmax = 277.620979
+            text = "new"
+        intervals [578]:
+            xmin = 277.620979
+            xmax = 278.149853
+            text = "things"
+        intervals [579]:
+            xmin = 278.149853
+            xmax = 278.737039
+            text = "<VOCNOISE>"
+        intervals [580]:
+            xmin = 278.737039
+            xmax = 279.166241
+            text = "um"
+        intervals [581]:
+            xmin = 279.166241
+            xmax = 280.807107
+            text = "<SIL>"
+        intervals [582]:
+            xmin = 280.807107
+            xmax = 280.853892
+            text = "<VOCNOISE>"
+        intervals [583]:
+            xmin = 280.853892
+            xmax = 281.007808
+            text = "for"
+        intervals [584]:
+            xmin = 281.007808
+            xmax = 281.4126
+            text = "me"
+        intervals [585]:
+            xmin = 281.4126
+            xmax = 282.015381
+            text = "<HES-uh>"
+        intervals [586]:
+            xmin = 282.015381
+            xmax = 282.205911
+            text = "<SIL>"
+        intervals [587]:
+            xmin = 282.205911
+            xmax = 282.298803
+            text = "i"
+        intervals [588]:
+            xmin = 282.298803
+            xmax = 282.447313
+            text = "was"
+        intervals [589]:
+            xmin = 282.447313
+            xmax = 282.782927
+            text = "involved"
+        intervals [590]:
+            xmin = 282.782927
+            xmax = 283.01414
+            text = "in"
+        intervals [591]:
+            xmin = 283.01414
+            xmax = 283.267728
+            text = "i"
+        intervals [592]:
+            xmin = 283.267728
+            xmax = 283.387742
+            text = "i"
+        intervals [593]:
+            xmin = 283.387742
+            xmax = 283.648789
+            text = "swam"
+        intervals [594]:
+            xmin = 283.648789
+            xmax = 283.75931
+            text = "for"
+        intervals [595]:
+            xmin = 283.75931
+            xmax = 283.86305
+            text = "o"
+        intervals [596]:
+            xmin = 283.86305
+            xmax = 284.070532
+            text = "s"
+        intervals [597]:
+            xmin = 284.070532
+            xmax = 284.125453
+            text = "u"
+        intervals [598]:
+            xmin = 284.125453
+            xmax = 284.560079
+            text = "swimming"
+        intervals [599]:
+            xmin = 284.560079
+            xmax = 284.671279
+            text = "an"
+        intervals [600]:
+            xmin = 284.671279
+            xmax = 284.825195
+            text = "got"
+        intervals [601]:
+            xmin = 284.825195
+            xmax = 285.002842
+            text = "real"
+        intervals [602]:
+            xmin = 285.002842
+            xmax = 285.366952
+            text = "involved"
+        intervals [603]:
+            xmin = 285.366952
+            xmax = 285.476795
+            text = "with"
+        intervals [604]:
+            xmin = 285.476795
+            xmax = 285.584604
+            text = "the"
+        intervals [605]:
+            xmin = 285.584604
+            xmax = 285.659189
+            text = "o"
+        intervals [606]:
+            xmin = 285.659189
+            xmax = 285.795475
+            text = "s"
+        intervals [607]:
+            xmin = 285.795475
+            xmax = 285.849719
+            text = "u"
+        intervals [608]:
+            xmin = 285.849719
+            xmax = 286.287735
+            text = "sports"
+        intervals [609]:
+            xmin = 286.287735
+            xmax = 286.3691
+            text = "an"
+        intervals [610]:
+            xmin = 286.3691
+            xmax = 286.501997
+            text = "just"
+        intervals [611]:
+            xmin = 286.501997
+            xmax = 286.587313
+            text = "the"
+        intervals [612]:
+            xmin = 286.587313
+            xmax = 286.929165
+            text = "sporting"
+        intervals [613]:
+            xmin = 286.929165
+            xmax = 287.513638
+            text = "programs"
+        intervals [614]:
+            xmin = 287.513638
+            xmax = 287.649247
+            text = "an"
+        intervals [615]:
+            xmin = 287.649247
+            xmax = 287.995728
+            text = "<VOCNOISE>"
+        intervals [616]:
+            xmin = 287.995728
+            xmax = 288.078449
+            text = "i"
+        intervals [617]:
+            xmin = 288.078449
+            xmax = 288.209311
+            text = "love"
+        intervals [618]:
+            xmin = 288.209311
+            xmax = 288.437812
+            text = "ohio"
+        intervals [619]:
+            xmin = 288.437812
+            xmax = 288.655464
+            text = "state"
+        intervals [620]:
+            xmin = 288.655464
+            xmax = 289.317562
+            text = "football"
+        intervals [621]:
+            xmin = 289.317562
+            xmax = 289.46098
+            text = "<SIL>"
+        intervals [622]:
+            xmin = 289.46098
+            xmax = 289.723383
+            text = "so"
+        intervals [623]:
+            xmin = 289.723383
+            xmax = 289.884758
+            text = "i"
+        intervals [624]:
+            xmin = 289.884758
+            xmax = 290.052913
+            text = "i"
+        intervals [625]:
+            xmin = 290.052913
+            xmax = 290.276667
+            text = "like"
+        intervals [626]:
+            xmin = 290.276667
+            xmax = 290.390578
+            text = "the"
+        intervals [627]:
+            xmin = 290.390578
+            xmax = 290.775707
+            text = "sports"
+        intervals [628]:
+            xmin = 290.775707
+            xmax = 291.067944
+            text = "<VOCNOISE>"
+        intervals [629]:
+            xmin = 291.067944
+            xmax = 291.20875
+            text = "there"
+        intervals [630]:
+            xmin = 291.20875
+            xmax = 291.24875
+            text = "a"
+        intervals [631]:
+            xmin = 291.24875
+            xmax = 291.417137
+            text = "lot"
+        intervals [632]:
+            xmin = 291.417137
+            xmax = 291.459175
+            text = "of"
+        intervals [633]:
+            xmin = 291.459175
+            xmax = 291.897192
+            text = "activities"
+        intervals [634]:
+            xmin = 291.897192
+            xmax = 292.005001
+            text = "to"
+        intervals [635]:
+            xmin = 292.005001
+            xmax = 292.123658
+            text = "do"
+        intervals [636]:
+            xmin = 292.123658
+            xmax = 292.304696
+            text = "to"
+        intervals [637]:
+            xmin = 292.304696
+            xmax = 292.44875
+            text = "now"
+        intervals [638]:
+            xmin = 292.44875
+            xmax = 292.563031
+            text = "with"
+        intervals [639]:
+            xmin = 292.563031
+            xmax = 292.67762
+            text = "my"
+        intervals [640]:
+            xmin = 292.67762
+            xmax = 292.859336
+            text = "little"
+        intervals [641]:
+            xmin = 292.859336
+            xmax = 293.199036
+            text = "boy"
+        intervals [642]:
+            xmin = 293.199036
+            xmax = 293.707569
+            text = "<SIL>"
+        intervals [643]:
+            xmin = 293.707569
+            xmax = 294.215424
+            text = "going"
+        intervals [644]:
+            xmin = 294.215424
+            xmax = 294.627674
+            text = "to"
+        intervals [645]:
+            xmin = 294.627674
+            xmax = 295.248762
+            text = "cosi"
+        intervals [646]:
+            xmin = 295.248762
+            xmax = 295.383812
+            text = "and"
+        intervals [647]:
+            xmin = 295.383812
+            xmax = 295.425054
+            text = "the"
+        intervals [648]:
+            xmin = 295.425054
+            xmax = 295.924772
+            text = "zoo"
+        intervals [649]:
+            xmin = 295.924772
+            xmax = 296.227858
+            text = "and"
+        intervals [650]:
+            xmin = 296.227858
+            xmax = 296.952009
+            text = "<SIL>"
+        intervals [651]:
+            xmin = 296.952009
+            xmax = 297.270689
+            text = "just"
+        intervals [652]:
+            xmin = 297.270689
+            xmax = 297.590875
+            text = "knowing"
+        intervals [653]:
+            xmin = 297.590875
+            xmax = 297.708027
+            text = "where"
+        intervals [654]:
+            xmin = 297.708027
+            xmax = 298.014503
+            text = "things"
+        intervals [655]:
+            xmin = 298.014503
+            xmax = 298.238258
+            text = "are"
+        intervals [656]:
+            xmin = 298.238258
+            xmax = 298.380875
+            text = "and"
+        intervals [657]:
+            xmin = 298.380875
+            xmax = 298.560875
+            text = "how"
+        intervals [658]:
+            xmin = 298.560875
+            xmax = 298.634913
+            text = "to"
+        intervals [659]:
+            xmin = 298.634913
+            xmax = 298.770875
+            text = "get"
+        intervals [660]:
+            xmin = 298.770875
+            xmax = 299.150227
+            text = "around"
+        intervals [661]:
+            xmin = 299.150227
+            xmax = 301.24056
+            text = "<IVER>"
+        intervals [662]:
+            xmin = 301.24056
+            xmax = 301.536938
+            text = "so"
+        intervals [663]:
+            xmin = 301.536938
+            xmax = 302.30441
+            text = "family"
+        intervals [664]:
+            xmin = 302.30441
+            xmax = 302.766836
+            text = "<SIL>"
+        intervals [665]:
+            xmin = 302.766836
+            xmax = 303.111625
+            text = "um"
+        intervals [666]:
+            xmin = 303.111625
+            xmax = 303.600152
+            text = "<SIL>"
+        intervals [667]:
+            xmin = 303.600152
+            xmax = 304.438892
+            text = "familiarity"
+        intervals [668]:
+            xmin = 304.438892
+            xmax = 304.784694
+            text = "and"
+        intervals [669]:
+            xmin = 304.784694
+            xmax = 305.102018
+            text = "<SIL>"
+        intervals [670]:
+            xmin = 305.102018
+            xmax = 305.454601
+            text = "um"
+        intervals [671]:
+            xmin = 305.454601
+            xmax = 306.134078
+            text = "<SIL>"
+        intervals [672]:
+            xmin = 306.134078
+            xmax = 306.339448
+            text = "just"
+        intervals [673]:
+            xmin = 306.339448
+            xmax = 306.430383
+            text = "the"
+        intervals [674]:
+            xmin = 306.430383
+            xmax = 307.009688
+            text = "community"
+        intervals [675]:
+            xmin = 307.009688
+            xmax = 307.099688
+            text = "i"
+        intervals [676]:
+            xmin = 307.099688
+            xmax = 307.471859
+            text = "think"
+        intervals [677]:
+            xmin = 307.471859
+            xmax = 318.988352
+            text = "<SIL>"
+        intervals [678]:
+            xmin = 318.988352
+            xmax = 319.553163
+            text = "crime"
+        intervals [679]:
+            xmin = 319.553163
+            xmax = 319.873877
+            text = "<SIL>"
+        intervals [680]:
+            xmin = 319.873877
+            xmax = 319.951174
+            text = "i"
+        intervals [681]:
+            xmin = 319.951174
+            xmax = 320.208153
+            text = "think"
+        intervals [682]:
+            xmin = 320.208153
+            xmax = 320.312572
+            text = "it's"
+        intervals [683]:
+            xmin = 320.312572
+            xmax = 320.7255
+            text = "going"
+        intervals [684]:
+            xmin = 320.7255
+            xmax = 321.174365
+            text = "<SIL>"
+        intervals [685]:
+            xmin = 321.174365
+            xmax = 321.600855
+            text = "<EXT-up>"
+        intervals [686]:
+            xmin = 321.600855
+            xmax = 321.718834
+            text = "and"
+        intervals [687]:
+            xmin = 321.718834
+            xmax = 322.047685
+            text = "up"
+        intervals [688]:
+            xmin = 322.047685
+            xmax = 322.268728
+            text = "<VOCNOISE>"
+        intervals [689]:
+            xmin = 322.268728
+            xmax = 322.40298
+            text = "<SIL>"
+        intervals [690]:
+            xmin = 322.40298
+            xmax = 322.788109
+            text = "um"
+        intervals [691]:
+            xmin = 322.788109
+            xmax = 323.218071
+            text = "<SIL>"
+        intervals [692]:
+            xmin = 323.218071
+            xmax = 323.778053
+            text = "traffic"
+        intervals [693]:
+            xmin = 323.778053
+            xmax = 323.913125
+            text = "is"
+        intervals [694]:
+            xmin = 323.913125
+            xmax = 324.72528
+            text = "<LAUGH-horrendous>"
+        intervals [695]:
+            xmin = 324.72528
+            xmax = 325.057521
+            text = "<VOCNOISE>"
+        intervals [696]:
+            xmin = 325.057521
+            xmax = 325.226436
+            text = "but"
+        intervals [697]:
+            xmin = 325.226436
+            xmax = 325.320006
+            text = "the"
+        intervals [698]:
+            xmin = 325.320006
+            xmax = 325.46706
+            text = "one"
+        intervals [699]:
+            xmin = 325.46706
+            xmax = 325.545795
+            text = "<CUTOFF-d=to?>"
+        intervals [700]:
+            xmin = 325.545795
+            xmax = 325.876598
+            text = "but"
+        intervals [701]:
+            xmin = 325.876598
+            xmax = 325.954573
+            text = "i"
+        intervals [702]:
+            xmin = 325.954573
+            xmax = 326.298341
+            text = "mean"
+        intervals [703]:
+            xmin = 326.298341
+            xmax = 326.389877
+            text = "<VOCNOISE>"
+        intervals [704]:
+            xmin = 326.389877
+            xmax = 326.461188
+            text = "you"
+        intervals [705]:
+            xmin = 326.461188
+            xmax = 326.661188
+            text = "need"
+        intervals [706]:
+            xmin = 326.661188
+            xmax = 326.713982
+            text = "to"
+        intervals [707]:
+            xmin = 326.713982
+            xmax = 326.93977
+            text = "go"
+        intervals [708]:
+            xmin = 326.93977
+            xmax = 327.155388
+            text = "through"
+        intervals [709]:
+            xmin = 327.155388
+            xmax = 327.441523
+            text = "that"
+        intervals [710]:
+            xmin = 327.441523
+            xmax = 327.597473
+            text = "<SIL>"
+        intervals [711]:
+            xmin = 327.597473
+            xmax = 327.774442
+            text = "right"
+        intervals [712]:
+            xmin = 327.774442
+            xmax = 328.031188
+            text = "now"
+        intervals [713]:
+            xmin = 328.031188
+            xmax = 328.205678
+            text = "<SIL>"
+        intervals [714]:
+            xmin = 328.205678
+            xmax = 328.553514
+            text = "because"
+        intervals [715]:
+            xmin = 328.553514
+            xmax = 328.898639
+            text = "columbus"
+        intervals [716]:
+            xmin = 328.898639
+            xmax = 329.001701
+            text = "is"
+        intervals [717]:
+            xmin = 329.001701
+            xmax = 329.383
+            text = "expanding"
+        intervals [718]:
+            xmin = 329.383
+            xmax = 329.521083
+            text = "so"
+        intervals [719]:
+            xmin = 329.521083
+            xmax = 329.806846
+            text = "much"
+        intervals [720]:
+            xmin = 329.806846
+            xmax = 330.037752
+            text = "that"
+        intervals [721]:
+            xmin = 330.037752
+            xmax = 330.198448
+            text = "we"
+        intervals [722]:
+            xmin = 330.198448
+            xmax = 330.433729
+            text = "need"
+        intervals [723]:
+            xmin = 330.433729
+            xmax = 330.655703
+            text = "the"
+        intervals [724]:
+            xmin = 330.655703
+            xmax = 331.440624
+            text = "<VOCNOISE>"
+        intervals [725]:
+            xmin = 331.440624
+            xmax = 331.719875
+            text = "orange"
+        intervals [726]:
+            xmin = 331.719875
+            xmax = 332.177742
+            text = "brailles"
+        intervals [727]:
+            xmin = 332.177742
+            xmax = 332.284111
+            text = "<SIL>"
+        intervals [728]:
+            xmin = 332.284111
+            xmax = 332.696361
+            text = "and"
+        intervals [729]:
+            xmin = 332.696361
+            xmax = 332.978427
+            text = "um"
+        intervals [730]:
+            xmin = 332.978427
+            xmax = 335.97199
+            text = "<VOCNOISE>"
+        intervals [731]:
+            xmin = 335.97199
+            xmax = 336.035048
+            text = "i"
+        intervals [732]:
+            xmin = 336.035048
+            xmax = 336.344914
+            text = "guess"
+        intervals [733]:
+            xmin = 336.344914
+            xmax = 336.490015
+            text = "the"
+        intervals [734]:
+            xmin = 336.490015
+            xmax = 336.755809
+            text = "lack"
+        intervals [735]:
+            xmin = 336.755809
+            xmax = 336.802594
+            text = "of"
+        intervals [736]:
+            xmin = 336.802594
+            xmax = 337.512505
+            text = "publicity"
+        intervals [737]:
+            xmin = 337.512505
+            xmax = 338.194617
+            text = "nationally"
+        intervals [738]:
+            xmin = 338.194617
+            xmax = 338.303194
+            text = "i"
+        intervals [739]:
+            xmin = 338.303194
+            xmax = 338.42922
+            text = "<VOCNOISE>"
+        intervals [740]:
+            xmin = 338.42922
+            xmax = 338.562795
+            text = "i"
+        intervals [741]:
+            xmin = 338.562795
+            xmax = 338.70315
+            text = "we"
+        intervals [742]:
+            xmin = 338.70315
+            xmax = 338.847573
+            text = "don't"
+        intervals [743]:
+            xmin = 338.847573
+            xmax = 339.102518
+            text = "have"
+        intervals [744]:
+            xmin = 339.102518
+            xmax = 339.337799
+            text = "yknow"
+        intervals [745]:
+            xmin = 339.337799
+            xmax = 339.518836
+            text = "like"
+        intervals [746]:
+            xmin = 339.518836
+            xmax = 339.739201
+            text = "the"
+        intervals [747]:
+            xmin = 339.739201
+            xmax = 340.1335
+            text = "national"
+        intervals [748]:
+            xmin = 340.1335
+            xmax = 340.487761
+            text = "football"
+        intervals [749]:
+            xmin = 340.487761
+            xmax = 340.828817
+            text = "teams"
+        intervals [750]:
+            xmin = 340.828817
+            xmax = 340.961035
+            text = "and"
+        intervals [751]:
+            xmin = 340.961035
+            xmax = 341.415325
+            text = "<VOCNOISE>"
+        intervals [752]:
+            xmin = 341.415325
+            xmax = 341.918433
+            text = "<SIL>"
+        intervals [753]:
+            xmin = 341.918433
+            xmax = 342.09608
+            text = "now"
+        intervals [754]:
+            xmin = 342.09608
+            xmax = 342.192363
+            text = "with"
+        intervals [755]:
+            xmin = 342.192363
+            xmax = 342.266269
+            text = "the"
+        intervals [756]:
+            xmin = 342.266269
+            xmax = 342.574101
+            text = "hockey"
+        intervals [757]:
+            xmin = 342.574101
+            xmax = 342.913801
+            text = "coming"
+        intervals [758]:
+            xmin = 342.913801
+            xmax = 343.065005
+            text = "i"
+        intervals [759]:
+            xmin = 343.065005
+            xmax = 343.219599
+            text = "<HES-I>"
+        intervals [760]:
+            xmin = 343.219599
+            xmax = 343.568791
+            text = "think"
+        intervals [761]:
+            xmin = 343.568791
+            xmax = 343.66643
+            text = "were"
+        intervals [762]:
+            xmin = 343.66643
+            xmax = 343.985938
+            text = "getting"
+        intervals [763]:
+            xmin = 343.985938
+            xmax = 344.115972
+            text = "more"
+        intervals [764]:
+            xmin = 344.115972
+            xmax = 344.811645
+            text = "recognition"
+        intervals [765]:
+            xmin = 344.811645
+            xmax = 345.044214
+            text = "but"
+        intervals [766]:
+            xmin = 345.044214
+            xmax = 345.145921
+            text = "<SIL>"
+        intervals [767]:
+            xmin = 345.145921
+            xmax = 345.31611
+            text = "when"
+        intervals [768]:
+            xmin = 345.31611
+            xmax = 345.518167
+            text = "people"
+        intervals [769]:
+            xmin = 345.518167
+            xmax = 345.722345
+            text = "talk"
+        intervals [770]:
+            xmin = 345.722345
+            xmax = 345.946012
+            text = "about"
+        intervals [771]:
+            xmin = 345.946012
+            xmax = 346.359619
+            text = "columbus"
+        intervals [772]:
+            xmin = 346.359619
+            xmax = 346.500652
+            text = "they"
+        intervals [773]:
+            xmin = 346.500652
+            xmax = 346.874254
+            text = "then"
+        intervals [774]:
+            xmin = 346.874254
+            xmax = 347.323119
+            text = "<SIL>"
+        intervals [775]:
+            xmin = 347.323119
+            xmax = 347.383937
+            text = "i"
+        intervals [776]:
+            xmin = 347.383937
+            xmax = 347.513937
+            text = "don't"
+        intervals [777]:
+            xmin = 347.513937
+            xmax = 347.663497
+            text = "think"
+        intervals [778]:
+            xmin = 347.663497
+            xmax = 347.782155
+            text = "they"
+        intervals [779]:
+            xmin = 347.782155
+            xmax = 348.053937
+            text = "know"
+        intervals [780]:
+            xmin = 348.053937
+            xmax = 348.507661
+            text = "<SIL>"
+        intervals [781]:
+            xmin = 348.507661
+            xmax = 348.890844
+            text = "columbus"
+        intervals [782]:
+            xmin = 348.890844
+            xmax = 349.258344
+            text = "ohio"
+        intervals [783]:
+            xmin = 349.258344
+            xmax = 349.368187
+            text = "or"
+        intervals [784]:
+            xmin = 349.368187
+            xmax = 349.989953
+            text = "columbus"
+        intervals [785]:
+            xmin = 349.989953
+            xmax = 350.382541
+            text = "georgia"
+        intervals [786]:
+            xmin = 350.382541
+            xmax = 350.421189
+            text = "or"
+        intervals [787]:
+            xmin = 350.421189
+            xmax = 350.954132
+            text = "columbus"
+        intervals [788]:
+            xmin = 350.954132
+            xmax = 351.740662
+            text = "<VOCNOISE>"
+        intervals [789]:
+            xmin = 351.740662
+            xmax = 357.80034
+            text = "<VOCNOISE>"
+        intervals [790]:
+            xmin = 357.80034
+            xmax = 358.119699
+            text = "where"
+        intervals [791]:
+            xmin = 358.119699
+            xmax = 358.243781
+            text = "<VOCNOISE>"
+        intervals [792]:
+            xmin = 358.243781
+            xmax = 358.766553
+            text = "right"
+        intervals [793]:
+            xmin = 358.766553
+            xmax = 360.180274
+            text = "<IVER>"
+        intervals [794]:
+            xmin = 360.180274
+            xmax = 360.414199
+            text = "right"
+        intervals [795]:
+            xmin = 360.414199
+            xmax = 374.888401
+            text = "<IVER>"
+        intervals [796]:
+            xmin = 374.888401
+            xmax = 375.158262
+            text = "<HES-I>"
+        intervals [797]:
+            xmin = 375.158262
+            xmax = 375.612552
+            text = "have"
+        intervals [798]:
+            xmin = 375.612552
+            xmax = 377.56125
+            text = "<IVER>"
+        intervals [799]:
+            xmin = 377.56125
+            xmax = 377.993163
+            text = "right"
+        intervals [800]:
+            xmin = 377.993163
+            xmax = 392.415834
+            text = "<IVER>"
+        intervals [801]:
+            xmin = 392.415834
+            xmax = 392.502623
+            text = "i"
+        intervals [802]:
+            xmin = 392.502623
+            xmax = 392.72909
+            text = "don't"
+        intervals [803]:
+            xmin = 392.72909
+            xmax = 392.796216
+            text = "<SIL>"
+        intervals [804]:
+            xmin = 392.796216
+            xmax = 392.963693
+            text = "know"
+        intervals [805]:
+            xmin = 392.963693
+            xmax = 393.126424
+            text = "that"
+        intervals [806]:
+            xmin = 393.126424
+            xmax = 393.391539
+            text = "much"
+        intervals [807]:
+            xmin = 393.391539
+            xmax = 393.662078
+            text = "about"
+        intervals [808]:
+            xmin = 393.662078
+            xmax = 393.776668
+            text = "it"
+        intervals [809]:
+            xmin = 393.776668
+            xmax = 393.827521
+            text = "to"
+        intervals [810]:
+            xmin = 393.827521
+            xmax = 393.951603
+            text = "be"
+        intervals [811]:
+            xmin = 393.951603
+            xmax = 394.191631
+            text = "quite"
+        intervals [812]:
+            xmin = 394.191631
+            xmax = 394.620187
+            text = "honest"
+        intervals [813]:
+            xmin = 394.620187
+            xmax = 394.740846
+            text = "i"
+        intervals [814]:
+            xmin = 394.740846
+            xmax = 394.924596
+            text = "did"
+        intervals [815]:
+            xmin = 394.924596
+            xmax = 395.078512
+            text = "read"
+        intervals [816]:
+            xmin = 395.078512
+            xmax = 395.298876
+            text = "about"
+        intervals [817]:
+            xmin = 395.298876
+            xmax = 395.39109
+            text = "it"
+        intervals [818]:
+            xmin = 395.39109
+            xmax = 395.471777
+            text = "in"
+        intervals [819]:
+            xmin = 395.471777
+            xmax = 395.495509
+            text = "the"
+        intervals [820]:
+            xmin = 395.495509
+            xmax = 395.930187
+            text = "paper"
+        intervals [821]:
+            xmin = 395.930187
+            xmax = 396.053539
+            text = "and"
+        intervals [822]:
+            xmin = 396.053539
+            xmax = 396.151855
+            text = "i"
+        intervals [823]:
+            xmin = 396.151855
+            xmax = 396.330859
+            text = "know"
+        intervals [824]:
+            xmin = 396.330859
+            xmax = 396.407478
+            text = "the"
+        intervals [825]:
+            xmin = 396.407478
+            xmax = 396.571565
+            text = "whole"
+        intervals [826]:
+            xmin = 396.571565
+            xmax = 396.827865
+            text = "thing"
+        intervals [827]:
+            xmin = 396.827865
+            xmax = 397.017039
+            text = "with"
+        intervals [828]:
+            xmin = 397.017039
+            xmax = 397.143155
+            text = "<SIL>"
+        intervals [829]:
+            xmin = 397.143155
+            xmax = 397.559474
+            text = "um"
+        intervals [830]:
+            xmin = 397.559474
+            xmax = 398.212431
+            text = "<SIL>"
+        intervals [831]:
+            xmin = 398.212431
+            xmax = 398.556199
+            text = "chief"
+        intervals [832]:
+            xmin = 398.556199
+            xmax = 399.223375
+            text = "jackson"
+        intervals [833]:
+            xmin = 399.223375
+            xmax = 399.481051
+            text = "and"
+        intervals [834]:
+            xmin = 399.481051
+            xmax = 399.641069
+            text = "the"
+        intervals [835]:
+            xmin = 399.641069
+            xmax = 399.84855
+            text = "whole"
+        intervals [836]:
+            xmin = 399.84855
+            xmax = 400.083375
+            text = "um"
+        intervals [837]:
+            xmin = 400.083375
+            xmax = 400.195709
+            text = "<SIL>"
+        intervals [838]:
+            xmin = 400.195709
+            xmax = 400.782217
+            text = "mayoral"
+        intervals [839]:
+            xmin = 400.782217
+            xmax = 401.32872
+            text = "candidates"
+        intervals [840]:
+            xmin = 401.32872
+            xmax = 401.453375
+            text = "how"
+        intervals [841]:
+            xmin = 401.453375
+            xmax = 401.573494
+            text = "they're"
+        intervals [842]:
+            xmin = 401.573494
+            xmax = 401.833375
+            text = "getting"
+        intervals [843]:
+            xmin = 401.833375
+            xmax = 401.896243
+            text = "in"
+        intervals [844]:
+            xmin = 401.896243
+            xmax = 402.333581
+            text = "debates"
+        intervals [845]:
+            xmin = 402.333581
+            xmax = 402.52818
+            text = "over"
+        intervals [846]:
+            xmin = 402.52818
+            xmax = 402.894323
+            text = "that"
+        intervals [847]:
+            xmin = 402.894323
+            xmax = 403.345222
+            text = "<VOCNOISE>"
+        intervals [848]:
+            xmin = 403.345222
+            xmax = 403.406924
+            text = "an"
+        intervals [849]:
+            xmin = 403.406924
+            xmax = 403.512021
+            text = "i"
+        intervals [850]:
+            xmin = 403.512021
+            xmax = 403.648986
+            text = "know"
+        intervals [851]:
+            xmin = 403.648986
+            xmax = 403.884945
+            text = "this"
+        intervals [852]:
+            xmin = 403.884945
+            xmax = 404.038861
+            text = "is"
+        intervals [853]:
+            xmin = 404.038861
+            xmax = 404.416563
+            text = "something"
+        intervals [854]:
+            xmin = 404.416563
+            xmax = 404.576563
+            text = "new"
+        intervals [855]:
+            xmin = 404.576563
+            xmax = 404.739959
+            text = "on"
+        intervals [856]:
+            xmin = 404.739959
+            xmax = 405.016563
+            text = "top"
+        intervals [857]:
+            xmin = 405.016563
+            xmax = 405.146785
+            text = "of"
+        intervals [858]:
+            xmin = 405.146785
+            xmax = 405.619381
+            text = "that"
+        intervals [859]:
+            xmin = 405.619381
+            xmax = 406.028242
+            text = "um"
+        intervals [860]:
+            xmin = 406.028242
+            xmax = 406.858846
+            text = "<VOCNOISE>"
+        intervals [861]:
+            xmin = 406.858846
+            xmax = 406.934108
+            text = "i"
+        intervals [862]:
+            xmin = 406.934108
+            xmax = 407.016152
+            text = "know"
+        intervals [863]:
+            xmin = 407.016152
+            xmax = 407.052766
+            text = "it"
+        intervals [864]:
+            xmin = 407.052766
+            xmax = 407.212563
+            text = "was"
+        intervals [865]:
+            xmin = 407.212563
+            xmax = 407.245331
+            text = "the"
+        intervals [866]:
+            xmin = 407.245331
+            xmax = 407.450778
+            text = "front"
+        intervals [867]:
+            xmin = 407.450778
+            xmax = 407.735556
+            text = "page"
+        intervals [868]:
+            xmin = 407.735556
+            xmax = 407.868453
+            text = "on"
+        intervals [869]:
+            xmin = 407.868453
+            xmax = 408.192563
+            text = "sunday's"
+        intervals [870]:
+            xmin = 408.192563
+            xmax = 408.650237
+            text = "paper"
+        intervals [871]:
+            xmin = 408.650237
+            xmax = 408.741773
+            text = "<VOCNOISE>"
+        intervals [872]:
+            xmin = 408.741773
+            xmax = 408.94044
+            text = "i"
+        intervals [873]:
+            xmin = 408.94044
+            xmax = 409.128936
+            text = "looked"
+        intervals [874]:
+            xmin = 409.128936
+            xmax = 409.246238
+            text = "at"
+        intervals [875]:
+            xmin = 409.246238
+            xmax = 409.312563
+            text = "it"
+        intervals [876]:
+            xmin = 409.312563
+            xmax = 409.862563
+            text = "briefly"
+        intervals [877]:
+            xmin = 409.862563
+            xmax = 410.207026
+            text = "um"
+        intervals [878]:
+            xmin = 410.207026
+            xmax = 412.997176
+            text = "<VOCNOISE>"
+        intervals [879]:
+            xmin = 412.997176
+            xmax = 413.074473
+            text = "i"
+        intervals [880]:
+            xmin = 413.074473
+            xmax = 413.341563
+            text = "think"
+        intervals [881]:
+            xmin = 413.341563
+            xmax = 413.498251
+            text = "there"
+        intervals [882]:
+            xmin = 413.498251
+            xmax = 413.778283
+            text = "must"
+        intervals [883]:
+            xmin = 413.778283
+            xmax = 413.966779
+            text = "be"
+        intervals [884]:
+            xmin = 413.966779
+            xmax = 414.355298
+            text = "some"
+        intervals [885]:
+            xmin = 414.355298
+            xmax = 414.614311
+            text = "truth"
+        intervals [886]:
+            xmin = 414.614311
+            xmax = 414.861563
+            text = "to"
+        intervals [887]:
+            xmin = 414.861563
+            xmax = 415.046903
+            text = "it"
+        intervals [888]:
+            xmin = 415.046903
+            xmax = 415.178443
+            text = "i"
+        intervals [889]:
+            xmin = 415.178443
+            xmax = 415.507973
+            text = "don't"
+        intervals [890]:
+            xmin = 415.507973
+            xmax = 416.078208
+            text = "know"
+        intervals [891]:
+            xmin = 416.078208
+            xmax = 417.957067
+            text = "<SIL>"
+        intervals [892]:
+            xmin = 417.957067
+            xmax = 418.100812
+            text = "the"
+        intervals [893]:
+            xmin = 418.100812
+            xmax = 418.675793
+            text = "extent"
+        intervals [894]:
+            xmin = 418.675793
+            xmax = 456.405542
+            text = "<IVER>"
+        intervals [895]:
+            xmin = 456.405542
+            xmax = 456.574375
+            text = "oh"
+        intervals [896]:
+            xmin = 456.574375
+            xmax = 456.717443
+            text = "it's"
+        intervals [897]:
+            xmin = 456.717443
+            xmax = 457.114098
+            text = "possible"
+        intervals [898]:
+            xmin = 457.114098
+            xmax = 457.246317
+            text = "but"
+        intervals [899]:
+            xmin = 457.246317
+            xmax = 457.314121
+            text = "i"
+        intervals [900]:
+            xmin = 457.314121
+            xmax = 457.531095
+            text = "can't"
+        intervals [901]:
+            xmin = 457.531095
+            xmax = 458.015219
+            text = "imagine"
+        intervals [902]:
+            xmin = 458.015219
+            xmax = 458.120993
+            text = "it"
+        intervals [903]:
+            xmin = 458.120993
+            xmax = 458.297285
+            text = "would"
+        intervals [904]:
+            xmin = 458.297285
+            xmax = 458.542737
+            text = "<SIL>"
+        intervals [905]:
+            xmin = 458.542737
+            xmax = 459.146196
+            text = "<UNKNOWN-uh_I>"
+        intervals [906]:
+            xmin = 459.146196
+            xmax = 459.872381
+            text = "<SIL>"
+        intervals [907]:
+            xmin = 459.872381
+            xmax = 460.029687
+            text = "not"
+        intervals [908]:
+            xmin = 460.029687
+            xmax = 460.279207
+            text = "knowing"
+        intervals [909]:
+            xmin = 460.279207
+            xmax = 460.379557
+            text = "how"
+        intervals [910]:
+            xmin = 460.379557
+            xmax = 460.540254
+            text = "big"
+        intervals [911]:
+            xmin = 460.540254
+            xmax = 460.694848
+            text = "it's"
+        intervals [912]:
+            xmin = 460.694848
+            xmax = 460.911822
+            text = "going"
+        intervals [913]:
+            xmin = 460.911822
+            xmax = 460.961319
+            text = "to"
+        intervals [914]:
+            xmin = 460.961319
+            xmax = 461.13625
+            text = "get"
+        intervals [915]:
+            xmin = 461.13625
+            xmax = 461.230502
+            text = "i"
+        intervals [916]:
+            xmin = 461.230502
+            xmax = 461.499008
+            text = "guess"
+        intervals [917]:
+            xmin = 461.499008
+            xmax = 461.558676
+            text = "i"
+        intervals [918]:
+            xmin = 461.558676
+            xmax = 461.755986
+            text = "can't"
+        intervals [919]:
+            xmin = 461.755986
+            xmax = 462.275368
+            text = "imagine"
+        intervals [920]:
+            xmin = 462.275368
+            xmax = 462.559468
+            text = "<VOCNOISE>"
+        intervals [921]:
+            xmin = 462.559468
+            xmax = 463.137162
+            text = "<IVER>"
+        intervals [922]:
+            xmin = 463.137162
+            xmax = 463.310063
+            text = "that"
+        intervals [923]:
+            xmin = 463.310063
+            xmax = 463.443637
+            text = "it's"
+        intervals [924]:
+            xmin = 463.443637
+            xmax = 463.719601
+            text = "going"
+        intervals [925]:
+            xmin = 463.719601
+            xmax = 463.775201
+            text = "to"
+        intervals [926]:
+            xmin = 463.775201
+            xmax = 463.844361
+            text = "<SIL>"
+        intervals [927]:
+            xmin = 463.844361
+            xmax = 464.077608
+            text = "well"
+        intervals [928]:
+            xmin = 464.077608
+            xmax = 464.149481
+            text = "it"
+        intervals [929]:
+            xmin = 464.149481
+            xmax = 464.384084
+            text = "might"
+        intervals [930]:
+            xmin = 464.384084
+            xmax = 464.538678
+            text = "make"
+        intervals [931]:
+            xmin = 464.538678
+            xmax = 464.93669
+            text = "national"
+        intervals [932]:
+            xmin = 464.93669
+            xmax = 465.220112
+            text = "news"
+        intervals [933]:
+            xmin = 465.220112
+            xmax = 465.351653
+            text = "i"
+        intervals [934]:
+            xmin = 465.351653
+            xmax = 465.596427
+            text = "just"
+        intervals [935]:
+            xmin = 465.596427
+            xmax = 467.098972
+            text = "<IVER>"
+        intervals [936]:
+            xmin = 467.098972
+            xmax = 467.184405
+            text = "it"
+        intervals [937]:
+            xmin = 467.184405
+            xmax = 467.35425
+            text = "was"
+        intervals [938]:
+            xmin = 467.35425
+            xmax = 467.47054
+            text = "on"
+        intervals [939]:
+            xmin = 467.47054
+            xmax = 467.767523
+            text = "national"
+        intervals [940]:
+            xmin = 467.767523
+            xmax = 468.042131
+            text = "news"
+        intervals [941]:
+            xmin = 468.042131
+            xmax = 468.25368
+            text = "<SIL>"
+        intervals [942]:
+            xmin = 468.25368
+            xmax = 468.320807
+            text = "you"
+        intervals [943]:
+            xmin = 468.320807
+            xmax = 468.544561
+            text = "see"
+        intervals [944]:
+            xmin = 468.544561
+            xmax = 468.70797
+            text = "i'm"
+        intervals [945]:
+            xmin = 468.70797
+            xmax = 468.936471
+            text = "<SIL>"
+        intervals [946]:
+            xmin = 468.936471
+            xmax = 469.072757
+            text = "not"
+        intervals [947]:
+            xmin = 469.072757
+            xmax = 469.247693
+            text = "that"
+        intervals [948]:
+            xmin = 469.247693
+            xmax = 469.566373
+            text = "informed"
+        intervals [949]:
+            xmin = 469.566373
+            xmax = 469.721645
+            text = "on"
+        intervals [950]:
+            xmin = 469.721645
+            xmax = 469.962351
+            text = "that"
+        intervals [951]:
+            xmin = 469.962351
+            xmax = 470.377992
+            text = "um"
+        intervals [952]:
+            xmin = 470.377992
+            xmax = 471.02688
+            text = "<VOCNOISE>"
+        intervals [953]:
+            xmin = 471.02688
+            xmax = 478.02158
+            text = "<IVER>"
+        intervals [954]:
+            xmin = 478.02158
+            xmax = 478.27675
+            text = "there's"
+        intervals [955]:
+            xmin = 478.27675
+            xmax = 478.37675
+            text = "so"
+        intervals [956]:
+            xmin = 478.37675
+            xmax = 478.643346
+            text = "much"
+        intervals [957]:
+            xmin = 478.643346
+            xmax = 479.233244
+            text = "negativity"
+        intervals [958]:
+            xmin = 479.233244
+            xmax = 479.354614
+            text = "on"
+        intervals [959]:
+            xmin = 479.354614
+            xmax = 479.429877
+            text = "the"
+        intervals [960]:
+            xmin = 479.429877
+            xmax = 479.888235
+            text = "national"
+        intervals [961]:
+            xmin = 479.888235
+            xmax = 480.176403
+            text = "news"
+        intervals [962]:
+            xmin = 480.176403
+            xmax = 480.309978
+            text = "i"
+        intervals [963]:
+            xmin = 480.309978
+            xmax = 480.450333
+            text = "don't"
+        intervals [964]:
+            xmin = 480.450333
+            xmax = 480.581195
+            text = "know"
+        intervals [965]:
+            xmin = 480.581195
+            xmax = 480.64675
+            text = "if"
+        intervals [966]:
+            xmin = 480.64675
+            xmax = 480.822579
+            text = "that'll"
+        intervals [967]:
+            xmin = 480.822579
+            xmax = 481.001583
+            text = "just"
+        intervals [968]:
+            xmin = 481.001583
+            xmax = 481.149396
+            text = "be"
+        intervals [969]:
+            xmin = 481.149396
+            xmax = 481.506725
+            text = "blended"
+        intervals [970]:
+            xmin = 481.506725
+            xmax = 481.689119
+            text = "in"
+        intervals [971]:
+            xmin = 481.689119
+            xmax = 481.752177
+            text = "or"
+        intervals [972]:
+            xmin = 481.752177
+            xmax = 481.862698
+            text = "if"
+        intervals [973]:
+            xmin = 481.862698
+            xmax = 482.241047
+            text = "people"
+        intervals [974]:
+            xmin = 482.241047
+            xmax = 482.509552
+            text = "will"
+        intervals [975]:
+            xmin = 482.509552
+            xmax = 483.10275
+            text = "<SIL>"
+        intervals [976]:
+            xmin = 483.10275
+            xmax = 483.538823
+            text = "associate"
+        intervals [977]:
+            xmin = 483.538823
+            xmax = 483.66087
+            text = "that"
+        intervals [978]:
+            xmin = 483.66087
+            xmax = 483.860893
+            text = "with"
+        intervals [979]:
+            xmin = 483.860893
+            xmax = 484.477913
+            text = "columbus"
+        intervals [980]:
+            xmin = 484.477913
+            xmax = 494.319719
+            text = "<IVER>"
+        intervals [981]:
+            xmin = 494.319719
+            xmax = 494.618059
+            text = "right"
+        intervals [982]:
+            xmin = 494.618059
+            xmax = 501.631744
+            text = "<IVER>"
+        intervals [983]:
+            xmin = 501.631744
+            xmax = 501.959917
+            text = "uh"
+        intervals [984]:
+            xmin = 501.959917
+            xmax = 502.244696
+            text = "<IVER>"
+        intervals [985]:
+            xmin = 502.244696
+            xmax = 502.431158
+            text = "two"
+        intervals [986]:
+            xmin = 502.431158
+            xmax = 502.484045
+            text = "and"
+        intervals [987]:
+            xmin = 502.484045
+            xmax = 502.519982
+            text = "a"
+        intervals [988]:
+            xmin = 502.519982
+            xmax = 502.731531
+            text = "half"
+        intervals [989]:
+            xmin = 502.731531
+            xmax = 506.934047
+            text = "<IVER>"
+        intervals [990]:
+            xmin = 506.934047
+            xmax = 507.443936
+            text = "yes"
+        intervals [991]:
+            xmin = 507.443936
+            xmax = 508.239281
+            text = "<IVER>"
+        intervals [992]:
+            xmin = 508.239281
+            xmax = 508.636615
+            text = "yes"
+        intervals [993]:
+            xmin = 508.636615
+            xmax = 523.022671
+            text = "<IVER>"
+        intervals [994]:
+            xmin = 523.022671
+            xmax = 523.455941
+            text = "cosi's"
+        intervals [995]:
+            xmin = 523.455941
+            xmax = 523.629719
+            text = "going"
+        intervals [996]:
+            xmin = 523.629719
+            xmax = 523.679695
+            text = "to"
+        intervals [997]:
+            xmin = 523.679695
+            xmax = 523.778012
+            text = "be"
+        intervals [998]:
+            xmin = 523.778012
+            xmax = 524.081097
+            text = "opening"
+        intervals [999]:
+            xmin = 524.081097
+            xmax = 524.398422
+            text = "up"
+        intervals [1000]:
+            xmin = 524.398422
+            xmax = 524.55166
+            text = "on"
+        intervals [1001]:
+            xmin = 524.55166
+            xmax = 524.625567
+            text = "the"
+        intervals [1002]:
+            xmin = 524.625567
+            xmax = 525.363956
+            text = "sixth"
+        intervals [1003]:
+            xmin = 525.363956
+            xmax = 525.709759
+            text = "um"
+        intervals [1004]:
+            xmin = 525.709759
+            xmax = 525.880188
+            text = "<SIL>"
+        intervals [1005]:
+            xmin = 525.880188
+            xmax = 526.127434
+            text = "looking"
+        intervals [1006]:
+            xmin = 526.127434
+            xmax = 526.31932
+            text = "forward"
+        intervals [1007]:
+            xmin = 526.31932
+            xmax = 526.402041
+            text = "to"
+        intervals [1008]:
+            xmin = 526.402041
+            xmax = 526.639357
+            text = "doing"
+        intervals [1009]:
+            xmin = 526.639357
+            xmax = 526.949901
+            text = "that"
+        intervals [1010]:
+            xmin = 526.949901
+            xmax = 527.0889
+            text = "we"
+        intervals [1011]:
+            xmin = 527.0889
+            xmax = 527.352008
+            text = "had"
+        intervals [1012]:
+            xmin = 527.352008
+            xmax = 527.571667
+            text = "a"
+        intervals [1013]:
+            xmin = 527.571667
+            xmax = 527.875431
+            text = "um"
+        intervals [1014]:
+            xmin = 527.875431
+            xmax = 528.704
+            text = "<VOCNOISE>"
+        intervals [1015]:
+            xmin = 528.704
+            xmax = 528.988101
+            text = "uh"
+        intervals [1016]:
+            xmin = 528.988101
+            xmax = 529.332547
+            text = "seasons"
+        intervals [1017]:
+            xmin = 529.332547
+            xmax = 529.740729
+            text = "pass"
+        intervals [1018]:
+            xmin = 529.740729
+            xmax = 530.146199
+            text = "to"
+        intervals [1019]:
+            xmin = 530.146199
+            xmax = 530.580148
+            text = "wyandotte"
+        intervals [1020]:
+            xmin = 530.580148
+            xmax = 530.948325
+            text = "lake"
+        intervals [1021]:
+            xmin = 530.948325
+            xmax = 531.164621
+            text = "spent"
+        intervals [1022]:
+            xmin = 531.164621
+            xmax = 531.197167
+            text = "a"
+        intervals [1023]:
+            xmin = 531.197167
+            xmax = 531.357864
+            text = "lot"
+        intervals [1024]:
+            xmin = 531.357864
+            xmax = 531.398546
+            text = "of"
+        intervals [1025]:
+            xmin = 531.398546
+            xmax = 531.694174
+            text = "time"
+        intervals [1026]:
+            xmin = 531.694174
+            xmax = 531.762656
+            text = "at"
+        intervals [1027]:
+            xmin = 531.762656
+            xmax = 531.814187
+            text = "the"
+        intervals [1028]:
+            xmin = 531.814187
+            xmax = 532.308481
+            text = "pools"
+        intervals [1029]:
+            xmin = 532.308481
+            xmax = 532.445446
+            text = "<VOCNOISE>"
+        intervals [1030]:
+            xmin = 532.445446
+            xmax = 532.797351
+            text = "um"
+        intervals [1031]:
+            xmin = 532.797351
+            xmax = 533.166885
+            text = "<VOCNOISE>"
+        intervals [1032]:
+            xmin = 533.166885
+            xmax = 533.454375
+            text = "different"
+        intervals [1033]:
+            xmin = 533.454375
+            xmax = 533.697115
+            text = "swim"
+        intervals [1034]:
+            xmin = 533.697115
+            xmax = 534.150726
+            text = "centers"
+        intervals [1035]:
+            xmin = 534.150726
+            xmax = 534.632777
+            text = "hunter"
+        intervals [1036]:
+            xmin = 534.632777
+            xmax = 534.813853
+            text = "<SIL>"
+        intervals [1037]:
+            xmin = 534.813853
+            xmax = 535.103378
+            text = "different"
+        intervals [1038]:
+            xmin = 535.103378
+            xmax = 535.28645
+            text = "rec"
+        intervals [1039]:
+            xmin = 535.28645
+            xmax = 535.625472
+            text = "centers"
+        intervals [1040]:
+            xmin = 535.625472
+            xmax = 535.71633
+            text = "the"
+        intervals [1041]:
+            xmin = 535.71633
+            xmax = 535.929235
+            text = "y"
+        intervals [1042]:
+            xmin = 535.929235
+            xmax = 536.809336
+            text = "programs"
+        intervals [1043]:
+            xmin = 536.809336
+            xmax = 536.998
+            text = "are"
+        intervals [1044]:
+            xmin = 536.998
+            xmax = 537.478
+            text = "excellent"
+        intervals [1045]:
+            xmin = 537.478
+            xmax = 537.688
+            text = "even"
+        intervals [1046]:
+            xmin = 537.688
+            xmax = 537.804705
+            text = "here"
+        intervals [1047]:
+            xmin = 537.804705
+            xmax = 537.86166
+            text = "at"
+        intervals [1048]:
+            xmin = 537.86166
+            xmax = 538.096941
+            text = "ohio"
+        intervals [1049]:
+            xmin = 538.096941
+            xmax = 538.390534
+            text = "state"
+        intervals [1050]:
+            xmin = 538.390534
+            xmax = 538.54445
+            text = "they've"
+        intervals [1051]:
+            xmin = 538.54445
+            xmax = 538.781766
+            text = "got"
+        intervals [1052]:
+            xmin = 538.781766
+            xmax = 539.024505
+            text = "the"
+        intervals [1053]:
+            xmin = 539.024505
+            xmax = 539.320811
+            text = "um"
+        intervals [1054]:
+            xmin = 539.320811
+            xmax = 539.87545
+            text = "<VOCNOISE>"
+        intervals [1055]:
+            xmin = 539.87545
+            xmax = 540.215828
+            text = "um"
+        intervals [1056]:
+            xmin = 540.215828
+            xmax = 541.194246
+            text = "<SIL>"
+        intervals [1057]:
+            xmin = 541.194246
+            xmax = 541.315616
+            text = "<VOCNOISE>"
+        intervals [1058]:
+            xmin = 541.315616
+            xmax = 541.776007
+            text = "recreational"
+        intervals [1059]:
+            xmin = 541.776007
+            xmax = 542.383535
+            text = "sports"
+        intervals [1060]:
+            xmin = 542.383535
+            xmax = 542.657464
+            text = "on"
+        intervals [1061]:
+            xmin = 542.657464
+            xmax = 542.963262
+            text = "sunday"
+        intervals [1062]:
+            xmin = 542.963262
+            xmax = 543.460946
+            text = "afternoons"
+        intervals [1063]:
+            xmin = 543.460946
+            xmax = 543.599267
+            text = "where"
+        intervals [1064]:
+            xmin = 543.599267
+            xmax = 543.729125
+            text = "they"
+        intervals [1065]:
+            xmin = 543.729125
+            xmax = 544.029125
+            text = "can"
+        intervals [1066]:
+            xmin = 544.029125
+            xmax = 544.396647
+            text = "go"
+        intervals [1067]:
+            xmin = 544.396647
+            xmax = 545.087573
+            text = "<VOCNOISE>"
+        intervals [1068]:
+            xmin = 545.087573
+            xmax = 545.526946
+            text = "um"
+        intervals [1069]:
+            xmin = 545.526946
+            xmax = 546.013103
+            text = "<SIL>"
+        intervals [1070]:
+            xmin = 546.013103
+            xmax = 546.12159
+            text = "we"
+        intervals [1071]:
+            xmin = 546.12159
+            xmax = 546.251775
+            text = "go"
+        intervals [1072]:
+            xmin = 546.251775
+            xmax = 546.346023
+            text = "to"
+        intervals [1073]:
+            xmin = 546.346023
+            xmax = 546.471461
+            text = "the"
+        intervals [1074]:
+            xmin = 546.471461
+            xmax = 546.676908
+            text = "zoo"
+        intervals [1075]:
+            xmin = 546.676908
+            xmax = 546.772512
+            text = "a"
+        intervals [1076]:
+            xmin = 546.772512
+            xmax = 547.115602
+            text = "lot"
+        intervals [1077]:
+            xmin = 547.115602
+            xmax = 547.164422
+            text = "<SIL>"
+        intervals [1078]:
+            xmin = 547.164422
+            xmax = 547.931289
+            text = "libraries"
+        intervals [1079]:
+            xmin = 547.931289
+            xmax = 548.333369
+            text = "have"
+        intervals [1080]:
+            xmin = 548.333369
+            xmax = 548.65883
+            text = "story"
+        intervals [1081]:
+            xmin = 548.65883
+            xmax = 549.089388
+            text = "times"
+        intervals [1082]:
+            xmin = 549.089388
+            xmax = 549.323991
+            text = "reading"
+        intervals [1083]:
+            xmin = 549.323991
+            xmax = 550.027123
+            text = "hours"
+        intervals [1084]:
+            xmin = 550.027123
+            xmax = 550.275287
+            text = "those"
+        intervals [1085]:
+            xmin = 550.275287
+            xmax = 550.509212
+            text = "type"
+        intervals [1086]:
+            xmin = 550.509212
+            xmax = 550.548538
+            text = "of"
+        intervals [1087]:
+            xmin = 550.548538
+            xmax = 551.110637
+            text = "things"
+        intervals [1088]:
+            xmin = 551.110637
+            xmax = 551.701213
+            text = "<VOCNOISE>"
+        intervals [1089]:
+            xmin = 551.701213
+            xmax = 552.15618
+            text = "um"
+        intervals [1090]:
+            xmin = 552.15618
+            xmax = 553.264782
+            text = "<SIL>"
+        intervals [1091]:
+            xmin = 553.264782
+            xmax = 553.54278
+            text = "just"
+        intervals [1092]:
+            xmin = 553.54278
+            xmax = 553.765178
+            text = "<VOCNOISE>"
+        intervals [1093]:
+            xmin = 553.765178
+            xmax = 553.935367
+            text = "all"
+        intervals [1094]:
+            xmin = 553.935367
+            xmax = 554.306935
+            text = "kind"
+        intervals [1095]:
+            xmin = 554.306935
+            xmax = 554.393725
+            text = "of"
+        intervals [1096]:
+            xmin = 554.393725
+            xmax = 554.872688
+            text = "community"
+        intervals [1097]:
+            xmin = 554.872688
+            xmax = 555.1789
+            text = "things"
+        intervals [1098]:
+            xmin = 555.1789
+            xmax = 555.527414
+            text = "easter"
+        intervals [1099]:
+            xmin = 555.527414
+            xmax = 555.635901
+            text = "egg"
+        intervals [1100]:
+            xmin = 555.635901
+            xmax = 555.953226
+            text = "hunts"
+        intervals [1101]:
+            xmin = 555.953226
+            xmax = 556.026455
+            text = "at"
+        intervals [1102]:
+            xmin = 556.026455
+            xmax = 556.160029
+            text = "the"
+        intervals [1103]:
+            xmin = 556.160029
+            xmax = 556.404803
+            text = "rec"
+        intervals [1104]:
+            xmin = 556.404803
+            xmax = 557.405596
+            text = "centers"
+        intervals [1105]:
+            xmin = 557.405596
+            xmax = 557.644945
+            text = "<IVER>"
+        intervals [1106]:
+            xmin = 557.644945
+            xmax = 558.030752
+            text = "um"
+        intervals [1107]:
+            xmin = 558.030752
+            xmax = 559.815363
+            text = "<IVER>"
+        intervals [1108]:
+            xmin = 559.815363
+            xmax = 560.239141
+            text = "yeah"
+        intervals [1109]:
+            xmin = 560.239141
+            xmax = 567.596594
+            text = "<IVER>"
+        intervals [1110]:
+            xmin = 567.596594
+            xmax = 567.930192
+            text = "um"
+        intervals [1111]:
+            xmin = 567.930192
+            xmax = 568.489578
+            text = "<SIL>"
+        intervals [1112]:
+            xmin = 568.489578
+            xmax = 568.670616
+            text = "up"
+        intervals [1113]:
+            xmin = 568.670616
+            xmax = 569.365611
+            text = "until"
+        intervals [1114]:
+            xmin = 569.365611
+            xmax = 569.74735
+            text = "<SIL>"
+        intervals [1115]:
+            xmin = 569.74735
+            xmax = 570.582437
+            text = "march"
+        intervals [1116]:
+            xmin = 570.582437
+            xmax = 570.762437
+            text = "he"
+        intervals [1117]:
+            xmin = 570.762437
+            xmax = 570.891209
+            text = "was"
+        intervals [1118]:
+            xmin = 570.891209
+            xmax = 570.988848
+            text = "at"
+        intervals [1119]:
+            xmin = 570.988848
+            xmax = 571.209212
+            text = "home"
+        intervals [1120]:
+            xmin = 571.209212
+            xmax = 571.378723
+            text = "with"
+        intervals [1121]:
+            xmin = 571.378723
+            xmax = 571.612437
+            text = "my"
+        intervals [1122]:
+            xmin = 571.612437
+            xmax = 571.762437
+            text = "aunt"
+        intervals [1123]:
+            xmin = 571.762437
+            xmax = 571.912437
+            text = "with"
+        intervals [1124]:
+            xmin = 571.912437
+            xmax = 572.228312
+            text = "family"
+        intervals [1125]:
+            xmin = 572.228312
+            xmax = 572.572437
+            text = "watching"
+        intervals [1126]:
+            xmin = 572.572437
+            xmax = 572.762437
+            text = "him"
+        intervals [1127]:
+            xmin = 572.762437
+            xmax = 572.855502
+            text = "in"
+        intervals [1128]:
+            xmin = 572.855502
+            xmax = 573.022979
+            text = "our"
+        intervals [1129]:
+            xmin = 573.022979
+            xmax = 573.422347
+            text = "home"
+        intervals [1130]:
+            xmin = 573.422347
+            xmax = 573.919353
+            text = "<VOCNOISE>"
+        intervals [1131]:
+            xmin = 573.919353
+            xmax = 574.010211
+            text = "an"
+        intervals [1132]:
+            xmin = 574.010211
+            xmax = 574.156669
+            text = "then"
+        intervals [1133]:
+            xmin = 574.156669
+            xmax = 574.447549
+            text = "my"
+        intervals [1134]:
+            xmin = 574.447549
+            xmax = 575.110676
+            text = "grandfather"
+        intervals [1135]:
+            xmin = 575.110676
+            xmax = 575.356128
+            text = "who's"
+        intervals [1136]:
+            xmin = 575.356128
+            xmax = 575.612437
+            text = "ninety"
+        intervals [1137]:
+            xmin = 575.612437
+            xmax = 575.91348
+            text = "five"
+        intervals [1138]:
+            xmin = 575.91348
+            xmax = 576.258604
+            text = "got"
+        intervals [1139]:
+            xmin = 576.258604
+            xmax = 576.494564
+            text = "<VOCNOISE>"
+        intervals [1140]:
+            xmin = 576.494564
+            xmax = 576.782732
+            text = "um"
+        intervals [1141]:
+            xmin = 576.782732
+            xmax = 576.927834
+            text = "<SIL>"
+        intervals [1142]:
+            xmin = 576.927834
+            xmax = 577.221427
+            text = "ill"
+        intervals [1143]:
+            xmin = 577.221427
+            xmax = 577.61198
+            text = "<SIL>"
+        intervals [1144]:
+            xmin = 577.61198
+            xmax = 577.895402
+            text = "and"
+        intervals [1145]:
+            xmin = 577.895402
+            xmax = 578.161687
+            text = "my"
+        intervals [1146]:
+            xmin = 578.161687
+            xmax = 578.346979
+            text = "aunt"
+        intervals [1147]:
+            xmin = 578.346979
+            xmax = 578.597856
+            text = "had"
+        intervals [1148]:
+            xmin = 578.597856
+            xmax = 578.841687
+            text = "to"
+        intervals [1149]:
+            xmin = 578.841687
+            xmax = 579.182329
+            text = "choose"
+        intervals [1150]:
+            xmin = 579.182329
+            xmax = 579.642721
+            text = "between"
+        intervals [1151]:
+            xmin = 579.642721
+            xmax = 579.827149
+            text = "<SIL>"
+        intervals [1152]:
+            xmin = 579.827149
+            xmax = 579.950553
+            text = "my"
+        intervals [1153]:
+            xmin = 579.950553
+            xmax = 580.179054
+            text = "son"
+        intervals [1154]:
+            xmin = 580.179054
+            xmax = 580.350599
+            text = "and"
+        intervals [1155]:
+            xmin = 580.350599
+            xmax = 580.484174
+            text = "my"
+        intervals [1156]:
+            xmin = 580.484174
+            xmax = 581.132383
+            text = "grandfather"
+        intervals [1157]:
+            xmin = 581.132383
+            xmax = 581.223919
+            text = "and"
+        intervals [1158]:
+            xmin = 581.223919
+            xmax = 581.678887
+            text = "<VOCNOISE>"
+        intervals [1159]:
+            xmin = 581.678887
+            xmax = 581.998924
+            text = "um"
+        intervals [1160]:
+            xmin = 581.998924
+            xmax = 582.595875
+            text = "<SIL>"
+        intervals [1161]:
+            xmin = 582.595875
+            xmax = 582.806474
+            text = "she's"
+        intervals [1162]:
+            xmin = 582.806474
+            xmax = 583.239744
+            text = "watching"
+        intervals [1163]:
+            xmin = 583.239744
+            xmax = 583.456718
+            text = "<SIL>"
+        intervals [1164]:
+            xmin = 583.456718
+            xmax = 583.824218
+            text = "actually"
+        intervals [1165]:
+            xmin = 583.824218
+            xmax = 583.960504
+            text = "my"
+        intervals [1166]:
+            xmin = 583.960504
+            xmax = 584.393774
+            text = "grandfather's"
+        intervals [1167]:
+            xmin = 584.393774
+            xmax = 584.523959
+            text = "doing"
+        intervals [1168]:
+            xmin = 584.523959
+            xmax = 584.716523
+            text = "quite"
+        intervals [1169]:
+            xmin = 584.716523
+            xmax = 584.875863
+            text = "well"
+        intervals [1170]:
+            xmin = 584.875863
+            xmax = 585.048765
+            text = "now"
+        intervals [1171]:
+            xmin = 585.048765
+            xmax = 585.211495
+            text = "but"
+        intervals [1172]:
+            xmin = 585.211495
+            xmax = 585.528142
+            text = "she"
+        intervals [1173]:
+            xmin = 585.528142
+            xmax = 585.949207
+            text = "<VOCNOISE>"
+        intervals [1174]:
+            xmin = 585.949207
+            xmax = 586.18381
+            text = "um"
+        intervals [1175]:
+            xmin = 586.18381
+            xmax = 586.295009
+            text = "<SIL>"
+        intervals [1176]:
+            xmin = 586.295009
+            xmax = 586.588602
+            text = "watched"
+        intervals [1177]:
+            xmin = 586.588602
+            xmax = 586.764894
+            text = "him"
+        intervals [1178]:
+            xmin = 586.764894
+            xmax = 586.988648
+            text = "so"
+        intervals [1179]:
+            xmin = 586.988648
+            xmax = 587.16833
+            text = "we"
+        intervals [1180]:
+            xmin = 587.16833
+            xmax = 587.266646
+            text = "<VOCNOISE>"
+        intervals [1181]:
+            xmin = 587.266646
+            xmax = 587.397509
+            text = "now"
+        intervals [1182]:
+            xmin = 587.397509
+            xmax = 587.60838
+            text = "have"
+        intervals [1183]:
+            xmin = 587.60838
+            xmax = 588.007748
+            text = "him"
+        intervals [1184]:
+            xmin = 588.007748
+            xmax = 588.073518
+            text = "<SIL>"
+        intervals [1185]:
+            xmin = 588.073518
+            xmax = 588.245741
+            text = "in"
+        intervals [1186]:
+            xmin = 588.245741
+            xmax = 588.326429
+            text = "a"
+        intervals [1187]:
+            xmin = 588.326429
+            xmax = 588.546793
+            text = "day"
+        intervals [1188]:
+            xmin = 588.546793
+            xmax = 588.953619
+            text = "care"
+        intervals [1189]:
+            xmin = 588.953619
+            xmax = 589.692687
+            text = "<VOCNOISE>"
+        intervals [1190]:
+            xmin = 589.692687
+            xmax = 590.024928
+            text = "um"
+        intervals [1191]:
+            xmin = 590.024928
+            xmax = 590.726026
+            text = "<SIL>"
+        intervals [1192]:
+            xmin = 590.726026
+            xmax = 590.766708
+            text = "<VOCNOISE>"
+        intervals [1193]:
+            xmin = 590.766708
+            xmax = 590.886722
+            text = "in"
+        intervals [1194]:
+            xmin = 590.886722
+            xmax = 591.313173
+            text = "hilliard"
+        intervals [1195]:
+            xmin = 591.313173
+            xmax = 595.224847
+            text = "<IVER>"
+        intervals [1196]:
+            xmin = 595.224847
+            xmax = 595.484537
+            text = "oh"
+        intervals [1197]:
+            xmin = 595.484537
+            xmax = 595.595736
+            text = "<SIL>"
+        intervals [1198]:
+            xmin = 595.595736
+            xmax = 596.178854
+            text = "definitely"
+        intervals [1199]:
+            xmin = 596.178854
+            xmax = 596.649417
+            text = "<LAUGH>"
+        intervals [1200]:
+            xmin = 596.649417
+            xmax = 596.954536
+            text = "<IVER>"
+        intervals [1201]:
+            xmin = 596.954536
+            xmax = 597.4595
+            text = "definitely"
+        intervals [1202]:
+            xmin = 597.4595
+            xmax = 619.380158
+            text = "<IVER>"
+        intervals [1203]:
+            xmin = 619.380158
+            xmax = 619.567298
+            text = "i"
+        intervals [1204]:
+            xmin = 619.567298
+            xmax = 619.764609
+            text = "think"
+        intervals [1205]:
+            xmin = 619.764609
+            xmax = 619.791731
+            text = "it"
+        intervals [1206]:
+            xmin = 619.791731
+            xmax = 619.917169
+            text = "was"
+        intervals [1207]:
+            xmin = 619.917169
+            xmax = 620.172113
+            text = "more"
+        intervals [1208]:
+            xmin = 620.172113
+            xmax = 620.415531
+            text = "just"
+        intervals [1209]:
+            xmin = 620.415531
+            xmax = 620.455536
+            text = "a"
+        intervals [1210]:
+            xmin = 620.455536
+            xmax = 620.825747
+            text = "family"
+        intervals [1211]:
+            xmin = 620.825747
+            xmax = 621.416324
+            text = "preference"
+        intervals [1212]:
+            xmin = 621.416324
+            xmax = 621.606854
+            text = "i"
+        intervals [1213]:
+            xmin = 621.606854
+            xmax = 621.751955
+            text = "i"
+        intervals [1214]:
+            xmin = 621.751955
+            xmax = 622.19743
+            text = "preferred"
+        intervals [1215]:
+            xmin = 622.19743
+            xmax = 622.767665
+            text = "family"
+        intervals [1216]:
+            xmin = 622.767665
+            xmax = 623.087702
+            text = "um"
+        intervals [1217]:
+            xmin = 623.087702
+            xmax = 623.108043
+            text = "{E_TRANS}"

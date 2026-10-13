@@ -1,0 +1,1859 @@
+signal s0701.sd
+type 0
+comment created using xlabel Mon Sep 18 16:18:03 2006
+comment F O
+color 122
+font -misc-*-bold-*-*-*-15-*-*-*-*-*-*-*
+separator ;
+nfields 2
+#
+   1.055676 122 {B_TRANS}; B; B; null
+   1.788882 122 <NOISE>; U; U; null
+   2.703089 122 <SIL>; S; S; null
+   4.858234 122 <IVER>; S; S; null
+   5.232187 122 okay; ow k ey; ah ng k ey; JJ
+   5.660951 122 one; w ah n; w ah n; CD
+   5.970311 122 <SIL>; S; S; null
+   6.377022 122 two; t uw; t uw; CD
+   6.795215 122 <SIL>; S; S; null
+   7.158268 122 three; th r iy; th r iy; CD
+   7.500002 122 <SIL>; S; S; null
+   7.787029 122 four; f ow r; f ao r; CD
+   8.079687 122 <SIL>; S; S; null
+   8.384557 122 five; f ay v; f ay; CD
+   10.251101 122 <SIL>; S; S; null
+   10.799750 122 testing; t eh s t ih ng; t eh s t ih ng; NN
+   11.250640 122 <CUTOFF-testi=testing>; U; U; null
+   11.825086 122 <UNKNOWN>; U; U; null
+   13.903764 122 <LAUGH>; U; U; null
+   14.167334 122 <SIL>; S; S; null
+   14.430911 122 <VOCNOISE>; U; U; null
+   14.559492 122 when; w eh n; w eh nx; WRB
+   14.744875 122 i; ay; ay; PRP
+   14.864875 122 was; w ah z; ah z; VBD
+   14.964875 122 a; ey; ey; DT
+   15.194875 122 kid; k ih d; k ih; NN
+   15.414875 122 my; m ay; m ay; PRP$
+   15.755454 122 father; f aa dh er; f aa dh ah r; NN
+   15.914875 122 got; g aa t; g aa; VBD
+   16.107510 122 this; dh ih s; t th ih s; DT
+   16.327343 122 tape; t ey p; t ey p; NN
+   16.604875 122 recorder; r ih k ow r d er; r ih k ah r; NN
+   16.871481 122 <VOCNOISE>; U; U; null
+   17.023000 122 in; ih n; ih n; IN
+   17.093000 122 the; dh iy; dh ih; DT
+   17.406181 122 days; d ey z; d ey s; NNS
+   17.523000 122 when; w eh n; w ih n n; WRB
+   17.626655 122 they; dh ey; ey; PRP
+   17.680559 122 were; w er; w er; VBD
+   17.943000 122 those; dh ow z; dh ow s; DT
+   18.329786 122 big; b ih g; b ih g; JJ
+   18.613601 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   18.750790 122 the; dh iy; dh ah; DT
+   19.088797 122 wheels; w iy l z; w iy l s; NNS
+   19.565651 122 <IVER>; S; S; null
+   19.678517 122 <SIL>; S; S; null
+   19.892089 122 and; ae n d; eh n; CC
+   20.156563 122 god; g aa d; g aa dx; NN
+   20.396563 122 only; ow n l iy; ow n l iy; RB
+   20.636563 122 knows; n ow z; n ow z; VBZ
+   20.757330 122 he'd; hh iy d; hh iy d; PRP_MD
+   20.926563 122 get; g eh t; g eh t; VB
+   20.956563 122 a; ey; ih; DT
+   21.216563 122 half; hh ae f; hh ae f; NN
+   21.250713 122 a; ey; ah; DT
+   21.540946 122 dozen; d ah z ah n; d ah z ih n; NN
+   21.796563 122 drinks; d r ih ng k s; d r ay n k; NNS
+   21.921774 122 in; ih n; s eh nx; IN
+   22.022334 122 him; hh ih m; ih; PRP
+   22.156754 122 then; dh eh n; n eh n; RB
+   22.284280 122 he'd; hh iy d; hh iy; PRP_MD
+   22.440536 122 go; g ow; d g ow; VB
+   22.607125 122 around; ah r aw n d; r aw n; IN
+   22.656563 122 the; dh iy; ah; DT
+   22.792835 122 house; hh aw s; hh aw s; NN
+   22.960726 122 <VOCNOISE>; U; U; null
+   23.585414 122 testing; t eh s t ih ng; t eh s t ih ng; NN
+   24.098393 122 testing; t eh s t ih ng; t eh s t ih ng; NN
+   24.305193 122 say; s ey; s ey; VBP
+   24.375275 122 a; ey; ah; DT
+   24.659741 122 few; f y uw; f y uw; JJ
+   24.944862 122 words; w er d z; w ah r d s; NNS
+   25.086177 122 for; f ow r; f uh; IN
+   25.230804 122 <CUTOFF-po=posterity?>; U; U; null
+   25.369413 122 and; ae n d; ah; CC
+   25.437313 122 we; w iy; n w; PRP
+   25.540690 122 used; y uw z d; iy s; VBD
+   25.644821 122 to; t uw; s ah; TO
+   25.932422 122 think; th ih ng k; th ih n k; VB
+   26.158866 122 get; g eh t; g ih; VB
+   26.472901 122 him; hh ih m; hh ih m; PRP
+   26.568768 122 <SIL>; S; S; null
+   26.817313 122 out; aw t; aw dx; IN
+   26.930748 122 of; ah v; ah; IN
+   27.257313 122 here; hh ih r; hh iy r; RB
+   27.791896 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   29.712465 122 <IVER>; S; S; null
+   29.853798 122 i; ay; ay; PRP
+   30.136584 122 guess; g eh s; g eh s; NN
+   30.337754 122 that's; dh ae t s; dh eh s; DT_VBZ
+   30.538438 122 what; w ah t; w ah dx; WP
+   30.650170 122 it; ih t; ih dx; PRP
+   30.857059 122 is; ih z; ih z; VBZ
+   31.001569 122 but; b ah t; b ah dx; CC
+   31.043155 122 i; ay; eh; PRP
+   31.148438 122 don't; d ow n t; dx ow nx; VBP_RB
+   31.208438 122 have; hh ae v; hh; VBP
+   31.248438 122 a; ey; ae; DT
+   31.558438 122 video; v ih d iy ow; v ih iy ow; NN
+   31.878513 122 camera; k ae m ah r ah; k ae m r; NN
+   32.238438 122 either; ay dh er; iy dh eh r; RB
+   32.322442 122 but; b ah t; b ah dx; CC
+   32.520494 122 i; ay; ay; PRP
+   32.778438 122 as; ae z; ih z; RB
+   32.934794 122 soon; s uw n; s uw nx; RB
+   33.098438 122 as; ae z; ih z; IN
+   33.177033 122 you; y uw; y uw; PRP
+   33.411349 122 said; s eh d; s eh d; VBD
+   33.547667 122 that; dh ae t; dh ae dx; IN
+   33.698438 122 i; ay; ay; PRP
+   33.751956 122 <SIL>; S; S; null
+   33.971323 122 thought; th aa t; SIL th ao tq; NN
+   34.078438 122 i; ay; ay; PRP
+   34.185710 122 could; k uh d; k uh d; MD
+   34.407445 122 just; jh ah s t; jh ih s; RB
+   34.688438 122 see; s iy; s iy; VB
+   34.917556 122 him; hh ih m; hh ih; PRP
+   35.289540 122 yknow; y uw n ow; m y ih nx ow; PRP_VBP
+   35.714813 122 oh; ow; ah; NN
+   36.449033 122 <IVER>; S; S; null
+   36.735687 122 drove; d r ow v; d r ow v; VBD
+   36.865687 122 me; m iy; m iy; PRP
+   37.075188 122 <CUTOFF-n_ah_tq=nuts>; U; U; null
+   37.305687 122 say; s ey; s ey; VB
+   37.386536 122 a; ey; ah; DT
+   37.670389 122 few; f y uw; f y uw; JJ
+   38.019193 122 words; w er d z; w ah r s; NNS
+   38.163195 122 for; f ow r; f er; IN
+   38.980864 122 posterity; p aa s t eh r ah t iy; p aa s t eh r ih dx iy; NN
+   39.175799 122 he'd; hh iy d; hh iy d; PRP_MD
+   39.425687 122 say; s ey; s ey; VBP
+   39.455687 122 and; ae n d; en; CC
+   39.585687 122 we'd; w iy d; w iy d; PRP_MD
+   39.745687 122 say; s ey; s ey; VB
+   39.885687 122 <SIL>; S; S; null
+   40.011156 122 get; g eh t; g ih dx; VB
+   40.184785 122 out; aw t; aw dx; IN
+   40.224811 122 of; ah v; ah; IN
+   40.403109 122 here; hh ih r; hh iy r; RB
+   42.908383 122 <IVER>; S; S; null
+   43.622625 122 no; n ow; n ow; DT
+   43.763375 122 <SIL>; S; S; null
+   43.992736 122 i; ay; ay; PRP
+   44.245372 122 i; ay; ay; PRP
+   44.633375 122 um; ah m; ah m; UH
+   44.935699 122 <NOISE>; U; U; null
+   45.294419 122 <SIL>; S; S; null
+   45.475937 122 have; hh ae v; ae v; VBP
+   45.688084 122 very; v eh r iy; v eh r ih; RB
+   45.806072 122 little; l ih t el; l el; JJ
+   46.345625 122 contact; k aa n t ae k t; k aa n t ae k t; NN
+   46.524865 122 with; w ih th; w ih th; IN
+   46.835625 122 them; dh eh m; dh eh m; PRP
+   46.960423 122 and; ae n d; eh n; CC
+   47.295625 122 so; s ow; s ow; RB
+   47.682447 122 <VOCNOISE>; U; U; null
+   47.956392 122 <SIL>; S; S; null
+   48.121832 122 that'd; dh ae t ah d; dh ae tq; RB
+   48.238750 122 be; b iy; b iy; VB
+   48.438270 122 about; ah b aw t; b aw t; IN
+   48.537729 122 the; dh iy; dh ah; DT
+   50.401026 122 <LAUGH-last_thing_I'd_be_doing>; U; U; null
+   50.950830 122 <SIL>; S; S; null
+   51.258320 122 okay; ow k ey; ow k ey; JJ
+   51.416965 122 where; w eh r; w ey; WRB
+   51.620938 122 are; aa r; r aa r; VBP
+   51.795293 122 we; w iy; w iy; PRP
+   52.552424 122 <IVER>; S; S; null
+   52.689844 122 i'll; ay l; ah l; PRP_MD
+   52.954375 122 start; s t aa r t; s t aa r dx; NN
+   53.279911 122 asking; ae s k ih ng; ae s k ih nx; VBG
+   53.393233 122 you; y uw; y uw; PRP
+   53.934375 122 questions; k w eh s ch ah n z; k w eh s ch ih z; NNS
+   54.097074 122 so; s ow; s ah; RB
+   54.230150 122 that; dh ae t; ah tq; IN
+   54.835291 122 <IVER>; S; S; null
+   55.216776 122 yeah; y ae; n y ae; UH
+   55.580649 122 okay; ow k ey; k ey; NN
+   60.028750 122 <IVER>; S; S; null
+   60.317286 122 uh; ah; ah; UH
+   61.642063 122 <IVER>; S; S; null
+   62.152613 122 eh; eh; eh hh; NN
+   62.383099 122 <VOCNOISE>; U; U; null
+   79.367162 122 <IVER>; S; S; null
+   79.965234 122 convenient; k ah n v iy n iy ah n t; k ih n v iy n y eh t; JJ
+   81.405009 122 <LAUGH>; U; U; null
+   86.729711 122 <IVER>; S; S; null
+   86.911440 122 in; ih n; ih n; IN
+   87.046969 122 what; w ah t; w ah tq; WP
+   87.500807 122 way; w ey; w ey; NN
+   89.544453 122 <IVER>; S; S; null
+   89.754438 122 um-hum; em hh em; ah m hh ah m; UH
+   94.522543 122 <IVER>; S; S; null
+   95.004874 122 right; r ay t; r ay; RB
+   95.436885 122 right; r ay t; r ay tq; RB
+   95.574335 122 <SIL>; S; S; null
+   96.040470 122 tremendous; t r ih m eh n d ah s; ch r ah m eh n dh ih s; JJ
+   96.476608 122 demand; d ih m ae n d; d ih m ae n; NN
+   96.607963 122 right; r ay t; r ay tq; RB
+   96.854158 122 now; n aw; n aa; RB
+   98.986685 122 <IVER>; S; S; null
+   99.470563 122 um-hum; em hh em; ah m hh ah m; UH
+   100.594254 122 <IVER>; S; S; null
+   101.058188 122 um-hum; em hh em; ah m hh ah m; UH
+   118.313377 122 <IVER>; S; S; null
+   118.447312 122 and; ae n d; eh n; CC
+   118.528950 122 you've; y uw v; y uw; PRP_VBP
+   118.677312 122 been; b ih n; b ih; VBN
+   118.941755 122 going; g ow ih ng; n g ow ih ng; VBG
+   118.998950 122 to; t uw; t ah; TO
+   119.201622 122 ohio; ow hh ay ow; ah hh ay; NNP
+   119.467312 122 state; s t ey t; s t ey t; NN
+   119.573399 122 that; dh ae t; dh ae; IN
+   119.717312 122 whole; hh ow l; hh ow l; JJ
+   119.988689 122 time; t ay m; t ay m; NN
+   121.791411 122 <IVER>; S; S; null
+   121.875500 122 you; y uw; y ih; PRP
+   121.985643 122 should; sh uh d; sh; MD
+   122.088844 122 be; b iy; b iy; VB
+   122.348344 122 getting; g eh t ih ng; g eh dx ih ng; VBG
+   122.615500 122 pretty; p r ih t iy; p r ih dx iy; RB
+   122.985664 122 near; n ih r; n iy r; IN
+   125.478716 122 <IVER>; S; S; null
+   125.795914 122 <VOCNOISE>; U; U; null
+   126.213293 122 <IVER>; S; S; null
+   126.517383 122 <VOCNOISE>; U; U; null
+   126.761540 122 excuse; eh k s k y uw z; s k ih s; NN
+   126.879608 122 me; m iy; m iy; PRP
+   131.335290 122 <IVER>; S; S; null
+   131.508596 122 <LAUGH>; U; U; null
+   131.568500 122 <SIL>; S; S; null
+   131.752349 122 i'm; ay m; ay m; PRP_VBP
+   132.186628 122 guessing; g eh s ih ng; g eh s ih ng; VBG
+   133.713777 122 <IVER>; S; S; null
+   133.892736 122 is; ih z; ih z; VBZ
+   134.025750 122 it; ih t; ih tq; PRP
+   137.460788 122 <IVER>; S; S; null
+   137.759593 122 right; r ay t; r ay tq; RB
+   143.478719 122 <IVER>; S; S; null
+   143.752196 122 sounds; s aw n d z; s aw n z; NNS
+   144.016039 122 good; g uh d; g uh; JJ
+   144.715770 122 <IVER>; S; S; null
+   144.879812 122 oh; ow; ow; JJ
+   145.039812 122 i; ay; ay; PRP
+   145.521874 122 yeah; y ae; y eh; UH
+   146.459377 122 exactly; eh g z ae k t l iy; ih g z ae k l iy; RB
+   146.737954 122 <SIL>; S; S; null
+   147.034496 122 <VOCNOISE>; U; U; null
+   147.186063 122 <SIL>; S; S; null
+   147.256063 122 i; ay; ah; PRP
+   147.365513 122 was; w ah z; w ah z; VBD
+   147.516063 122 just; jh ah s t; jh ih s; RB
+   147.723879 122 wondering; w ah n d ah r ih ng; w ah eh r; VBG
+   147.857381 122 how; hh aw; hh aa; WRB
+   147.980282 122 could; k uh d; k ih dx; MD
+   148.086063 122 i; ay; ay; PRP
+   148.218594 122 get; g eh t; g ih dx; VB
+   148.290027 122 a; ey; ih; DT
+   148.506063 122 job; jh ow b; jh aa b; NN
+   148.652175 122 doing; d uw ih ng; d uw; VBG
+   148.777853 122 what; w ah t; w ah; WP
+   148.940704 122 you're; y uw r; y er; PRP_VBP
+   149.204594 122 doing; d uw ih ng; d uw ih n; VBG
+   149.297859 122 <NOISE>; U; U; null
+   149.442861 122 <LAUGH>; U; U; null
+   151.116166 122 <VOCNOISE>; U; U; null
+   156.193937 122 <IVER>; S; S; null
+   156.244782 122 <VOCNOISE>; U; U; null
+   156.473687 122 i; ay; ay; PRP
+   156.573687 122 <CUTOFF-g=grew>; U; U; null
+   157.205809 122 <SIL>; S; S; null
+   157.318754 122 grew; g r uw; g ah r; VBD
+   157.446281 122 up; ah p; uw p; RB
+   157.562318 122 in; ih n; eh n; IN
+   158.011533 122 masillon; m ae s ih l aa n; m ae s ah l ih; NN
+   158.711938 122 ohio; ow hh ay ow; n ow hh ay ow; NNP
+   159.054734 122 i'm; ay m; eh m; PRP_VBP
+   159.161938 122 the; dh iy; dh iy; DT
+   159.385581 122 oldest; ow l d ah s t; ow l ah s t; JJS
+   159.522337 122 of; ah v; ah v; IN
+   159.833685 122 five; f ay v; f ay v; CD
+   160.731938 122 children; ch ih l d r ah n; ch ih l d er ih n; NNS
+   160.831938 122 <SIL>; S; S; null
+   161.215344 122 i; ay; SIL ay; PRP
+   161.643308 122 have; hh ae v; hh ae v; VBP
+   161.967189 122 four; f ow r; f ao r; CD
+   162.331422 122 children; ch ih l d r ah n; ch ih l d r eh m; NNS
+   162.532299 122 my; m ay; m ay; PRP$
+   163.177983 122 own; ow n; ow n; JJ
+   163.265332 122 <SIL>; S; S; null
+   163.833298 122 i'm; ay m; ay m; PRP_VBP
+   164.216078 122 uh; ah; ah; UH
+   164.659642 122 <VOCNOISE>; U; U; null
+   164.718125 122 i; ay; eh; PRP
+   164.962829 122 was; w ah z; w ah s; VBD
+   165.482777 122 <SIL>; S; S; null
+   165.783063 122 <previ=previously>; U; U; null
+   165.833063 122 i; ay; eh; PRP
+   166.002795 122 was; w ah z; w ah s; VBD
+   166.423063 122 married; m ae r iy d; m eh r iy d; VBN
+   166.623063 122 many; m eh n iy; m eh nx iy; JJ
+   166.903063 122 years; y ih r z; y iy r s; NNS
+   167.252115 122 ago; ah g ow; ih g ow; IN
+   167.795452 122 <VOCNOISE>; U; U; null
+   168.148041 122 and; ae n d; en eh n; CC
+   168.323531 122 then; dh eh n; n eh n; RB
+   168.456158 122 i've; ay v; ay v; PRP_VBP
+   168.640442 122 been; b ih n; b ih n; VBN
+   168.892735 122 married; m ae r iy d; m eh r iy d; VBN
+   168.964226 122 to; t uw; t ah; TO
+   169.159500 122 my; m ay; m ay; PRP$
+   169.544411 122 husband; hh ah z b ah n d; hh ah s b ih n; NN
+   169.879500 122 now; n aw; n aw; RB
+   170.342939 122 for; f ow r; f er; IN
+   170.663602 122 twenty; t w eh n t iy; t w ah nx iy; CD
+   170.828713 122 one; w ah n; w ah n; CD
+   171.286829 122 years; y ih r z; y ih r s; NNS
+   171.873252 122 <VOCNOISE>; U; U; null
+   172.093312 122 and; ae n d; eh n; CC
+   172.193312 122 we; w iy; w iy; PRP
+   172.653312 122 have; hh ae v; hh ae v; VBP
+   173.091636 122 um; ah m; ah m; UH
+   173.183341 122 <SIL>; S; S; null
+   173.371127 122 three; th r iy; th r iy; CD
+   173.623312 122 children; ch ih l d r ah n; ch ih l r eh n; NNS
+   173.953312 122 together; t ah g eh dh er; t ah g eh dh ah r; RB
+   174.257615 122 so; s ow; s ow; IN
+   174.296286 122 i; ay; ay; PRP
+   174.503655 122 have; hh ae v; hh eh v; VBP
+   174.566706 122 a; ey; ah; DT
+   174.859009 122 daughter; d aa t er; d aa er; NN
+   174.911768 122 <EXCLUDE-at>; U; U; null
+   175.138499 122 twenty; t w eh n t iy; w eh nx iy; CD
+   175.420997 122 eight; ey t; ey tq; CD
+   175.952359 122 <VOCNOISE>; U; U; null
+   176.222743 122 daughter; d aa t er; d ao er; NN
+   176.249354 122 at; ae t; eh; IN
+   176.600704 122 <SIL>; S; S; null
+   177.056033 122 nineteen; n ay n t iy n; t iy n; JJ
+   177.230286 122 who's; hh uw z; hh uw s; WP_VBZ
+   177.378812 122 a; ey; eh; DT
+   177.798812 122 sophomore; s aa f ah m ow r; s aa f m ow r; NN
+   177.817864 122 at; ae t; ah; IN
+   178.004138 122 ohio; ow hh ay ow; hh ay ow; NNP
+   178.580684 122 wesleyan; w eh s l iy ah n; w eh s l iy ih n; NNP
+   178.778812 122 my; m ay; m ay; PRP$
+   179.019264 122 older; ow l d er; ow l d er; JJR
+   179.308520 122 daughter's; d aa t er z; d ao dx er s; NNS
+   179.328812 122 a; ey; ih; DT
+   179.750051 122 graduate; g r ae d y uw ey t; g r ae jh uw ih t; NN
+   179.948812 122 from; f r ah m; f ah m; IN
+   180.188812 122 ohio; ow hh ay ow; ; NNP
+   180.559683 122 <EXCLUDE-name>; U; U; null
+   180.873584 122 <VOCNOISE>; U; U; null
+   180.954401 122 <SIL>; S; S; null
+   181.021421 122 i'm; ay m; aa; PRP_VBP
+   181.129341 122 a; ey; m ah; DT
+   181.503358 122 graduate; g r ae d y uw ey t; g r ae jh uw ih dx; NN
+   181.554115 122 of; ah v; ah; IN
+   182.133618 122 <EXCLUDE-name>; U; U; null
+   182.704000 122 <VOCNOISE>; U; U; null
+   182.749094 122 i; ay; ay; PRP
+   182.884000 122 have; hh ae v; hh ae v; VBP
+   182.934000 122 a; ey; ah; DT
+   183.193095 122 son; s ah n; s ah n; NN
+   183.646449 122 who's; hh uw z; uw s; WP_VBZ
+   183.699664 122 <SIL>; S; S; null
+   183.989915 122 uh; ah; SIL aa; UH
+   184.244680 122 <CUTOFF-nin=nineteen>; U; U; null
+   184.689906 122 uh; ah; ah; UH
+   184.770723 122 <EXCLUDE-let's>; U; U; null
+   184.944000 122 see; s iy; iy; VB
+   185.253646 122 joe; jh ow; jh ow; NNP
+   185.498063 122 is; ih z; ih s; VBZ
+   185.723738 122 <SIL>; S; S; null
+   185.855819 122 he; hh iy; hh iy; PRP
+   186.052687 122 <SIL>; S; S; null
+   186.692687 122 fifteen; f ih f t iy n; f ih f t iy n; RB
+   186.896073 122 he's; hh iy z; hh iy s; PRP_VBZ
+   187.012687 122 a; ey; eh; DT
+   187.712687 122 sophomore; s aa f ah m ow r; s aa f m ow r; NN
+   187.835802 122 at; ae t; eh tq; IN
+   187.897893 122 <SIL>; S; S; null
+   188.272687 122 <EXCLUDE-name>; U; U; null
+   188.402687 122 high; hh ay; hh ay; JJ
+   188.722687 122 school; s k uw l; s k uw l; NN
+   188.772687 122 and; ae n d; en; CC
+   188.813479 122 i; ay; ah; PRP
+   188.932687 122 have; hh ae v; hh eh v; VBP
+   188.994815 122 an; ae n; en; DT
+   189.062687 122 <SIL>; S; S; null
+   189.212687 122 eighth; ey t th; ey th; JJ
+   189.510263 122 grade; g r ey d; g r ey d; NN
+   189.918775 122 daughter; d aa t er; d ao dx er; NN
+   190.377625 122 <VOCNOISE>; U; U; null
+   190.479064 122 at; ae t; eh t; IN
+   191.323692 122 <EXCLUDE-name>; U; U; null
+   192.154250 122 <VOCNOISE>; U; U; null
+   192.663061 122 and; ae n d; eh n d; CC
+   193.229760 122 um; ah m; aa m; UH
+   193.484250 122 i'm; ay m; aa m; PRP_VBP
+   193.514250 122 a; ey; ah; DT
+   194.019680 122 homemaker; hh ow m m ae k er; hh ow m m ey k er; NN
+   194.142877 122 i; ay; ay; PRP
+   194.184250 122 have; hh ae v; v; VBP
+   194.224250 122 a; ey; ih; DT
+   194.504250 122 degree; d ih g r iy; d ih g r iy; NN
+   194.528719 122 in; ih n; eh; IN
+   195.484250 122 sociology; s ow s iy aa l ah jh iy; s ow s iy aa ah jh iy; NN
+   195.919354 122 <VOCNOISE>; U; U; null
+   196.049437 122 i've; ay v; ay v; PRP_VBP
+   196.131125 122 been; b ih n; b ih n; VBN
+   196.211125 122 at; ae t; ae t; IN
+   196.491125 122 home; hh ow m; hh ow m; NN
+   196.821125 122 since; s ih n s; s ih n; IN
+   197.321125 122 my; m ay; s m ay; PRP$
+   197.521125 122 <VOCNOISE>; U; U; null
+   198.039294 122 a; ey; ah; DT
+   198.482700 122 second; s eh k ah n d; s eh k ih n; JJ
+   198.790265 122 daughter; d aa t er; d d ao t dx er; NN
+   198.993787 122 was; w ah z; w ah s; VBD
+   199.471125 122 born; b ow r n; b ao r n; VBN
+   199.833300 122 <SIL>; S; S; null
+   200.031250 122 with; w ih th; w ih th; IN
+   200.271250 122 my; m ay; m ay; PRP$
+   200.601099 122 second; s eh k ah n d; s eh k ih tq; JJ
+   201.201250 122 marriage; m ae r ih jh; m eh r ih jh; NN
+   201.864935 122 <VOCNOISE>; U; U; null
+   202.162598 122 and; ae n d; ah n; CC
+   202.291250 122 i; ay; ay; PRP
+   202.679507 122 consider; k ah n s ih d er; k ih n s er; VB
+   202.748440 122 it; ih t; dx; PRP
+   202.814589 122 a; ey; ah; DT
+   203.291250 122 luxury; l ah k sh ah r iy; l ah g zh ah r iy; NN
+   203.321250 122 and; ae n d; en; CC
+   203.374942 122 a; ey; eh; DT
+   203.901250 122 privilege; p r ih v ih l ih jh; p r ih v l ih jh; NN
+   204.011250 122 and; ae n d; ih n; CC
+   204.131250 122 i; ay; ay; PRP
+   204.311250 122 just; jh ah s t; jh ih s t; RB
+   204.729915 122 absolutely; ae b s ah l uw t l iy; ae b s ih l uw; RB
+   205.031250 122 love; l ah v; l ah v; NN
+   205.636089 122 <SIL>; S; S; null
+   205.811361 122 being; b iy ih ng; b iy ng; VBG
+   205.888608 122 at; ae t; ih; IN
+   206.447696 122 home; hh ow m; hh aw m; NN
+   206.688188 122 i; ay; ay; PRP
+   206.868188 122 do; d uw; d uw; VBP
+   206.916236 122 a; ey; ah; DT
+   207.195462 122 lot; l aa t; l aa dx; NN
+   207.274608 122 of; ah v; ah v; IN
+   207.778188 122 volunteer; v aa l ah n t ih r; v aa l ah n t iy r; NN
+   208.176868 122 work; w er k; w ah r k; NN
+   208.249050 122 <SIL>; S; S; null
+   208.505485 122 um; ah m; ah m; UH
+   208.958188 122 <VOCNOISE>; U; U; null
+   209.078500 122 i'm; ay m; eh m; PRP_VBP
+   209.218188 122 real; r ih l; r ih l; JJ
+   209.548188 122 involved; ih n v aa l v d; ih n v aa l v; VBN
+   209.777511 122 with; w ih th; d w ih dh; IN
+   210.058188 122 the; dh iy; dh iy; DT
+   210.388516 122 school; s k uw l; s k uw; NN
+   210.978188 122 system; s ih s t ah m; s ih s t ih m; NN
+   211.803420 122 <SIL>; S; S; null
+   211.881438 122 <CUTOFF-C=Columbus?>; U; U; null
+   212.087300 122 with; w ih th; w ih dh; IN
+   212.538479 122 columbus; k ow l ah m b ah s; k l ah m b ah s; NNP
+   213.156087 122 public; p ah b l ih k; p ah b l ih k; JJ
+   213.841267 122 and; ae n d; ae n d; CC
+   214.203976 122 uh; ah; ah; UH
+   214.454548 122 <SIL>; S; S; null
+   214.561438 122 i; ay; ay; PRP
+   214.771438 122 like; l ay k; l ay k; IN
+   215.317625 122 <SIL>; S; S; null
+   215.827625 122 organizing; ow r g ah n ay z ih ng; ao r g ih n ay s iy n; VBG
+   216.227625 122 big; b ih g; b ih g; JJ
+   216.637625 122 projects; p r aa jh eh k t s; p r aa jh eh k t s; NNS
+   216.843105 122 for; f ow r; f ah r; IN
+   217.266599 122 them; dh eh m; dh eh m; PRP
+   217.697625 122 um; ah m; ah m; UH
+   218.030509 122 <SIL>; S; S; null
+   218.151687 122 my; m ay; m ay; PRP$
+   218.811687 122 husband's; hh ah z b ah n d z; hh ah s b ih n z; NNS
+   219.169261 122 director; d ih r eh k t er; d ih r eh k t er; NN
+   219.224346 122 of; ah v; ah v; IN
+   219.651687 122 engineering; eh n jh ih n ih r ih ng; eh n jh ih n iy r ih ng; NN
+   219.815724 122 for; f ow r; f er; IN
+   220.298828 122 liebert; l iy b eh r t; l iy b ah r; NN
+   220.399502 122 <SIL>; S; S; null
+   220.945291 122 <VOCNOISE>; U; U; null
+   221.227723 122 <SIL>; S; S; null
+   221.874146 122 and; ae n d; ae n d; CC
+   222.079688 122 so; s ow; s ow; RB
+   222.279688 122 that's; dh ae t s; dh ah ae s; DT_VBZ
+   222.488316 122 why; w ay; w ay; WRB
+   222.668137 122 i; ay; ay; PRP
+   222.922034 122 know; n ow; n ow; VBP
+   223.035372 122 what; w ah t; w ah tq; WP
+   223.139688 122 you're; y uw r; y er; PRP_VBP
+   223.426924 122 thinking; th ih ng k ih ng; s ih hh; NN
+   223.589432 122 yeah; y ae; y aa; UH
+   223.621685 122 <SIL>; S; S; null
+   223.730586 122 and; ae n d; SIL aa n; CC
+   223.966759 122 whenever; w eh n eh v er; w eh nx eh v er; WRB
+   224.029688 122 i; ay; ay; PRP
+   224.369688 122 complain; k ah m p l ey n; k ah m p l ey n; VBP
+   224.549688 122 about; ah b aw t; b aw t; IN
+   224.639688 122 the; dh iy; dh ah; DT
+   224.908909 122 weather; w eh dh er; w eh dh ah r; NN
+   224.989322 122 in; ih n; ih ih n; IN
+   225.461664 122 columbus; k ow l ah m b ah s; k ah l ah m b ih s; NNP
+   225.629688 122 he; hh iy; hh iy; PRP
+   225.879688 122 always; aa l w ey z; ao l w ey s; RB
+   226.062538 122 says; s ey z; s eh s; VBZ
+   226.149688 122 we'll; w iy l; w ah; PRP_MD
+   226.319688 122 go; g ow; k ow; VBP
+   226.649484 122 anywhere; eh n iy w eh r; eh n iy w eh r; RB
+   226.806506 122 you; y uw; y uw; PRP
+   227.129688 122 want; w aa n t; w aa t; NN
+   227.568360 122 <VOCNOISE>; U; U; null
+   227.676500 122 where; w eh r; w er; WRB
+   227.846500 122 would; w uh d; w uh d ch; MD
+   227.906500 122 you; y uw; uw; PRP
+   228.116500 122 like; l ay k; l ay k; VB
+   228.266500 122 to; t uw; t ah; TO
+   228.534419 122 live; l ih v; l ih v; VB
+   228.816500 122 <VOCNOISE>; U; U; null
+   228.937745 122 well; w eh l; w iy l; RB
+   229.010559 122 i; ay; ay; PRP
+   229.197978 122 wanna; w aa n ah; w ah n ah; VBP_TO
+   229.506500 122 stay; s t ey; s t ey; NN
+   229.816500 122 here; hh ih r; hh iy r; RB
+   229.916500 122 i; ay; ay; PRP
+   230.017925 122 don't; d ow n t; d ow; VBP_RB
+   230.246500 122 wanna; w aa n ah; w ah nx ey; VBP_TO
+   230.396500 122 go; g ow; g ow; VBP
+   230.716500 122 anywhere; eh n iy w eh r; eh nx iy w eh; RB
+   230.929684 122 yet; y eh t; r y eh tq; RB
+   231.136500 122 til; t ih l; t ih l; VB
+   231.241204 122 all; aa l; ah l; DT
+   231.436500 122 my; m ay; m ay; PRP$
+   231.747733 122 kids; k ih d z; k ih d s; NNS
+   231.837010 122 are; aa r; er; VBP
+   232.126365 122 ready; r eh d iy; r eh dx iy; JJ
+   232.245401 122 <SIL>; S; S; null
+   232.294155 122 and; ae n d; n; CC
+   232.390397 122 then; dh eh n; eh n; RB
+   232.536500 122 my; m ay; m ay; PRP$
+   232.979875 122 daughters; d aa t er z; d ao dx er s; NNS
+   233.266500 122 always; aa l w ey z; ao l w ey z; RB
+   233.456500 122 say; s ey; s ey; VBP
+   233.791593 122 <VOCNOISE>; U; U; null
+   234.065562 122 okay; ow k ey; ow k ey; JJ
+   234.425562 122 mom; m aa m; m aa m; NN
+   234.526067 122 as; ae z; ih z; RB
+   234.745562 122 soon; s uw n; s uw n; RB
+   234.895562 122 as; ae z; ih s; IN
+   235.035562 122 we're; w iy r; w er; PRP_VBP
+   235.135562 122 all; aa l; aa; DT
+   235.275562 122 done; d ah n; d ah; VBN
+   235.457454 122 with; w ih th; n w ih s; IN
+   235.795562 122 school; s k uw l; s k uw l; NN
+   235.845562 122 <SIL>; S; S; null
+   236.012109 122 <VOCNOISE>; U; U; null
+   236.195089 122 then; dh eh n; dh eh n; RB
+   236.257140 122 we; w iy; w iy; PRP
+   236.465454 122 can; k ae n; k eh tq; MD
+   236.801029 122 all; aa l; ah l; DT
+   236.968186 122 move; m uw v; m uw v; NN
+   237.068861 122 to; t uw; t ih; TO
+   237.726722 122 california; k ae l ih f ow r n y ah; k ae l ah f ao r n y ah; NNP
+   237.844485 122 but; b ah t; b ah; CC
+   237.944313 122 we; w iy; w iy; PRP
+   238.112950 122 have; hh ae v; hh ae f; VBP
+   238.189563 122 to; t uw; t ih; TO
+   238.320627 122 go; g ow; g ow; VB
+   238.434313 122 as; ae z; eh z; IN
+   238.484313 122 a; ey; ey; DT
+   239.077896 122 group; g r uw p; g r uw p; NN
+   239.314313 122 because; b ih k ah z; k ah z; IN
+   239.591411 122 i'm; ay m; ay m; PRP_VBP
+   239.904198 122 real; r ih l; r ih l; JJ
+   240.098580 122 real; r ih l; r ih l; JJ
+   240.504437 122 close; k l ow z; k l ow s; NN
+   240.824313 122 to; t uw; t ah; TO
+   240.883704 122 <SIL>; S; S; null
+   241.029333 122 to; t uw; SIL t ah; TO
+   241.217380 122 my; m ay; m ay; PRP$
+   241.698588 122 children; ch ih l d r ah n; ch ih l dx er ih n; NNS
+   241.972748 122 <IVER>; S; S; null
+   242.124875 122 yeah; y ae; y ey; UH
+   242.571093 122 really; r iy l iy; r iy l iy; RB
+   242.914900 122 close; k l ow z; k l ow s; JJ
+   253.708431 122 <IVER>; S; S; null
+   254.038622 122 <VOCNOISE>; U; U; null
+   254.187709 122 i; ay; aa; PRP
+   254.328687 122 <SIL>; S; S; null
+   254.471838 122 i'm; ay m; ay m; PRP_VBP
+   254.858963 122 sure; sh uw r; sh uh; JJ
+   254.938236 122 it; ih t; r ih tq; PRP
+   255.359370 122 makes; m ey k s; m ey k s; VBZ
+   255.563852 122 it; ih t; ih t; PRP
+   255.668687 122 <SIL>; S; S; null
+   256.205287 122 easier; iy z iy er; iy s iy er; JJR
+   256.617919 122 <VOCNOISE>; U; U; null
+   256.775691 122 but; b ah t; b ah dx; CC
+   257.000250 122 i; ay; ay; PRP
+   257.295870 122 think; th ih ng k; th ih n k; VBP
+   257.532645 122 that; dh ae t; dh ae dx; IN
+   257.577846 122 a; ey; ah; DT
+   257.928695 122 person; p er s ah n; p er s ih n; NN
+   258.064299 122 can; k ae n; k ih nx; MD
+   258.610250 122 establish; ih s t ae b l ih sh; eh s t ae b l ih sh; VB
+   258.658365 122 a; ey; eh; DT
+   259.559549 122 relationship; r ih l ey sh ah n sh ih p; r eh l ey sh ih n sh ih p; NN
+   259.821348 122 <SIL>; S; S; null
+   259.999372 122 <HES-ey>; U; U; null
+   260.126366 122 you; y uw; y uw; PRP
+   260.299279 122 just; jh ah s t; jh ih s t; RB
+   260.472192 122 have; hh ae v; hh ae f; VBP
+   260.553268 122 to; t uw; t ah; TO
+   260.765571 122 put; p uh t; p uh t; VB
+   260.879750 122 the; dh iy; dh iy; DT
+   261.179750 122 effort; eh f er t; eh f er dx; NN
+   261.513989 122 into; ih n t uw; ih n t uw; IN
+   261.651028 122 it; ih t; ih tq; PRP
+   261.734973 122 and; ae n d; en; CC
+   262.236033 122 decide; d ih s ay d; d ih s ay d; VB
+   262.353219 122 to; t uw; t eh; TO
+   262.573003 122 have; hh ae v; hh ae v; VB
+   262.742329 122 that; dh ae t; dh ae tq; DT
+   263.649750 122 relationship; r ih l ey sh ah n sh ih p; r ih l ey sh ih n sh ih p; NN
+   263.769750 122 and; ae n d; eh n; CC
+   263.939750 122 so; s ow; s ow; RB
+   264.122019 122 i; ay; ay; PRP
+   264.335111 122 think; th ih ng k; th ih n k; VBP
+   264.472868 122 that; dh ae t; dh ih dx; IN
+   264.701033 122 even; iy v ah n; iy v ih n; RB
+   264.842377 122 if; ih f; ih f; IN
+   264.949750 122 i; ay; ay; PRP
+   265.089912 122 were; w er; w ah r; VBD
+   265.527576 122 working; w er k ih ng; w ah r k ih ng; VBG
+   265.839277 122 <VOCNOISE>; U; U; null
+   266.045375 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   266.201299 122 with; w ih th; w ah th; IN
+   266.385375 122 my; m ay; m ay; PRP$
+   266.768833 122 oldest; ow l d ah s t; ow l d ih s t; JJS
+   267.136907 122 daughter; d aa t er; d ao dx er; NN
+   267.517173 122 <VOCNOISE>; U; U; null
+   267.659957 122 i; ay; ay; PRP
+   267.958434 122 worked; w er k t; w ah r k t; VBD
+   268.134935 122 but; b ah t; b ah; CC
+   268.195360 122 i; ay; ay; PRP
+   268.529550 122 arranged; ah r ey n jh d; ah r ey n jh; VBD
+   268.728688 122 my; m ay; m ay; PRP$
+   269.058688 122 life; l ay f; l ay f; NN
+   269.482125 122 around; ah r aw n d; ah r aw n t; IN
+   269.782286 122 her; hh er; hh er; PRP
+   270.078688 122 so; s ow; s ow; RB
+   270.331883 122 that; dh ae t; dh ae tq; IN
+   270.478938 122 <SIL>; S; S; null
+   270.677714 122 even; iy v ah n; iy v en; RB
+   270.744440 122 though; dh ow; dh ah; IN
+   270.767399 122 i; ay; ay; PRP
+   270.898938 122 had; hh ae d; hh eh d; VBD
+   270.998434 122 that; dh ae t; dh eh tq; IN
+   271.405964 122 degree; d ih g r iy; d ih g r iy; NN
+   271.488475 122 i; ay; aa; PRP
+   271.696550 122 waited; w ey t ah d; w ey dx eh tq; VBD
+   272.261208 122 tables; t ey b el z; t ey b el s; NNS
+   272.698161 122 because; b ih k ah z; b ih k ah s; IN
+   272.848938 122 when; w eh n; w eh n; WRB
+   273.038938 122 she; sh iy; sh iy; PRP
+   273.375472 122 was; w ah z; w ah s; VBD
+   273.499596 122 <SIL>; S; S; null
+   273.878938 122 little; l ih t el; l ih dx el; RB
+   274.228938 122 before; b ih f ow r; b iy f ao r; IN
+   274.358938 122 she; sh iy; sh iy; PRP
+   274.629183 122 started; s t aa r t ah d; s t aa r tq eh; VBD
+   275.114665 122 school; s k uw l; s k uw l; NN
+   275.624130 122 <VOCNOISE>; U; U; null
+   275.713048 122 i; ay; ay; PRP
+   275.863719 122 could; k uh d; k ih d; MD
+   275.978375 122 go; g ow; g ow; VB
+   276.117715 122 to; t uw; dx uw; TO
+   276.368375 122 work; w er k; w er k; VB
+   276.476456 122 at; ae t; eh tq; IN
+   276.818375 122 five; f ay v; f ay v; CD
+   276.915534 122 in; ih n; ih nx; IN
+   277.002381 122 the; dh iy; iy; DT
+   277.428375 122 evening; iy v n ih ng; iy v n ih ng; NN
+   277.498375 122 and; ae n d; ih n; CC
+   277.638375 122 she; sh iy; sh iy; PRP
+   277.823187 122 went; w eh n t; w eh n t; VBD
+   277.910003 122 to; t uw; t ah; TO
+   278.119507 122 bed; b eh d; b eh dx; NN
+   278.228375 122 at; ae t; eh t; IN
+   278.278375 122 <SIL>; S; S; null
+   278.552154 122 seven; s eh v ah n; SIL s eh v ih n; CD
+   278.888375 122 thirty; th er t iy; th ah r tq iy; CD
+   279.078375 122 so; s ow; s ow; IN
+   279.208375 122 i; ay; ay; PRP
+   279.370808 122 had; hh ae d; hh ae dx; VBD
+   279.476995 122 her; hh er; eh r; PRP
+   279.618375 122 <SIL>; S; S; null
+   279.736730 122 was; w ah z; w ah s; VBD
+   279.902617 122 with; w ih th; w ih dh; IN
+   279.987849 122 her; hh er; ah r; PRP$
+   280.147130 122 all; aa l; ao l; DT
+   280.578375 122 day; d ey; d ey; NN
+   280.971096 122 <VOCNOISE>; U; U; null
+   281.087761 122 then; dh eh n; dh eh; RB
+   281.190750 122 when; w eh n; w eh n; WRB
+   281.290090 122 she; sh iy; sh iy; PRP
+   281.577801 122 started; s t aa r t ah d; s t aa r ih; VBD
+   282.126680 122 school; s k uw l; s k uw l; NN
+   282.300750 122 i; ay; ay; PRP
+   282.680750 122 switched; s w ih ch t; s w ih ch t; VBD
+   282.900849 122 over; ow v er; ow v er; IN
+   282.989824 122 to; t uw; dx ah; TO
+   283.622643 122 lunches; l ah n ch ah z; l ah n ch ih s; NNS
+   284.122587 122 <VOCNOISE>; U; U; null
+   284.445607 122 and; ae n d; ae n d; CC
+   284.675929 122 <SIL>; S; S; null
+   284.904801 122 so; s ow; s ow; RB
+   285.079550 122 i've; ay v; aa v; PRP_VBP
+   285.380500 122 always; aa l w ey z; ao w ey s; RB
+   285.711256 122 arranged; ah r ey n jh d; ah r ey n jh; VBD
+   285.920500 122 my; m ay; m ay; PRP$
+   286.250089 122 life; l ay f; l ay f; NN
+   286.661212 122 around; ah r aw n d; ah r aw n; IN
+   286.826950 122 my; m ay; m ay; PRP$
+   287.453323 122 children; ch ih l d r ah n; ch ih l d r eh n; NNS
+   287.581035 122 <SIL>; S; S; null
+   287.707312 122 so; s ow; s ow; RB
+   287.747640 122 i; ay; ay; PRP
+   287.867162 122 have; hh ae v; hh ae; VBP
+   287.977802 122 an; ae n; v eh nx; DT
+   288.386772 122 opportunity; aa p er t uw n ah t iy; aa p er t uw nx ih dx iy; NN
+   288.456368 122 to; t uw; dx ah; TO
+   288.626125 122 be; b iy; b iy; VB
+   288.724711 122 with; w ih th; w ih; IN
+   289.040500 122 them; dh eh m; dh eh m; PRP
+   295.259590 122 <IVER>; S; S; null
+   295.387375 122 they; dh ey; dh ey; PRP
+   295.699859 122 get; g eh t; g eh t; VBP
+   295.819915 122 <SIL>; S; S; null
+   296.444208 122 better; b eh t er; b eh dx r; JJR
+   296.707375 122 and; ae n d; eh n; CC
+   297.255242 122 better; b eh t er; b eh dx er; JJR
+   297.517375 122 and; ae n d; eh n; CC
+   297.757375 122 better; b eh t er; b eh dx er; JJR
+   298.071612 122 <VOCNOISE>; U; U; null
+   298.196063 122 <SIL>; S; S; null
+   298.398432 122 i; ay; ay; PRP
+   298.536063 122 <CUTOFF-he=hear?>; U; U; null
+   299.077407 122 <IVER>; S; S; null
+   299.286500 122 i'm; ay m; ay m; PRP_VBP
+   299.569637 122 i'm; ay m; ay m; PRP_VBP
+   300.110410 122 really; r iy l iy; r iy l iy; RB
+   300.636500 122 lucky; l ah k iy; l ah k iy; JJ
+   300.976500 122 um; ah m; ah m; UH
+   301.317936 122 <VOCNOISE>; U; U; null
+   301.426500 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   301.916500 122 everyone's; eh v r iy w ah n z; eh v r iy w ah n s; VBZ
+   302.289364 122 always; aa l w ey z; ao l w ey s; RB
+   302.493275 122 <SIL>; S; S; null
+   302.926500 122 crabbing; k r ae b ih ng; k r ae b ih n; VBG
+   303.226500 122 about; ah b aw t; ih b aw t; IN
+   303.396500 122 their; dh eh r; dh eh r; PRP$
+   303.825607 122 horrible; hh aa r ah b el; hh ao r ah b ah l; JJ
+   304.227080 122 kids; k ih d z; k ih t s; NNS
+   304.536500 122 and; ae n d; ae n; CC
+   305.002972 122 <VOCNOISE>; U; U; null
+   305.436885 122 <SIL>; S; S; null
+   305.666539 122 my; m ay; m ay; PRP$
+   305.910938 122 kids; k ih d z; k ih d z; NNS
+   305.993125 122 are; aa r; er; VBP
+   306.694131 122 phenomenal; f ah n aa m ih n el; f ih n aa m n el; JJ
+   306.864704 122 <HES-a>; U; U; null
+   307.041000 122 we; w iy; w iy; PRP
+   307.271000 122 have; hh ae v; hh ae v; VBP
+   307.431000 122 this; dh ih s; dh ih s; DT
+   307.807011 122 arrangement; ah r ey n jh m ah n t; ah r ey n jh m tq; NN
+   308.044141 122 <VOCNOISE>; U; U; null
+   308.116375 122 <SIL>; S; S; null
+   308.296375 122 i; ay; ay; PRP
+   308.498657 122 do; d uw; d uw; VBP
+   308.626375 122 <SIL>; S; S; null
+   309.006375 122 everything; eh v r iy th ih ng; eh v r iy th ih ng; NN
+   309.096375 122 i; ay; ay; PRP
+   309.799788 122 possibly; p aa s ah b l iy; p aa s ih b l iy; RB
+   310.076375 122 can; k ae n; k ae n; MD
+   310.130534 122 to; t uw; t ah; TO
+   310.351022 122 make; m ey k; m ey k; VB
+   310.546446 122 them; dh eh m; dh ae m; PRP
+   310.969871 122 happy; hh ae p iy; hh ae p iy; JJ
+   311.202850 122 <IVER>; S; S; null
+   311.266375 122 and; ae n d; eh n; CC
+   311.436375 122 they; dh ey; dh ey; PRP
+   311.672957 122 do; d uw; d uw; VBP
+   311.836375 122 <SIL>; S; S; null
+   312.225728 122 everything; eh v r iy th ih ng; eh v r iy th ih; NN
+   312.386375 122 they; dh ey; ng ey; PRP
+   312.789996 122 possibly; p aa s ah b l iy; p aa s ih b l iy; RB
+   313.026375 122 can; k ae n; k eh n; MD
+   313.056375 122 to; t uw; ih; TO
+   313.251793 122 make; m ey k; m ey k; VB
+   313.472281 122 me; m iy; m iy; PRP
+   313.776375 122 happy; hh ae p iy; ae p iy; JJ
+   314.164976 122 <VOCNOISE>; U; U; null
+   314.496375 122 and; ae n d; ae n; CC
+   314.656375 122 it's; ih t s; ih t; PRP_VBZ
+   314.956375 122 like; l ay k; s l ay k; IN
+   315.258095 122 <VOCNOISE>; U; U; null
+   315.392813 122 <SIL>; S; S; null
+   315.921903 122 um; ah m; ah m; UH
+   316.359204 122 <SIL>; S; S; null
+   316.592813 122 my; m ay; m ay; PRP$
+   316.832813 122 my; m ay; m ay; PRP$
+   317.173902 122 oldest; ow l d ah s t; ow l dx ih s; JJS
+   317.472813 122 girl; g er l; g ah r l; NN
+   317.762590 122 she; sh iy; sh iy; PRP
+   317.922813 122 <CUTOFF-sh=she>; U; U; null
+   318.032813 122 <SIL>; S; S; null
+   318.172813 122 we're; w iy r; w ah r; PRP_VBP
+   318.815144 122 expecting; eh k s p eh k t ih ng; k s p eh t ih ng; VBG
+   319.022813 122 our; aw er; aa r; PRP$
+   319.335175 122 first; f er s t; f er s t; JJ
+   319.815693 122 grandchild; g r ae n d ch ay l d; g r ae n ch ay l dx; NN
+   319.942813 122 here; hh ih r; iy r; RB
+   320.182813 122 within; w ih th ih n; w ih dh eh nx; IN
+   320.218194 122 a; ey; ah; DT
+   320.512813 122 couple; k ah p el; k ah p el; NN
+   320.911930 122 weeks; w iy k s; w iy k s; NNS
+   321.002813 122 <SIL>; S; S; null
+   321.402813 122 and; ae n d; ih n; CC
+   321.815752 122 <VOCNOISE>; U; U; null
+   321.984202 122 <SIL>; S; S; null
+   322.235935 122 she; sh iy; sh ih; PRP
+   322.284250 122 and; ae n d; en; CC
+   322.655089 122 i; ay; ay; PRP
+   322.906728 122 see; s iy; s; VBP
+   323.044250 122 each; iy ch; iy ih ch; DT
+   323.260163 122 other; ah dh er; ah dh er; JJ
+   323.397942 122 all; aa l; ao l; PDT
+   323.494425 122 the; dh iy; dh ah; DT
+   323.894250 122 time; t ay m; t ay m; NN
+   324.054250 122 my; m ay; m ay; PRP$
+   324.353524 122 daughter; d aa t er; d ao dx er; NN
+   324.534538 122 who; hh uw; hh uw; WP
+   324.757116 122 goes; g ow z; g ow s; VBZ
+   324.844250 122 to; t uw; t uw; TO
+   325.524250 122 <EXCLUDE-name>; U; U; null
+   325.849194 122 chose; ch ow z; ch ow s; VBD
+   325.974250 122 to; t uw; t ah; TO
+   326.154250 122 live; l ih v; l ih v; VB
+   326.234250 122 at; ae t; ah t; IN
+   326.584250 122 home; hh ow m; hh ow m; NN
+   326.844544 122 because; b ih k ah z; b iy k ah; IN
+   327.104250 122 she; sh iy; sh iy; PRP
+   327.340653 122 just; jh ah s t; jh ih s; RB
+   327.574250 122 said; s eh d; s eh dx; VBD
+   327.629796 122 it; ih t; ih tq; PRP
+   327.848213 122 was; w ah z; w ih s; VBD
+   327.907498 122 <SIL>; S; S; null
+   328.124250 122 just; jh ah s t; jh ah s t; RB
+   328.167519 122 a; ey; ah; DT
+   328.594982 122 better; b eh t er; b eh dx er; JJR
+   329.220125 122 situation; s ih ch uw ey sh ah n; s ih ch uw ey sh eh n; NN
+   329.360125 122 for; f ow r; f er; IN
+   329.632291 122 her; hh er; hh er; PRP$
+   329.703016 122 <SIL>; S; S; null
+   330.031681 122 <VOCNOISE>; U; U; null
+   330.279063 122 <SIL>; S; S; null
+   330.899063 122 and; ae n d; eh n d; CC
+   331.329063 122 um; ah m; ah m; UH
+   331.419063 122 <SIL>; S; S; null
+   331.544292 122 it's; ih t s; ih t s; PRP_VBZ
+   331.720635 122 not; n aa t; n aa t; RB
+   331.844364 122 that; dh ae t; dh ih t; IN
+   332.028800 122 these; dh iy z; dh iy s; DT
+   332.313255 122 girls; g er l z; k er l z; NNS
+   332.526022 122 aren't; aa r n t; aa r tq; VBP
+   333.130785 122 independent; ih n d ih p eh n d ah n t; ih n d ah p eh n ih tq; JJ
+   333.192071 122 and; ae n d; ih n; CC
+   333.460337 122 can't; k ae n t; k ae tq; VBP_RB
+   333.600833 122 do; d uw; d uw; VBP
+   333.652868 122 it; ih t; ih dx; PRP
+   333.748839 122 on; aa n; aa n; IN
+   333.855801 122 their; dh eh r; n er; PRP$
+   333.976639 122 <CUTOFF-ow=own>; U; U; null
+   334.049063 122 <SIL>; S; S; null
+   334.238546 122 they're; dh ey er; dh eh r; PRP_VBP
+   334.671903 122 <SIL>; S; S; null
+   334.994790 122 megan; m eh g ae n; m eh g ih n; NNP
+   335.197150 122 could; k uh d; k ah d; MD
+   335.409937 122 my; m ay; m ay; PRP$
+   335.726746 122 second; s eh k ah n d; s eh k ih n; JJ
+   335.924481 122 daughter; d aa t er; d ao er; NN
+   336.079937 122 could; k uh d; k uh dx; MD
+   336.229937 122 have; hh ae v; ah v; VB
+   336.415117 122 lived; l ih v d; l ih v d; VBN
+   336.554682 122 on; aa n; aa nx; IN
+   336.648924 122 her; hh er; er; PRP$
+   336.814856 122 own; ow n; ow n; JJ
+   336.999508 122 from; f r ah m; f ah m; IN
+   337.060794 122 the; dh iy; dh ah; DT
+   337.374741 122 time; t ay m; t ay m; NN
+   337.621616 122 she; sh iy; sh iy; PRP
+   337.911858 122 was; w ah z; w ah s; VBD
+   338.374968 122 <VOCNOISE>; U; U; null
+   338.917866 122 twelve; t w eh l v; t w eh l v; NN
+   339.075705 122 <SIL>; S; S; null
+   339.139938 122 i; ay; ay; PRP
+   339.319938 122 mean; m iy n; m iy n; VBP
+   339.616291 122 she's; sh iy z; sh iy s; PRP_VBZ
+   339.949312 122 just; jh ah s t; jh ah s tq; RB
+   340.024474 122 a; ey; eh; DT
+   340.669938 122 very; v eh r iy; v eh r iy; RB
+   341.299938 122 very; v eh r iy; v eh r iy; RB
+   341.769938 122 mature; m ah ch uw r; m ih ch uw r; JJ
+   342.049938 122 very; v eh r iy; v eh r iy; RB
+   342.541809 122 driven; d r ih v ah n; d r ih v ih n; JJ
+   342.807763 122 <VOCNOISE>; U; U; null
+   342.884660 122 <SIL>; S; S; null
+   343.026750 122 the; dh iy; dh iy; DT
+   343.187044 122 only; ow n l iy; ow l iy; JJ
+   343.496750 122 problem; p r aa b l ah m; p r aa ah m; NN
+   343.686750 122 she; sh iy; sh iy; PRP
+   343.990693 122 has; hh ae z; hh ae z; VBZ
+   344.086750 122 she; sh iy; sh iy; PRP
+   344.245083 122 didn't; d ih d en t; d ih n t; VBP_RB
+   344.386750 122 have; hh ae v; hh ae v; VBP
+   344.430676 122 a; ey; ey; DT
+   344.709351 122 job; jh ow b; jh aa b; NN
+   344.808219 122 to; t uw; d ah; TO
+   345.149142 122 support; s ah p ow r t; s ah p ow r dx; VB
+   345.546750 122 herself; hh er s eh l f; er s eh l f; PRP
+   345.766750 122 other; ah dh er; ah dh ah r; JJ
+   345.919455 122 than; dh ae n; dh eh n; IN
+   346.166750 122 that; dh ae t; n ae t; DT
+   346.301621 122 she; sh iy; sh iy; PRP
+   346.471604 122 could; k uh d; k uh dx; MD
+   346.556595 122 have; hh ae v; eh v; VB
+   346.789016 122 taken; t ey k ah n; t ey k ih; VBN
+   346.953213 122 care; k eh r; k eh r; NN
+   346.977496 122 of; ah v; ah; IN
+   347.281733 122 herself; hh er s eh l f; hh er s eh l f; PRP
+   347.573008 122 <VOCNOISE>; U; U; null
+   347.830872 122 but; b ah t; b ah tq; CC
+   348.337924 122 <SIL>; S; S; null
+   348.567453 122 <CUTOFF-sh-she>; U; U; null
+   348.815489 122 she; sh iy; sh iy; PRP
+   349.280331 122 chooses; ch uw z ah z; ch uw z ih s; VBZ
+   349.383823 122 to; t uw; t ih; TO
+   349.793744 122 <SIL>; S; S; null
+   350.316000 122 still; s t ih l; s t ih l; RB
+   350.506043 122 at; ae t; ae t; IN
+   350.846000 122 home; hh ow m; hh ow m; NN
+   350.974936 122 and; ae n d; ih n; CC
+   351.116000 122 be; b iy; b iy; VB
+   351.146000 122 a; ey; ah; DT
+   351.350742 122 part; p aa r t; p aa r; NN
+   351.486000 122 of; ah v; ah v; IN
+   351.572182 122 our; aw er; aa r; PRP$
+   351.842764 122 life; l ay f; l ay f; NN
+   352.268872 122 and; ae n d; ae n; CC
+   352.623866 122 um; ah m; d ah m; UH
+   352.926824 122 <SIL>; S; S; null
+   353.327494 122 <VOCNOISE>; U; U; null
+   353.429253 122 <SIL>; S; S; null
+   353.634000 122 my; m ay; m ay; PRP$
+   354.398343 122 son; s ah n; s ah n; NN
+   354.886231 122 he's; hh iy z; hh hh iy s; PRP_VBZ
+   355.207050 122 <SIL>; S; S; null
+   355.412936 122 both; b ow th; b ow th; DT
+   355.641892 122 those; dh ow z; dh ow s; DT
+   355.890502 122 kids; k ih d z; k ih d s; NNS
+   356.011000 122 have; hh ae v; hh ae; VBP
+   356.251000 122 four; f ow r; f ao r; CD
+   356.612055 122 points; p oy n t s; p oy n t s; NNS
+   356.671000 122 i; ay; eh; PRP
+   356.881000 122 mean; m iy n; m iy n; VBP
+   357.025445 122 they; dh ey; dh eh; PRP
+   357.412816 122 really; r iy l iy; r r ih l iy; RB
+   357.679348 122 work; w er k; w er k; VBP
+   357.811749 122 hard; hh aa r d; hh aa r; RB
+   357.893272 122 in; ih n; en; IN
+   358.156913 122 school; s k uw l; s k uw l; NN
+   358.351179 122 because; b ih k ah z; k ah s; IN
+   358.487049 122 they; dh ey; dh ey; PRP
+   358.665121 122 know; n ow; n ow; VB
+   358.794632 122 it's; ih t s; t s; PRP_VBZ
+   359.369329 122 important; ih m p ow r t en t; ih m p ao r t en; JJ
+   359.565902 122 and; ae n d; ih n; CC
+   359.771000 122 my; m ay; m ay; PRP$
+   360.263174 122 son; s ah n; s ah n; NN
+   360.574803 122 was; w ah z; w ih s; VBD
+   360.792196 122 uh; ah; aa; UH
+   361.013630 122 <VOCNOISE>; U; U; null
+   361.059884 122 <SIL>; S; S; null
+   361.133813 122 he; hh iy; hh iy; PRP
+   361.262822 122 was; w ah z; w ah s; VBD
+   361.373831 122 the; dh iy; z iy; DT
+   361.490040 122 only; ow n l iy; ow l iy; RB
+   361.783813 122 <CUTOFF-ti=time?>; U; U; null
+   362.050286 122 only; ow n l iy; ow l iy; RB
+   362.276345 122 one; w ah n; w ah n; CD
+   362.454422 122 that; dh ae t; n ae tq; DT
+   362.681643 122 was; w ah z; w ah s; VBD
+   363.161520 122 <VOCNOISE>; U; U; null
+   363.317626 122 <SIL>; S; S; null
+   363.422187 122 in; ih n; en; IN
+   363.702187 122 seventh; s eh v ah n th; s eh v ih n th; JJ
+   363.802187 122 and; ae n d; eh n; CC
+   363.982187 122 eighth; ey t th; ey th; JJ
+   364.546805 122 grade; g r ey d; g r ey d; NN
+   365.079250 122 <SIL>; S; S; null
+   365.395312 122 he; hh iy; hh iy; PRP
+   365.553392 122 <SIL>; S; S; null
+   365.775312 122 took; t uh k; t uh k; VBD
+   365.825312 122 <SIL>; S; S; null
+   366.051193 122 that; dh ae t; dh ae t; DT
+   366.376699 122 time; t ay m; t ay m; NN
+   366.448970 122 to; t uw; t; TO
+   366.656534 122 do; d uw; ah d uw; VB
+   366.758866 122 the; dh iy; dh ih; DT
+   367.275312 122 maturing; m ah ch uw r ih ng; m eh ch uw er ih ng; VBG
+   367.506438 122 that; dh ae t; dh eh t; IN
+   367.785691 122 most; m ow s t; m ow s t; JJS
+   367.858541 122 of; ah v; ah v; IN
+   367.967810 122 his; hh ih z; ih s; PRP$
+   368.230878 122 friends; f r eh n d z; f r eh n s; NNS
+   368.317604 122 are; aa r; er; VBP
+   368.555312 122 doing; d uw ih ng; d uw ih ng; VBG
+   368.645312 122 at; ae t; eh t; IN
+   369.265312 122 sixteen; s ih k s t iy n; s ih k s t iy n; CD
+   369.366395 122 and; ae n d; eh n; CC
+   369.555312 122 so; s ow; s ow; RB
+   369.815312 122 i'm; ay m; ay m; PRP_VBP
+   370.145312 122 really; r iy l iy; r ih l iy; RB
+   370.690972 122 lucky; l ah k iy; l ay k iy; JJ
+   371.051749 122 <VOCNOISE>; U; U; null
+   371.305566 122 that; dh ae t; dh eh tq; IN
+   371.487625 122 we; w iy; w iy; PRP
+   371.753645 122 had; hh ae d; hh ae dx; VBD
+   372.103435 122 our; aw er; aa r; PRP$
+   372.831919 122 <VOCNOISE>; U; U; null
+   373.784688 122 difficulty; d ih f ih k el t iy; d ih f ah k ah l t iy; NN
+   373.948940 122 at; ae t; ae t; IN
+   374.280227 122 that; dh ae t; dh ae t; DT
+   374.757215 122 point; p oy n t; p oy tq; NN
+   374.987901 122 <SIL>; S; S; null
+   375.464688 122 and; ae n d; ae n t; CC
+   375.809479 122 uh; ah; ah; UH
+   376.196270 122 <SIL>; S; S; null
+   376.265072 122 and; ae n d; eh nx; CC
+   376.354689 122 it; ih t; ah tq; PRP
+   376.496336 122 was; w ah z; w ah s; VBD
+   376.951935 122 minimal; m ih n ih m el; m ih nx ah m ah l; JJ
+   377.078054 122 <SIL>; S; S; null
+   377.199964 122 but; b ah t; b ah tq; CC
+   377.370525 122 to; t uw; t ih; TO
+   377.657295 122 me; m iy; m iy; PRP
+   378.021538 122 having; hh ae v ih ng; hh ae v ih ng; VBG
+   378.207563 122 been; b ih n; b ih n; VBN
+   378.381156 122 used; y uw z d; y uw s; VBN
+   378.463257 122 to; t uw; t ah; TO
+   378.842533 122 everything; eh v r iy th ih ng; eh v r iy th iy n; NN
+   379.111962 122 being; b iy ih ng; b iy n g; VBG
+   379.843918 122 perfect; p er f ih k t; p er f eh k t; JJ
+   380.177563 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   380.202381 122 <EXCLUDE-it>; U; U; null
+   380.425556 122 was; w ah z; w ih z; VBD
+   380.677563 122 like; l ay k; l ay k; IN
+   381.013551 122 <VOCNOISE>; U; U; null
+   381.049700 122 <SIL>; S; S; null
+   381.134961 122 it; ih t; ih dx; PRP
+   381.266784 122 was; w ah z; ah z; VBD
+   381.417688 122 like; l ay k; l ay k; IN
+   381.580731 122 for; f ow r; f er; IN
+   381.782507 122 him; hh ih m; hh ih m; PRP
+   381.919534 122 to; t uw; d ah; TO
+   382.267688 122 have; hh ae v; hh ae v; VB
+   382.361253 122 <SIL>; S; S; null
+   382.752094 122 um; ah m; ah m; UH
+   383.722831 122 <IVER>; S; S; null
+   383.807244 122 <VOCNOISE>; U; U; null
+   383.945427 122 for; f ow r; f er; IN
+   384.050897 122 him; hh ih m; hh ih m; PRP
+   384.125500 122 to; t uw; d ah; TO
+   384.273245 122 not; n aa t; n aa; RB
+   384.443228 122 make; m ey k; m ey k; VB
+   384.524750 122 the; dh iy; dh iy; DT
+   384.721825 122 honor; aa n er; aa n er; NN
+   384.905500 122 roll; r ow l; r ow l; NN
+   385.096367 122 every; eh v r iy; eh v r iy; DT
+   385.375500 122 time; t ay m; t ay m; NN
+   385.485500 122 i; ay; ay; PRP
+   385.724837 122 couldn't; k uh d en t; k uh dx ih n t; MD_RB
+   385.887877 122 even; iy v ah n; iy v ih n; RB
+   386.435500 122 imagine; ih m ae jh ih n; ih m ae jh ih n; VB
+   386.560286 122 what; w ah t; w aa tq; WP
+   386.692103 122 was; w ah z; w ah z; VBD
+   387.095500 122 happening; hh ae p ah n ih ng; hh ae p eh n ih ng; VBG
+   387.235004 122 with; w ih th; w ih th; IN
+   387.465500 122 him; hh ih m; hh ih m; PRP
+   387.744945 122 <VOCNOISE>; U; U; null
+   387.854798 122 <SIL>; S; S; null
+   388.055424 122 and; ae n d; eh n; CC
+   388.204875 122 now; n aw; aw; RB
+   388.425449 122 he's; hh iy z; hh iy s; PRP_VBZ
+   388.818022 122 completely; k ah m p l iy t l iy; k ah m p l iy tq iy; RB
+   389.074875 122 back; b ae k; b ae k; RB
+   389.212334 122 on; aa n; ah n; IN
+   389.573107 122 track; t r ae k; t r ae k; NN
+   389.671396 122 and; ae n d; ih n; CC
+   389.909020 122 doing; d uw ih ng; d uw ih ng; VBG
+   390.104875 122 really; r iy l iy; r ih l iy; RB
+   390.394875 122 well; w eh l; w eh l; RB
+   390.714983 122 <VOCNOISE>; U; U; null
+   390.842181 122 <SIL>; S; S; null
+   390.983833 122 and; ae n d; ae m; CC
+   391.194284 122 my; m ay; m ay; PRP$
+   391.372939 122 eighth; ey t th; ey th; JJ
+   391.645254 122 grade; g r ey d; k r ey d; NN
+   392.137271 122 daughter; d aa t er; d ao dx ah r; NN
+   392.628712 122 is; ih z; ih s; VBZ
+   392.986125 122 um; ah m; aa m; UH
+   393.500590 122 <SIL>; S; S; null
+   393.589628 122 <VOCNOISE>; U; U; null
+   393.798922 122 <SIL>; S; S; null
+   394.101302 122 she's; sh iy z; sh iy z; PRP_VBZ
+   394.266081 122 <SIL>; S; S; null
+   394.356854 122 <VOCNOISE>; U; U; null
+   394.391375 122 <SIL>; S; S; null
+   394.541375 122 my; m ay; eh m ay; PRP$
+   394.721375 122 kids; k ih d z; k ih s; NNS
+   394.806085 122 are; aa r; ih r; VBP
+   395.191375 122 involved; ih n v aa l v d; ih n v aa l v t; VBN
+   395.281375 122 in; ih n; ih n; IN
+   395.381363 122 all; aa l; aa; DT
+   395.571003 122 kinds; k ay n d z; k ay n s; NNS
+   395.645581 122 of; ah v; ah v; IN
+   395.931375 122 different; d ih f ah r ah n t; d ih f r eh n t; JJ
+   396.108114 122 things; th ih ng z; th ih ng z; NNS
+   396.334180 122 she's; sh iy z; sh iy z; PRP_VBZ
+   396.455596 122 real; r ih l; r ah l; JJ
+   396.751375 122 involved; ih n v aa l v d; en v aa l v d; VBN
+   396.897311 122 with; w ih th; ih th; IN
+   397.407252 122 theater; th iy ah t er; th iy ih dx er; NN
+   397.447146 122 <SIL>; S; S; null
+   397.740279 122 <VOCNOISE>; U; U; null
+   397.854757 122 <SIL>; S; S; null
+   398.280937 122 um; ah m; ah m; UH
+   399.142913 122 she's; sh iy z; sh iy s; PRP_VBZ
+   399.811680 122 <VOCNOISE>; U; U; null
+   400.131573 122 yeah; y ae; y ah; UH
+   400.463688 122 everything; eh v r iy th ih ng; eh v r iy th ih ng; NN
+   400.600819 122 that; dh ae t; dh ih t; WDT
+   400.843688 122 comes; k ah m z; k ah m s; VBZ
+   401.273688 122 along; ah l aa ng; ah l ay ng; IN
+   401.604186 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   401.829783 122 she; sh iy; sh iy; PRP
+   402.053688 122 wins; w ih n z; w eh n z; VBZ
+   402.158367 122 the; dh iy; dh ah; DT
+   402.604653 122 science; s ay ah n s; s ay eh n s; NN
+   402.833688 122 fair; f eh r; f eh r; JJ
+   403.274574 122 she; sh iy; sh iy; PRP
+   403.523709 122 <ERROR-get=get>; U; U; null
+   403.794423 122 does; d ow z; d ah s; VBZ
+   403.866025 122 the; dh iy; dh ah; DT
+   404.183688 122 power; p aw er; p aw er; NN
+   404.213688 122 of; ah v; ah; IN
+   404.317216 122 the; dh iy; dh ah; DT
+   404.856682 122 pen; p eh n; p eh n; NN
+   405.198019 122 <VOCNOISE>; U; U; null
+   405.244986 122 <SIL>; S; S; null
+   405.845379 122 she; sh iy; sh iy; PRP
+   405.975832 122 <CUTOFF-k=?>; U; U; null
+   406.195062 122 is; ih z; ih z; VBZ
+   406.345062 122 on; aa n; ah n; IN
+   406.640755 122 student; s t uw d en t; s t uw en t; NN
+   406.885062 122 <CUTOFF-coun=council>; U; U; null
+   407.043977 122 they; dh ey; dh ey; PRP
+   407.215062 122 all; aa l; ao l; DT
+   407.555062 122 have; hh ae v; hh ae v; VBP
+   407.975062 122 lots; l aa t s; l aa t s; NNS
+   408.065062 122 of; ah v; ah v; IN
+   408.186666 122 <VOCNOISE>; U; U; null
+   408.585873 122 different; d ih f ah r ah n t; d ih f r eh tq; JJ
+   408.890916 122 kinds; k ay n d z; k ay n z; NNS
+   409.042948 122 of; ah v; ah f; IN
+   409.291103 122 things; th ih ng z; th ih ng s; NNS
+   409.394093 122 that; dh ae t; dh ih t; WDT
+   409.595062 122 they're; dh ey er; dh eh r; PRP_VBP
+   410.085062 122 involved; ih n v aa l v d; ih n v aa v d; VBN
+   410.305062 122 in; ih n; ih n; IN
+   410.662330 122 <VOCNOISE>; U; U; null
+   410.786120 122 <SIL>; S; S; null
+   411.236188 122 and; ae n d; ae n; CC
+   411.356188 122 that; dh ae t; dh eh dx; IN
+   411.475018 122 i'm; ay m; aa; PRP_VBP
+   411.936188 122 incredibly; ih n k r eh d ah b l iy; m ih k r eh l iy; RB
+   412.206188 122 proud; p r aw d; p r aw dx; JJ
+   412.286188 122 of; ah v; ah; IN
+   412.486188 122 them; dh eh m; dh eh m; PRP
+   412.806188 122 because; b ih k ah z; b iy k ah s; IN
+   412.932996 122 they're; dh ey er; dh er; PRP_VBP
+   413.134366 122 just; jh ah s t; jh ih s; RB
+   413.541715 122 <SIL>; S; S; null
+   413.785354 122 they're; dh ey er; dh eh r; PRP_VBP
+   413.877813 122 <SIL>; S; S; null
+   414.008988 122 and; ae n d; ae n; CC
+   414.177813 122 they're; dh ey er; n eh r; PRP_VBP
+   414.477813 122 really; r iy l iy; r ih l iy; RB
+   414.722066 122 <VOCNOISE>; U; U; null
+   414.907813 122 they're; dh ey er; dh eh r; PRP_VBP
+   415.152658 122 not; n aa t; n aa tq; RB
+   415.747813 122 geeky; g iy k iy; g iy k iy; JJ
+   416.007813 122 and; ae n d; ae n; CC
+   416.488575 122 goofy; g uw f iy; g uw f iy; JJ
+   416.546445 122 <SIL>; S; S; null
+   416.787813 122 they're; dh ey er; dh eh r; PRP_VBP
+   417.137813 122 really; r iy l iy; r ih l iy; RB
+   417.675102 122 neat; n iy t; n iy t; JJ
+   418.317859 122 <IVER>; S; S; null
+   418.509125 122 neat; n iy t; n iy; JJ
+   418.935794 122 kids; k ih d z; k ih d s; NNS
+   419.158447 122 that; dh ae t; dh eh t; IN
+   419.468125 122 kids; k ih d z; k ih d z; NNS
+   419.987406 122 like; l ay k; l ay k; IN
+   420.752327 122 <IVER>; S; S; null
+   421.198613 122 so; s ow; s ow; RB
+   422.659098 122 <IVER>; S; S; null
+   422.889062 122 they're; dh ey er; dh eh r; PRP_VBP
+   422.969062 122 <CUTOFF-v=?>; U; U; null
+   423.246183 122 they; dh ey; dh ih ey; PRP
+   423.537939 122 are; aa r; aa r; VBP
+   423.819062 122 they're; dh ey er; dh eh r w; PRP_VBP
+   424.259062 122 wonderful; w ah n d er f uh l; ah n er f ah l; JJ
+   424.659062 122 everybody; eh v r iy b ah d iy; eh v iy b ah dx iy; NN
+   424.841488 122 always; aa l w ey z; eh l w ey s; RB
+   425.020983 122 says; s ey z; s eh z; VBZ
+   425.048447 122 to; t uw; ah; TO
+   425.122011 122 me; m iy; iy; PRP
+   425.496695 122 rachel; r ey ch el; r ey ch ah l; NNP
+   425.594779 122 i; ay; ay; PRP
+   425.729062 122 just; jh ah s t; jh ih s; RB
+   425.978292 122 don't; d ow n t; d ow n; VBP_RB
+   426.148960 122 know; n ow; n ow; VBP
+   426.266661 122 what; w ah t; w ah; WP
+   426.393191 122 you're; y uw r; y er; PRP_VBP
+   426.679062 122 doing; d uw ih ng; d uw ih ng; VBG
+   426.768553 122 will; w ih l; w ih l; MD
+   426.812994 122 you; y uw; ah; PRP
+   427.026141 122 come; k ah m; k ah m; VB
+   427.119062 122 and; ae n d; ih n; CC
+   427.309062 122 take; t ey k; t ey k; VB
+   427.459062 122 care; k eh r; k eh r; NN
+   427.499062 122 of; ah v; ah; IN
+   427.819062 122 mine; m ay n; m ay n; NN
+   428.009062 122 for; f ow r; f ao r; IN
+   428.203839 122 me; m iy; m iy; PRP
+   428.568715 122 <VOCNOISE>; U; U; null
+   428.666800 122 <SIL>; S; S; null
+   428.827563 122 and; ae n d; ae n; CC
+   429.209210 122 it's; ih t s; ey t s; PRP_VBZ
+   429.387563 122 <SIL>; S; S; null
+   429.572064 122 it's; ih t s; ih t s; PRP_VBZ
+   429.701596 122 the; dh iy; dh ah; DT
+   429.897765 122 fact; f ae k t; f ae k; NN
+   430.021352 122 that; dh ae t; dh ae dx; IN
+   430.102763 122 i; ay; ay; PRP
+   430.307563 122 have; hh ae v; hh ae v; VBP
+   430.341109 122 a; ey; eh; DT
+   430.729525 122 tremendous; t r ih m eh n d ah s; ch r ah m eh s; JJ
+   431.109114 122 respect; r ih s p eh k t; r ih s p eh t; NN
+   431.223873 122 for; f ow r; f er; IN
+   431.430834 122 my; m ay; m ay; PRP$
+   431.767563 122 kids; k ih d z; k ih tq s; NNS
+   431.823173 122 i; ay; ah; PRP
+   431.944798 122 mean; m iy n; m eh; JJ
+   432.004630 122 i; ay; ay; PRP
+   432.220416 122 really; r iy l iy; r ih l iy; RB
+   432.527423 122 value; v ae l y uw; v ae l y uw; NN
+   432.691225 122 their; dh eh r; dh eh r; PRP$
+   433.377563 122 opinions; ah p ih n y ah n z; ah p ih n y ih n z; NNS
+   433.807431 122 <VOCNOISE>; U; U; null
+   433.908458 122 <SIL>; S; S; null
+   434.323357 122 and; ae n d; ae n d; CC
+   434.475187 122 i; ay; ay; PRP
+   434.795187 122 treat; t r iy t; t r iy t; VB
+   435.099209 122 them; dh eh m; dh eh m; PRP
+   435.477818 122 everybody; eh v r iy b ah d iy; eh v r iy b ah iy; NN
+   435.616117 122 says; s ey z; s eh z; VBZ
+   435.694585 122 your; y ow r; jh er; PRP$
+   436.022188 122 mom's; m aa m z; m aa m s; NNS
+   436.284076 122 weird; w ih r d; w iy r tq; JJ
+   436.405187 122 she; sh iy; sh iy; PRP
+   436.695187 122 talks; t aa k s; t ao k s; VBZ
+   436.795187 122 to; t uw; t; TO
+   436.948111 122 us; ah s; uw ah s; PRP
+   437.385187 122 strange; s t r ey n jh; s t r ey n jh; JJ
+   437.528773 122 it's; ih t s; ih t s; PRP_VBZ
+   437.823028 122 because; b ih k ah z; b iy k ah s; IN
+   437.915187 122 i; ay; ay; PRP
+   438.110417 122 talk; t aa k; t ao k; NN
+   438.164363 122 to; t uw; t ah; TO
+   438.319338 122 them; dh eh m; dh eh m; PRP
+   438.435187 122 like; l ay k; l ay k; IN
+   438.505187 122 i; ay; eh; PRP
+   438.671509 122 talk; t aa k; t ao k; NN
+   438.897058 122 to; t uw; t iy; TO
+   439.078515 122 you; y uw; y uw; PRP
+   439.513031 122 <VOCNOISE>; U; U; null
+   439.601307 122 <SIL>; S; S; null
+   439.753339 122 at; ae t; ae tq; IN
+   439.895562 122 at; ae t; ae; IN
+   440.477206 122 whatever; w ah t eh v er; w ah tq eh v er; WDT
+   440.864125 122 age; ey jh; ey jh; NN
+   441.014125 122 they; dh ey; dh ey; PRP
+   441.334125 122 are; aa r; aa r; VBP
+   441.504125 122 <SIL>; S; S; null
+   441.723865 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   441.834125 122 i; ay; ay; PRP
+   442.057355 122 don't; d ow n t; dx ow n; VBP_RB
+   442.244125 122 <SIL>; S; S; null
+   442.401633 122 yeah; y ae; y ae; UH
+   442.494125 122 i; ay; ay; PRP
+   442.680194 122 don't; d ow n t; dx ow n; VBP_RB
+   442.949927 122 talk; t aa k; t ao k; NN
+   443.274125 122 down; d aw n; d aw n; IN
+   443.390328 122 to; t uw; t ih; TO
+   443.774125 122 kids; k ih d z; k ih d z; NNS
+   443.954125 122 i; ay; ay; PRP
+   444.243667 122 <SIL>; S; S; null
+   452.625902 122 <IVER>; S; S; null
+   453.099188 122 sure; sh uw r; sh uh r; JJ
+   453.773343 122 <IVER>; S; S; null
+   454.210767 122 sure; sh uw r; sh uh r; JJ
+   457.416565 122 <IVER>; S; S; null
+   457.954655 122 yeah; y ae; y ae; UH
+   458.182711 122 over; ow v er; ow v er; IN
+   458.306307 122 the; dh iy; dh iy; DT
+   458.554465 122 years; y ih r z; y iy r s; NNS
+   458.611500 122 <SIL>; S; S; null
+   458.746618 122 we've; w iy v; w iy v; PRP_VBP
+   458.977381 122 had; hh ae d; hh ae tq; VBD
+   460.152494 122 <SIL>; S; S; null
+   460.887250 122 situations; s ih ch uw ey sh ah n z; s ih ch uw w ey sh ah n s; NNS
+   461.075587 122 like; l ay k; l ay k; IN
+   461.437685 122 that; dh ae t; dh ae; DT
+   461.550660 122 <SIL>; S; S; null
+   461.878962 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   461.927250 122 a; ey; ah; DT
+   462.557250 122 pregnancy; p r eh g n ah n s iy; p r eh g n ih n s iy hh; NN
+   462.747982 122 here; hh ih r; iy r; RB
+   462.835840 122 and; ae n d; ih n; CC
+   463.240424 122 there; dh eh r; n eh r; RB
+   463.266495 122 and; ae n d; eh; CC
+   463.591900 122 things; th ih ng z; th ih ng z; NNS
+   463.745414 122 that; dh ae t; dh eh; WDT
+   464.077250 122 people; p iy p el; p iy p el; NNS
+   464.357601 122 needed; n iy d ah d; n iy dx ih; VBD
+   464.582585 122 to; t uw; t ah; TO
+   464.820106 122 get; g eh t; g eh tq; VB
+   465.137250 122 worked; w er k t; w er k t; VBN
+   465.507250 122 out; aw t; aw dx; RP
+   465.627250 122 or; ow r; er; CC
+   465.940187 122 someone; s ah m w ah n; s ah m w ah n; NN
+   466.130397 122 being; b iy ih ng; b iy ng; VBG
+   466.319653 122 worried; w er iy d; w er iy dx; VBN
+   466.676923 122 about; ah b aw t; ih b aw tq; IN
+   466.787001 122 <SIL>; S; S; null
+   467.263027 122 <VOCNOISE>; U; U; null
+   467.811476 122 i; ay; ay; PRP
+   467.895482 122 uh; ah; ah; UH
+   468.049977 122 i; ay; ay; PRP
+   468.353162 122 <SIL>; S; S; null
+   468.512485 122 a; ey; ah; DT
+   468.721054 122 <SIL>; S; S; null
+   469.047425 122 neighbor; n ey b er; n ey b er; NN
+   469.483857 122 being; b iy ih ng; b iy ng; VBG
+   469.998519 122 abused; ah b y uw z d; ih b y uw s d; VBN
+   470.047764 122 a; ey; ah; DT
+   470.384811 122 child; ch ay l d; ch ay l; NN
+   470.642892 122 being; b iy ih ng; b iy ng; VBG
+   471.105500 122 abused; ah b y uw z d; eh b y uw s d; VBN
+   471.200310 122 and; ae n d; eh n; CC
+   471.370582 122 not; n aa t; n aw tq; RB
+   471.656910 122 knowing; n ow ih ng; n ow ih ng; VBG
+   471.783141 122 what; w ah t; w ah tq; WP
+   471.923764 122 to; t uw; t ih; TO
+   472.105500 122 do; d uw; d uw; VB
+   472.216022 122 with; w ih th; w ih; IN
+   472.400702 122 it; ih t; ih tq; PRP
+   472.470167 122 and; ae n d; ae nx; CC
+   472.866621 122 about; ah b aw t; ah b aw dx; IN
+   473.030125 122 it; ih t; ih tq; PRP
+   473.965368 122 <SIL>; S; S; null
+   474.287275 122 so; s ow; s ow; RB
+   474.687118 122 yeah; y ae; y ah; UH
+   475.051532 122 but; b ah t; b ah t; CC
+   475.513924 122 yknow; y uw n ow; ch ih n ow; PRP_VBP
+   475.740118 122 i; ay; ay; PRP
+   475.962064 122 <VOCNOISE>; U; U; null
+   476.502544 122 <SIL>; S; S; null
+   476.543206 122 <HES-it's>; U; U; null
+   476.916788 122 it's; ih t s; ih t s; PRP_VBZ
+   477.985034 122 <SIL>; S; S; null
+   478.275187 122 i'm; ay m; aa m; PRP_VBP
+   478.480602 122 just; jh ah s t; jh ah s t; RB
+   478.919412 122 lucky; l ah k iy; l ay k iy; JJ
+   479.107484 122 i'm; ay m; ay m; PRP_VBP
+   479.413296 122 so; s ow; s ow; RB
+   479.897863 122 lucky; l ah k iy; l ah k iy; JJ
+   485.478793 122 <IVER>; S; S; null
+   485.910839 122 right; r ay t; r ay tq; RB
+   492.289778 122 <IVER>; S; S; null
+   492.374375 122 oh; ow; ow; NN
+   492.504948 122 i'm; ay m; ah m; PRP_VBP
+   492.683699 122 <CUTOFF-sh=sure>; U; U; null
+   492.824375 122 <SIL>; S; S; null
+   493.040338 122 i'm; ay m; ay m; PRP_VBP
+   493.297028 122 sure; sh uw r; sh uh r; RB
+   493.374116 122 of; ah v; ah; IN
+   493.463911 122 the; dh iy; dx ah; DT
+   493.812079 122 fact; f ae k t; f ae k; NN
+   493.912040 122 that; dh ae t; dh eh tq; IN
+   494.124375 122 my; m ay; m ay; PRP$
+   494.722762 122 parents; p eh r ah n t s; p eh r eh n s; NNS
+   495.040433 122 um; ah m; ah m; UH
+   496.840597 122 <VOCNOISE>; U; U; null
+   496.983000 122 my; m ay; m ay; PRP$
+   497.273000 122 mother; m ah dh er; m ah dx ah r; NN
+   497.659780 122 tried; t r ay d; t r ay dx; VBD
+   497.967242 122 <CUTOFF-real=really>; U; U; null
+   498.405259 122 tries; t r ay z; t r ay s; NNS
+   498.605181 122 really; r iy l iy; r ih l iy; RB
+   498.835599 122 hard; hh aa r d; hh aa r d; RB
+   498.953000 122 but; b ah t; b ah tq; CC
+   499.135493 122 my; m ay; m ay; PRP$
+   499.370994 122 <VOCNOISE>; U; U; null
+   499.481120 122 <SIL>; S; S; null
+   499.566679 122 my; m ay; m ay; PRP$
+   499.806875 122 father; f aa dh er; f aa dh er; NN
+   499.946875 122 was; w ah z; w ih s; VBD
+   500.066875 122 an; ae n; ae n; DT
+   500.732343 122 alcoholic; ae l k ah hh aa l ih k; ae k ah hh ao l ih k; JJ
+   500.846875 122 he; hh iy; hh iy; PRP
+   500.983092 122 was; w ah z; w ah s; VBD
+   501.065263 122 a; ey; ey; DT
+   501.508321 122 working; w er k ih ng; w ah r k iy ng; VBG
+   502.046255 122 alcoholic; ae l k ah hh aa l ih k; ae k ah hh ao l ih k; JJ
+   502.206875 122 so; s ow; s ah; RB
+   502.346875 122 that; dh ae t; dh ih t; IN
+   502.516875 122 he; hh iy; hh iy; PRP
+   503.200897 122 insisted; ih n s ih s t ah d; ih n s ih s t ih t; VBD
+   503.476875 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   503.626875 122 he; hh iy; hh iy; PRP
+   503.765967 122 <CUTOFF-c=could>; U; U; null
+   504.048878 122 <SIL>; S; S; null
+   504.179298 122 he; hh iy; hh iy; PRP
+   504.347030 122 could; k uh d; k ih d; MD
+   504.580657 122 <ERROR-t=drink>; U; U; null
+   504.985562 122 drink; d r ih ng k; d r ih n k; NN
+   505.114583 122 on; aa n; aa n; IN
+   505.211155 122 the; dh iy; n ah; DT
+   505.746548 122 weekends; w iy k eh n d z; w iy k eh n z; NNS
+   505.845662 122 and; ae n d; eh n; CC
+   506.085562 122 never; n eh v er; n eh v er; RB
+   506.336994 122 miss; m ih s; m ih s; VB
+   506.428496 122 <SIL>; S; S; null
+   506.685562 122 work; w er k; w ah r k; NN
+   507.207492 122 etcetera; eh t s eh t eh r ah; eh tq s eh dx eh r ah; NN
+   507.590587 122 <VOCNOISE>; U; U; null
+   507.686022 122 <SIL>; S; S; null
+   507.825750 122 yeah; y ae; y eh; UH
+   507.972722 122 there; dh eh r; dh eh r; EX
+   508.164911 122 was; w ah z; w ah s; VBD
+   508.325750 122 no; n ow; n ow; DT
+   508.861633 122 problem; p r aa b l ah m; p r aa b l ah m; NN
+   509.189251 122 <VOCNOISE>; U; U; null
+   509.259176 122 <SIL>; S; S; null
+   509.747187 122 and; ae n d; ae n d; CC
+   510.005372 122 uh; ah; ah; UH
+   510.448025 122 <VOCNOISE>; U; U; null
+   510.617063 122 <SIL>; S; S; null
+   511.075276 122 um; ah m; ah m; UH
+   511.461131 122 <VOCNOISE>; U; U; null
+   511.630761 122 but; b ah t; b ah t; CC
+   511.719563 122 the; dh iy; t ah; DT
+   512.052033 122 biggest; b ih g ah s t; b ih g ih s; JJS
+   512.369563 122 problem; p r aa b l ah m; p r aa ah m; NN
+   512.478897 122 is; ih z; ih s; VBZ
+   512.579563 122 the; dh iy; dh ih; DT
+   512.907628 122 fact; f ae k t; f ae k; NN
+   513.169528 122 that; dh ae t; dh eh tq; IN
+   513.626188 122 <VOCNOISE>; U; U; null
+   513.811892 122 <SIL>; S; S; null
+   514.093442 122 he; hh iy; hh iy; PRP
+   514.183567 122 and; ae n d; eh n; CC
+   514.360651 122 i; ay; ay; PRP
+   514.838778 122 <VOCNOISE>; U; U; null
+   515.132364 122 i; ay; ay; PRP
+   515.543124 122 um; ah m; ah m; UH
+   517.406139 122 <SIL>; S; S; null
+   517.653877 122 i; ay; ay; PRP
+   517.851311 122 i; ay; ay; PRP
+   518.070826 122 <CUTOFF-exp=expected>; U; U; null
+   518.250125 122 i've; ay v; ay v; PRP_VBP
+   518.561813 122 always; aa l w ey z; ao l w ey s; RB
+   519.089739 122 expected; eh k s p eh k t ah d; eh k s p eh k t ih; VBD
+   519.230125 122 to; t uw; t ah; TO
+   519.610125 122 have; hh ae v; hh ae v; VB
+   519.842996 122 some; s ah m; s ah m; DT
+   520.060125 122 sort; s ow r t; s ao r dx; NN
+   520.180125 122 of; ah v; ah v; IN
+   520.210125 122 a; ey; eh; DT
+   520.800125 122 respect; r ih s p eh k t; r ih s p eh k t; NN
+   521.100125 122 from; f r ah m; f r ah m; IN
+   521.441921 122 them; dh eh m; dh eh m; PRP
+   521.890078 122 <SIL>; S; S; null
+   522.089909 122 and; ae n d; eh n; CC
+   522.816270 122 because; b ih k ah z; b iy k ao s; IN
+   523.176930 122 <VOCNOISE>; U; U; null
+   523.357147 122 they; dh ey; dh eh; PRP
+   523.762467 122 always; aa l w ey z; ao w iy s; RB
+   524.130875 122 wanted; w aa n t ah d; w aa nx ih d; VBD
+   524.250875 122 me; m iy; m iy; PRP
+   524.340438 122 to; t uw; t ih; TO
+   524.563706 122 grow; g r ow; g r ow; VB
+   524.669702 122 up; ah p; ah p; RP
+   524.741869 122 and; ae n d; eh n; CC
+   524.920033 122 be; b iy; b iy; VB
+   524.988791 122 <SIL>; S; S; null
+   525.768669 122 independent; ih n d ih p eh n d ah n t; ih n d ih p eh n d eh tq; JJ
+   525.830875 122 and; ae n d; en; CC
+   526.063170 122 think; th ih ng k; th ih ng k; VB
+   526.193352 122 for; f ow r; f er; IN
+   526.770875 122 myself; m ay s eh l f; m ay s eh f; PRP
+   526.860875 122 and; ae n d; ah n; CC
+   526.960875 122 so; s ow; ah; RB
+   527.080875 122 i'm; ay m; aa m; PRP_VBP
+   527.788551 122 exactly; eh g z ae k t l iy; iy g z ae k l iy; RB
+   527.977324 122 what; w ah t; w ah t; WP
+   528.114530 122 they; dh ey; dh ey; PRP
+   528.512881 122 always; aa l w ey z; aw w iy s; RB
+   528.828193 122 said; s eh d; s eh d; VBD
+   528.969092 122 they; dh ey; dh ey; PRP
+   529.378869 122 wanted; w aa n t ah d; w aa nx ih d; VBD
+   529.614727 122 <VOCNOISE>; U; U; null
+   529.740404 122 <SIL>; S; S; null
+   530.012780 122 it's; ih t s; ih t s; PRP_VBZ
+   530.259398 122 just; jh ah s t; jh ah s; RB
+   530.416598 122 that; dh ae t; dh eh t; IN
+   530.596874 122 they; dh ey; th ey; PRP
+   531.010374 122 can't; k ae n t; k ae t; VBP_RB
+   531.339847 122 <SIL>; S; S; null
+   531.740438 122 handle; hh ae n d el; hh ae n d el; VB
+   532.024664 122 that; dh ae t; dh ae tq; IN
+   532.160438 122 <SIL>; S; S; null
+   532.340438 122 and; ae n d; eh n; CC
+   532.750438 122 so; s ow; s ow; RB
+   533.478170 122 <VOCNOISE>; U; U; null
+   533.632312 122 <SIL>; S; S; null
+   533.772312 122 when; w eh n; w eh n; WRB
+   533.906747 122 i; ay; ay; PRP
+   534.062312 122 was; w ah z; w ah z; VBD
+   534.163463 122 in; ih n; en; IN
+   534.422312 122 seventh; s eh v ah n th; s eh v eh n th; JJ
+   534.662312 122 grade; g r ey d; g r ey d; NN
+   534.702312 122 and; ae n d; en; CC
+   534.762312 122 i; ay; ay; PRP
+   534.982312 122 got; g aa t; g aa; VBD
+   535.012312 122 a; ey; ah; DT
+   535.262312 122 lot; l aa t; l aa tq; NN
+   535.322312 122 <SIL>; S; S; null
+   535.500392 122 <VOCNOISE>; U; U; null
+   535.582312 122 <SIL>; S; S; null
+   535.760772 122 in; ih n; eh; IN
+   535.832657 122 a; ey; nx ah; DT
+   535.992185 122 lot; l aa t; l aa; NN
+   536.092312 122 of; ah v; ah v; IN
+   536.413728 122 trouble; t r ah b el; t r ah b ah; NN
+   536.942312 122 about; ah b aw t; l ah b aw t; IN
+   537.122312 122 um; ah m; ah m dh; UH
+   537.194989 122 the; dh iy; ah; DT
+   537.832312 122 racial; r ey sh el; hh ow l r ey sh ah l; JJ
+   538.222312 122 thing; th ih ng; th ih ng; NN
+   538.465578 122 <VOCNOISE>; U; U; null
+   538.594237 122 <SIL>; S; S; null
+   539.154953 122 because; b ih k ah z; b iy k ah s; IN
+   539.342312 122 uh; ah; ah; UH
+   539.512312 122 i'm; ay m; ay m; PRP_VBP
+   539.652312 122 from; f r ah m; f r ah m; IN
+   539.742312 122 a; ey; ah; DT
+   540.022312 122 school; s k uw l; s k uw l w; NN
+   540.112312 122 where; w eh r; eh; WRB
+   540.192312 122 i; ay; r ay; PRP
+   540.395255 122 was; w ah z; w ah s; VBD
+   540.918780 122 mostly; m ow s t l iy; m eh s l iy; RB
+   542.130812 122 <SIL>; S; S; null
+   542.470812 122 white; w ay t; w ay t; JJ
+   542.854227 122 students; s t uw d ah n t s; s t uw n s; NNS
+   543.074885 122 were; w er; w er; VBD
+   543.423899 122 <VOCNOISE>; U; U; null
+   543.638791 122 <SIL>; S; S; null
+   543.751283 122 <IVER>; S; S; null
+   543.969812 122 <SIL>; S; S; null
+   544.289812 122 almost; aa l m ow s t; ao l m ow s; RB
+   544.379812 122 the; dh iy; t dh ah; DT
+   544.919812 122 minority; m ay n aa r ah t iy; m ih n ao r ih dx iy; NN
+   544.932454 122 it; ih t; ih; PRP
+   545.072348 122 was; w ah z; w ah z; VBD
+   545.105519 122 a; ey; ah; DT
+   545.432900 122 pretty; p r ih t iy; p r ih dx iy; RB
+   545.693939 122 even; iy v ah n; iy v ih n; RB
+   545.849812 122 it's; ih t s; ih s; PRP_VBZ
+   545.903059 122 a; ey; eh; DT
+   546.239812 122 very; v eh r iy; v eh r iy; RB
+   546.319812 122 it's; ih t s; ih s; PRP_VBZ
+   546.409812 122 a; ey; ah; DT
+   546.649812 122 low; l ow; l ow; JJ
+   547.085674 122 income; ih ng k ah m; ih ng k ah m; NN
+   547.600542 122 neighborhood; n ey b er hh uh d; n ey b er hh uh d; NN
+   547.986029 122 <VOCNOISE>; U; U; null
+   548.160930 122 <SIL>; S; S; null
+   548.694937 122 and; ae n d; en; CC
+   548.914937 122 when; w eh n; w eh n; WRB
+   549.034937 122 i; ay; ay; PRP
+   549.324937 122 in; ih n; w ih s en; IN
+   549.594937 122 seventh; s eh v ah n th; s eh v eh n th; JJ
+   549.944937 122 grade; g r ey d; g r ey dx; NN
+   550.048724 122 i; ay; ay; PRP
+   550.331093 122 remember; r ih m eh m b er; r eh m eh m er; VBP
+   550.544937 122 going; g ow ih ng; g ow ih ng; VBG
+   550.683931 122 home; hh ow m; hh ow m; NN
+   550.756466 122 and; ae n d; eh n; CC
+   550.984937 122 saying; s ey ih ng; s ey ih ng; VBG
+   551.140391 122 was; w ah z; w ih s; VBD
+   551.494937 122 everybody; eh v r iy b ah d iy; eh v r iy b ah dx iy; NN
+   551.589599 122 the; dh iy; dh ih; DT
+   552.034937 122 same; s ey m; s ey m; JJ
+   552.114937 122 and; ae n d; ih n; CC
+   552.309783 122 being; b iy ih ng; b iy ng; VBG
+   552.534937 122 told; t ow l d; t ow l; VBN
+   552.706656 122 well; w eh l; w ah l; RB
+   552.790590 122 of; ah v; ah v; IN
+   553.141356 122 course; k ow r s; k ao r s; NN
+   553.294937 122 they; dh ey; dh ey; PRP
+   553.444937 122 are; aa r; aa r; VBP
+   553.769830 122 <VOCNOISE>; U; U; null
+   553.935690 122 <SIL>; S; S; null
+   554.073688 122 so; s ow; s ah; RB
+   554.103688 122 i; ay; ay; PRP
+   554.195205 122 went; w eh n t; w eh t; VBD
+   554.314888 122 to; t uw; t ah; TO
+   554.613688 122 school; s k uw l; s k uw l; NN
+   554.673688 122 and; ae n d; en; CC
+   554.823688 122 told; t ow l d; t ow l dx; VBD
+   555.233688 122 everybody; eh v r iy b ah d iy; eh v r iy b ah dx iy; NN
+   555.341795 122 i; ay; ay; PRP
+   555.510698 122 was; w ah z; w ah s; VBD
+   555.604482 122 in; ih n; en; IN
+   555.773688 122 love; l ah v; l ah v; NN
+   555.883688 122 with; w ih th; w ih dh; IN
+   556.213688 122 danny; d ae n iy; d ae nx iy; NNP
+   556.743688 122 flowers; f l aw er z; f l aw er s; NNS
+   556.833688 122 who; hh uw; hh uw; WP
+   557.033688 122 happened; hh ae p ah n d; hh ae p ih n d d; VBD
+   557.061938 122 to; t uw; ah; TO
+   557.193688 122 be; b iy; b iy; VB
+   557.623688 122 black; b l ae k; b l ae k; JJ
+   558.037550 122 <VOCNOISE>; U; U; null
+   558.350750 122 <SIL>; S; S; null
+   558.560750 122 and; ae n d; ae n; CC
+   558.700750 122 i; ay; ay; PRP
+   558.854623 122 got; g aa t; g aa tq; VBD
+   559.230255 122 called; k aa l d; k ao l ih d; VBN
+   559.377402 122 into; ih n t uw; ih n t ih; IN
+   559.551489 122 the; dh iy; dh iy; DT
+   560.080750 122 office; aa f ih s; ao f ih; NN
+   560.174780 122 and; ae n d; s eh n; CC
+   560.260750 122 they; dh ey; dh ey; PRP
+   560.530750 122 called; k aa l d; k ao l d; VBD
+   560.560750 122 in; ih n; en; IN
+   560.630750 122 a; ey; ih; DT
+   561.112048 122 social; s ow sh el; s ow sh ah l; JJ
+   561.446236 122 worker; w er k er; w er k eh r; NN
+   561.554007 122 and; ae n d; eh n; CC
+   561.694414 122 they; dh ey; dh ey; PRP
+   562.050750 122 <SIL>; S; S; null
+   562.190488 122 i; ay; ay; PRP
+   562.376253 122 was; w ah z; w ah s; VBD
+   562.900750 122 punished; p ah n ih sh t; p ah n ih sh t; VBN
+   563.009395 122 i; ay; eh; PRP
+   563.199541 122 wasn't; w ah z ah n t; w ah s ih n; NN
+   563.556523 122 allowed; ah l aw d; ah l aw d; VBN
+   563.673098 122 to; t uw; t ih; TO
+   563.827818 122 <SIL>; S; S; null
+   564.059491 122 uh; ah; aa; UH
+   564.156625 122 i; ay; ay; PRP
+   564.352765 122 was; w ah z; w ah s; VBD
+   564.793937 122 grounded; g r aw n d ah d; g r aw n d eh d; VBN
+   564.889642 122 for; f ow r; f ah; IN
+   564.987470 122 the; dh iy; th iy; DT
+   565.500010 122 year; y ih r; y iy r; NN
+   566.167086 122 <VOCNOISE>; U; U; null
+   566.528187 122 and; ae n d; ae n; CC
+   566.648187 122 they; dh ey; dh ey; PRP
+   566.879185 122 never; n eh v er; n eh v er; RB
+   567.158192 122 called; k aa l d; k ao l d; VBD
+   567.398404 122 this; dh ih s; th ih s; DT
+   567.638187 122 kid; k ih d; k ih dx; NN
+   567.818187 122 in; ih n; ih n; IN
+   567.978501 122 i; ay; ay; PRP
+   568.128187 122 <VOCNOISE>; U; U; null
+   568.278187 122 i; ay; ay; PRP
+   568.678187 122 then; dh eh n; dh eh n; RB
+   568.808187 122 i; ay; ay; PRP
+   569.084887 122 thought; th aa t; th ao t; NN
+   569.307096 122 this; dh ih s; dh ih s; DT
+   569.472895 122 whole; hh ow l; hh ow l; JJ
+   569.676671 122 thing; th ih ng; th ih ng; NN
+   569.799793 122 is; ih z; ih z; VBZ
+   569.919100 122 so; s ow; s ah; RB
+   570.253583 122 screwed; s k r uw d; s k r uw d; VBN
+   570.397353 122 up; ah p; ah p; RP
+   570.971872 122 <VOCNOISE>; U; U; null
+   571.236375 122 yknow; y uw n ow; y ih nx ow; PRP_VBP
+   571.386375 122 <CUTOFF-wha=what's>; U; U; null
+   571.565998 122 <VOCNOISE>; U; U; null
+   571.636375 122 <SIL>; S; S; null
+   571.766375 122 what's; w ah t s; w ah s; NNS
+   571.889077 122 wrong; r aa ng; w r ao; JJ
+   571.975932 122 with; w ih th; w ih th; IN
+   572.127690 122 these; dh iy z; dh iy s; DT
+   572.433112 122 people; p iy p el; p iy p el; NNS
+   572.817477 122 <VOCNOISE>; U; U; null
+   572.963569 122 they; dh ey; dh ey; PRP
+   573.137755 122 kept; k eh p t; k eh p; VBD
+   573.539500 122 saying; s ey ih ng; s ey ih ng; VBG
+   573.669500 122 that; dh ae t; dh eh t; IN
+   573.839107 122 they; dh ey; dh ey; PRP
+   574.122962 122 wanted; w aa n t ah d; w aa nx ih d; VBD
+   574.249500 122 to; t uw; t ih; TO
+   574.768538 122 save; s ey v; s ey v; VB
+   575.081773 122 this; dh ih s; dh ih s; DT
+   575.388143 122 <ERROR-nithe=nice>; U; U; null
+   575.620969 122 white; w ay t; hh w ay t; JJ
+   575.847006 122 girl; g er l; g ey l; NN
+   576.199500 122 because; b ih k ah z; b ih k ah z; IN
+   576.379500 122 i; ay; ay; PRP
+   576.647951 122 had; hh ae d; hh ae d; VBD
+   576.799500 122 so; s ow; s ah; RB
+   576.979500 122 much; m ah ch; m ah ch; JJ
+   577.609500 122 potential; p ow t eh n sh el; p ah t eh n ch ih l; NN
+   577.999500 122 and; ae n d; ih n; CC
+   578.109500 122 uh; ah; ah; UH
+   578.259500 122 they; dh ey; dh ey; PRP
+   578.449470 122 weren't; w er n t; w ah r n; VBP_RB
+   578.569500 122 going; g ow ih ng; g ah n; VBG
+   578.629500 122 to; t uw; ah; TO
+   578.790684 122 let; l eh t; l eh tq; VB
+   578.952941 122 me; m iy; m iy; PRP
+   579.169500 122 throw; th r ow; th r ow; VB
+   579.339500 122 my; m ay; m ay; PRP$
+   579.619500 122 life; l ay f; l ay f; NN
+   579.829500 122 away; ah w ey; ah w ey; RB
+   580.069166 122 like; l ay k; l ay k; IN
+   580.225696 122 this; dh ih s; dh ih s; DT
+   580.375563 122 so; s ow; s ow; RB
+   580.500577 122 i; ay; ay; PRP
+   580.742054 122 was; w ah z; w ah z; VBD
+   580.905563 122 <SIL>; S; S; null
+   581.335853 122 yknow; y uw n ow; y ih n ow; PRP_VBP
+   581.617757 122 it's; ih t s; ih t s; PRP_VBZ
+   582.216446 122 bizarre; b ih z aa r; b ih z aa r; JJ
+   582.684389 122 <VOCNOISE>; U; U; null
+   582.985750 122 and; ae n d; ae n; CC
+   583.492768 122 so; s ow; s ow; RB
+   583.675069 122 i; ay; ay; PRP
+   583.971901 122 was; w ah z; w ah s; VBD
+   584.515934 122 always; aa l w ey z; ao w ey s; RB
+   584.805750 122 from; f r ah m; f r ah m; IN
+   585.061400 122 that; dh ae t; dh ae t; DT
+   585.265750 122 time; t ay m; t ay m; NN
+   585.445750 122 on; aa n; aa n; IN
+   585.555750 122 i; ay; ay; PRP
+   586.054504 122 decided; d ih s ay d ah d; d ih s ay dx ih d; VBD
+   586.312206 122 these; dh iy z; dh ey z; DT
+   586.697324 122 these; dh iy z; dh iy s; DT
+   586.975750 122 people; p iy p el; p iy p el; NNS
+   587.115750 122 are; aa r; aa r; VBP
+   587.265750 122 all; aa l; aa l; DT
+   587.908995 122 crazy; k r ey z iy; k r ey s iy; JJ
+   588.356492 122 <VOCNOISE>; U; U; null
+   588.527474 122 i'm; ay m; ay m; PRP_VBP
+   588.802834 122 never; n eh v er; n eh v er; RB
+   589.116846 122 gonna; g ah n ah; g ao n ah; VBG_TO
+   589.243200 122 i'm; ay m; ay m; PRP_VBP
+   589.505306 122 never; n eh v er; n eh v er; RB
+   589.664625 122 gonna; g ah n ah; g ah n ah; VBG_TO
+   589.854625 122 be; b iy; b iy; VB
+   590.074625 122 like; l ay k; l ay k; IN
+   590.338061 122 that; dh ae t; dh ae tq; DT
+   590.667823 122 <VOCNOISE>; U; U; null
+   590.790875 122 <SIL>; S; S; null
+   590.970875 122 and; ae n d; eh n; CC
+   591.250514 122 so; s ow; s ow; RB
+   591.370875 122 i; ay; ay; PRP
+   591.630875 122 have; hh ae v; hh ae v; VBP
+   591.713897 122 a; ey; ah; DT
+   591.900967 122 whole; hh ow l; hh ow l; JJ
+   592.050875 122 lot; l aa t; l aa dx; NN
+   592.105560 122 of; ah v; ah; IN
+   592.510723 122 different; d ih f ah r ah n t; d ih f er n t; JJ
+   593.070875 122 values; v ae l y uw z; v ae l y uw s; NNS
+   593.280875 122 from; f r ah m; f r ah m; IN
+   593.460875 122 my; m ay; m ay; PRP$
+   593.524824 122 <SIL>; S; S; null
+   594.270875 122 family; f ae m ah l iy; f ae m l iy; NN
+   594.320355 122 <SIL>; S; S; null
+   594.693066 122 <VOCNOISE>; U; U; null
+   594.808555 122 <SIL>; S; S; null
+   595.166437 122 and; ae n d; ae n; CC
+   595.236437 122 <SIL>; S; S; null
+   595.431297 122 it's; ih t s; ih t s; PRP_VBZ
+   595.456437 122 <SIL>; S; S; null
+   595.586437 122 real; r ih l; r ih l; JJ
+   595.783338 122 hard; hh aa r d; hh aa r d; JJ
+   595.908372 122 for; f ow r; f er; IN
+   596.088763 122 them; dh eh m; dh eh m; PRP
+   596.507766 122 because; b ih k ah z; b iy k ah s; IN
+   596.636437 122 all; aa l; ao l; DT
+   596.896437 122 my; m ay; m ay; PRP$
+   597.166437 122 other; ah dh er; ah dh eh r; JJ
+   597.666437 122 siblings; s ih b l ih ng z; s ih b l ih ng; NNS
+   597.829675 122 who; hh uw; s hh uw; WP
+   597.906437 122 are; aa r; ah r; VBP
+   598.396437 122 younger; y ah ng g er; y ah ng g er; JJR
+   598.807029 122 <VOCNOISE>; U; U; null
+   599.077500 122 <SIL>; S; S; null
+   599.287500 122 are; aa r; aa r; VBP
+   599.807500 122 willing; w ih l ih ng; w ih l ih ng; JJ
+   600.267500 122 to; t uw; t uw; TO
+   600.441104 122 {E_TRANS}; E; E; null
