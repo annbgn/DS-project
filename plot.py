@@ -11,18 +11,12 @@ def plot_feature_heatmap(df):
     '-'  -> white
     other -> blue
     """
-
-    # Convert values to numeric categories
-    # 0 = '-'
-    # 1 = 'other'
-    # 2 = '+'
     data = df.map(
         lambda x: 2 if x == '+'
         else 0 if x == '-'
         else 1
     ).values
 
-    # White, blue, black
     cmap = ListedColormap([
         "white",  # -
         "blue",   # other

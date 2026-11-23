@@ -78,5 +78,27 @@ def sd_to_textgrid(sd_file, tg_file):
         f.write("\n".join(lines) + "\n")
 
 
-# Example
-sd_to_textgrid("./s01/s0101a/s0101a.words", "./s01/s0101a/s0101a_words.TextGrid")
+def main():
+    # corpus directory relative to the script location
+    root = Path(__file__).resolve().parent / "corpus"
+
+    # Find all .words files recursively
+    words_files = list(root.rglob("*.words"))
+
+    print(f"Found {len(words_files)} .words files.")
+
+    for sd_file in words_files:
+        # Same directory and filename, with .TextGrid extension
+        tg_file = sd_file.with_name(sd_file.stem + "_words.TextGrid")
+
+        try:
+            sd_to_textgrid(sd_file, tg_file)
+            print(f"Created: {tg_file}")
+        except Exception as e:
+            print(f"Error processing {sd_file}: {e}")
+
+    print("Done!")
+
+
+if __name__ == "__main__":
+    main()

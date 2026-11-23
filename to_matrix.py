@@ -29,10 +29,12 @@ feature_names = [
     "feature_1",
     "feature_2",
     "feature_3",
+    "intensity",
+    "f0"
 ]
 
 
-def phones_to_dataframe(phone_vectors, n_rows=50):
+def phones_to_dataframe(phone_vectors, intensity:list, f0:list, n_rows=50):
     """
     Convert phone feature vectors into a DataFrame.
 
@@ -65,8 +67,13 @@ def phones_to_dataframe(phone_vectors, n_rows=50):
 
     for vector, n in zip(phone_vectors, rows_per_phone):
         matrix.extend([vector] * n)
-
-
+    matrix = np.stack(matrix, intensity, f0)
     df = pd.DataFrame(matrix, columns=feature_names)
+    df = df.drop(columns=[    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",])
+
+    import pdb; pdb.set_trace()
 
     return df

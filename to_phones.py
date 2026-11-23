@@ -1,6 +1,10 @@
 import panphon
 import csv
 
+# from features_buckeye import intensity
+# from get_intensity_and_f0 import get_intensity_and_f0
+
+
 def load_dictionary(filename):
     ipa_dict = {}
 
@@ -28,10 +32,12 @@ def word_to_ipa(word:str) -> str:
     return ipa
 
 def word_to_vector(word:str):
-    import pdb; pdb.set_trace()
+    # import pdb; pdb.set_trace()
     ft = panphon.FeatureTable()
 
     ipa = word_to_ipa(word)
+
+    # intensity, f0 = get_intensity_and_f0(word)
 
     vectors = ft.word_to_vector_list(ipa)
 
