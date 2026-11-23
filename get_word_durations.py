@@ -1,13 +1,15 @@
+
 from pathlib import Path
 from collections import defaultdict
 import csv
+import argparse
 
 ROOT = Path(__file__).resolve().parent / "corpus"
 
 
-def load_top_words():
+def load_top_words(n):
     """Load selected words from CSV."""
-    csv_file = ROOT / "top_100_words_only.csv"
+    csv_file = ROOT / f"top_{n}_words_only.csv"
 
     with open(csv_file, "r", encoding="utf-8") as f:
         reader = csv.DictReader(f)
@@ -72,9 +74,9 @@ def parse_words_file(file_path, selected_words):
     return results
 
 
-def main():
+def main(n=100):
 
-    selected_words = set(load_top_words())
+    selected_words = set(load_top_words(n))
 
     print(f"Loaded {len(selected_words)} selected words.")
 
@@ -117,4 +119,21 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+
+    parser = argparse.ArgumentParser(
+        description="Extract durations for the N most frequent words."
+    )
+
+    parser.add_argument(
+        "-n",
+        type=int,
+        default=100,
+        help="Number of top words to process (default: 100)"
+    )
+
+    args = parser.parse_args()
+
+    if args.n <= 0:
+        parser.error("n must be a positive integer")
+
+    main(args.n)

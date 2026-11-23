@@ -1,8 +1,6 @@
 from pathlib import Path
-from collections import defaultdict
 import pandas as pd
 import numpy as np
-import csv
 import parselmouth
 import numpy as np
 
@@ -485,28 +483,6 @@ def process_directory(directory):
 
     return occurrence_dataframes
 
-import re
-
-# def save_occurrences(occurrences):
-#     output_dir = ROOT / "mock_scores_tmp"
-#     output_dir.mkdir(parents=True, exist_ok=True)
-#
-#     for i, occurrence in enumerate(occurrences):
-#
-#         word = occurrence["word"]
-#         start = occurrence["start_timestamp"]
-#
-#         # Replace invalid filename characters with underscores
-#         safe_word = re.sub(r'[^\w\-]', '_', word)
-#
-#         filename = f"{safe_word}_{start:.3f}_{i}.csv"
-#
-#         output_file = output_dir / filename
-#
-#         occurrence["dataframe"].to_csv(
-#             output_file,
-#             index=False
-#         )
 
 def save_occurrences(occurrences, directory):
     output_dir = ROOT / "mock_scores_tmp"
@@ -579,6 +555,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-# if __name__ == "__main__":
-#     all_occurrences = main()

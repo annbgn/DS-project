@@ -5,9 +5,9 @@ Writing
 
 ## TLDR
 - get corpora and put it into structure u need
-- run count_words.py
+- run count_words.py -n=10
 - create textgrid files (words_to_textgrid_no_bugs.py)
-- run get_word_durations.py
+- run get_word_durations.py (-n=10)
 - create_mock_scores.py ()
 - make_spectrograms.py (takes a couple of mins and generates 300+ files with batches)
 
@@ -543,5 +543,6 @@ For categorical or discrete features, investigate appropriate evaluation metrics
 - Implement train/test splitting and cross-validation.
 - Investigate how to handle missing F0 values.
 - Compare predicted and actual phonetic/acoustic features.
+- сделать обвязку на башике чтобы по параметру n=100 принимал и делал все скрипты по порядку
 
 **Important:** The linear relationship $ST \approx D$ is a hypothesis to investigate, not an established property of speech. The quality and interpretation of the transformation will depend on reliable alignment, sufficient training data, and appropriate evaluation.
