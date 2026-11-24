@@ -515,20 +515,50 @@ def save_occurrences(occurrences, directory):
             index=False
         )
 
+def save_flattened_occurrences(all_occurrences):
+    """
+    Flatten every word occurrence dataframe into one row
+    and combine all rows into a single matrix.
+
+    Each occurrence has 50 frames and 25 features,
+    resulting in 1250 values per row.
+    """
+
+    output_file = ROOT / "mock_scores.npy"
+
+    flattened_rows = []
+
+    for occurrence in all_occurrences:
+
+        df = occurrence["dataframe"]
+
+        # Flatten the 50x25 dataframe into a 1D array
+        flattened = df.to_numpy().flatten()
+
+        flattened_rows.append(flattened)
+
+    if not flattened_rows:
+        print("No occurrences to save.")
+        return
+
+    # Stack all occurrences into one matrix
+    matrix = np.stack(flattened_rows)
+
+    # Save matrix
+    np.save(output_file, matrix)
+
+
+    print(f"Saved matrix with shape: {matrix.shape}")
+    print(f"Output file: {output_file}")
+
+
 def main():
-
-    output_dir = ROOT / "mock_scores_tmp"
-    output_dir.mkdir(parents=True, exist_ok=True)
-
-    # Optional: remove old CSV files before generating new ones
-    for old_file in output_dir.glob("*.csv"):
-        old_file.unlink()
 
     durations_files = list(ROOT.rglob("words_durations.csv"))
 
     print(f"Found {len(durations_files)} words_durations.csv files.")
 
-    total = 0
+    all_occurrences = []
 
     for durations_file in durations_files:
 
@@ -540,17 +570,17 @@ def main():
             # import pdb;pdb.set_trace()
             occurrences = process_directory(directory)
 
-            save_occurrences(occurrences, directory)
+            all_occurrences.extend(occurrences)
 
-            total += len(occurrences)
-
-            print(f"  Saved {len(occurrences)} occurrences.")
+            print(f"  Processed {len(occurrences)} occurrences.")
 
         except Exception as e:
             print(f"  Error: {e}")
 
-    print(f"\nTotal saved word occurrences: {total}")
-    print(f"Output directory: {output_dir}")
+    print(f"\nTotal word occurrences: {len(all_occurrences)}")
+
+    # Flatten and combine all occurrences into one matrix
+    save_flattened_occurrences(all_occurrences)
 
 
 if __name__ == "__main__":

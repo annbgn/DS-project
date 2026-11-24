@@ -8,8 +8,8 @@ Writing
 - run count_words.py -n=10
 - create textgrid files (words_to_textgrid_no_bugs.py)
 - run get_word_durations.py (-n=10)
-- create_mock_scores.py ()
-- make_spectrograms.py (takes a couple of mins and generates 300+ files with batches)
+- create_mock_scores.py 
+- make_spectrograms.py (-n=10) (takes a couple of mins and generates 300+ files with batches)
 
 ## Step 0 – Download and prepare corpora
 
