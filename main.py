@@ -14,16 +14,17 @@ words = counter.most_common(10)
 # words = Counter(["pin", "spin"])
 
 vectors = []
-matrices  = []
+matrices = []
 for word in words:
-    vec = word_to_vector( word[0])
+    vec = word_to_vector(word[0])
     vectors.append(vec)
     intensity, f0 = get_intensity_and_f0(word[0])
 
     matrix = phones_to_dataframe(vec, intensity, f0, n_rows=50)
     matrices.append(matrix)
 
-import pdb;pdb.set_trace()
+import pdb; pdb.set_trace()
+
 plot_feature_heatmap(matrices[0])
 plot_feature_heatmap(matrices[1])
-print (vectors)
+print(vectors)

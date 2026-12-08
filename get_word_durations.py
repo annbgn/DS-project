@@ -1,4 +1,3 @@
-
 from pathlib import Path
 from collections import defaultdict
 import csv
@@ -30,10 +29,17 @@ def parse_words_file(file_path, selected_words):
             if not line or line.startswith("#"):
                 continue
 
-            if line.startswith((
-                "signal ", "type ", "comment ", "color ",
-                "font ", "separator ", "nfields "
-            )):
+            if line.startswith(
+                (
+                    "signal ",
+                    "type ",
+                    "comment ",
+                    "color ",
+                    "font ",
+                    "separator ",
+                    "nfields ",
+                )
+            ):
                 continue
 
             parts = line.split(None, 2)
@@ -62,12 +68,14 @@ def parse_words_file(file_path, selected_words):
                 # Skip missing phonetic transcriptions
                 if syllables and syllables.lower() != "null":
 
-                    results.append({
-                        "word": word,
-                        "start_timestamp": previous_timestamp,
-                        "end_timestamp": end_timestamp,
-                        "syllables": syllables
-                    })
+                    results.append(
+                        {
+                            "word": word,
+                            "start_timestamp": previous_timestamp,
+                            "end_timestamp": end_timestamp,
+                            "syllables": syllables,
+                        }
+                    )
 
             previous_timestamp = end_timestamp
 
@@ -101,13 +109,7 @@ def main(n=100):
         with open(output_file, "w", newline="", encoding="utf-8") as f:
 
             writer = csv.DictWriter(
-                f,
-                fieldnames=[
-                    "word",
-                    "start_timestamp",
-                    "end_timestamp",
-                    "syllables"
-                ]
+                f, fieldnames=["word", "start_timestamp", "end_timestamp", "syllables"]
             )
 
             writer.writeheader()
@@ -128,7 +130,7 @@ if __name__ == "__main__":
         "-n",
         type=int,
         default=100,
-        help="Number of top words to process (default: 100)"
+        help="Number of top words to process (default: 100)",
     )
 
     args = parser.parse_args()

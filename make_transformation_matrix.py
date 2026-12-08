@@ -1,8 +1,8 @@
-
 from pathlib import Path
 import argparse
 import numpy as np
 import pandas as pd
+
 FEATURE_NAMES = [
     "syl",
     "son",
@@ -25,7 +25,7 @@ FEATURE_NAMES = [
     "round",
     "tense",
     "f0",
-    "intensity"
+    "intensity",
 ]
 
 ROOT = Path(__file__).resolve().parent / "corpus"
@@ -61,9 +61,7 @@ def load_mock_scores(filename):  # todo cache me
     data = np.load(filename, allow_pickle=True)
 
     if "scores" not in data or "ids" not in data:
-        raise ValueError(
-            "Mock scores NPZ must contain 'scores' and 'ids'."
-        )
+        raise ValueError("Mock scores NPZ must contain 'scores' and 'ids'.")
 
     raw = data["scores"]
     ids = data["ids"]
@@ -81,35 +79,21 @@ def load_mock_scores(filename):  # todo cache me
         )
 
     # Reconstruct individual occurrences.
-    raw = raw.reshape(
-        -1,
-        N_FRAMES,
-        N_ORIGINAL_FEATURES
-    )
+    raw = raw.reshape(-1, N_FRAMES, N_ORIGINAL_FEATURES)
 
     # Remove metadata columns.
     features = raw[:, :, 3:]
 
     # Encode categorical PanPhon values.
-    df = pd.DataFrame(
-        features.reshape(-1, N_SCORE_FEATURES)
-    )
+    df = pd.DataFrame(features.reshape(-1, N_SCORE_FEATURES))
 
-    df.replace({
-        "+": 1.0,
-        "-": -1.0,
-        "0": 0.0
-    }, inplace=True)
+    df.replace({"+": 1.0, "-": -1.0, "0": 0.0}, inplace=True)
 
     df = df.apply(pd.to_numeric, errors="coerce")
 
     features = df.to_numpy(dtype=np.float64)
 
-    features = features.reshape(
-        -1,
-        N_FRAMES,
-        N_SCORE_FEATURES
-    )
+    features = features.reshape(-1, N_FRAMES, N_SCORE_FEATURES)
 
     scores_by_id = {}
 
@@ -137,7 +121,7 @@ def load_mock_scores(filename):  # todo cache me
     return scores_by_id
 
 
-def load_spectrograms(directory):   # todo cache me
+def load_spectrograms(directory):  # todo cache me
     """
     Load spectrogram batches.
 
@@ -146,14 +130,10 @@ def load_spectrograms(directory):   # todo cache me
             occurrence_id -> (50, 21)
     """
 
-    batch_files = sorted(
-        Path(directory).glob("batch_*.npz")
-    )
+    batch_files = sorted(Path(directory).glob("batch_*.npz"))
 
     if not batch_files:
-        raise FileNotFoundError(
-            f"No spectrogram batches found in {directory}"
-        )
+        raise FileNotFoundError(f"No spectrogram batches found in {directory}")
 
     spectrograms_by_id = {}
 
@@ -170,9 +150,7 @@ def load_spectrograms(directory):   # todo cache me
             ids = data["ids"]
 
         if specs.ndim != 3:
-            raise ValueError(
-                f"Unexpected spectrogram shape: {specs.shape}"
-            )
+            raise ValueError(f"Unexpected spectrogram shape: {specs.shape}")
 
         if specs.shape[1:] != (N_MEL, N_FRAMES):
             raise ValueError(
@@ -181,9 +159,7 @@ def load_spectrograms(directory):   # todo cache me
             )
 
         if len(ids) != len(specs):
-            raise ValueError(
-                f"ID count mismatch in {batch_file}"
-            )
+            raise ValueError(f"ID count mismatch in {batch_file}")
 
         # (occurrences, 21, 50)
         # ->
@@ -200,9 +176,7 @@ def load_spectrograms(directory):   # todo cache me
                 duplicates += 1
                 continue
 
-            spectrograms_by_id[occurrence_id] = (
-                spec.astype(np.float64)
-            )
+            spectrograms_by_id[occurrence_id] = spec.astype(np.float64)
 
     print("\nSpectrogram loading summary:")
     print(f"Total loaded: {total_loaded}")
@@ -242,9 +216,7 @@ def align_matrices(scores_by_id, spectrograms_by_id):
     print(f"Only in spectrograms: {len(spectrograms_only)}")
 
     if not common_ids:
-        raise ValueError(
-            "No matching occurrence IDs found."
-        )
+        raise ValueError("No matching occurrence IDs found.")
 
     S_occurrences = []
     D_occurrences = []
@@ -259,14 +231,12 @@ def align_matrices(scores_by_id, spectrograms_by_id):
 
         if score.shape != (N_FRAMES, N_SCORE_FEATURES):
             raise ValueError(
-                f"Unexpected score shape for {occurrence_id}: "
-                f"{score.shape}"
+                f"Unexpected score shape for {occurrence_id}: " f"{score.shape}"
             )
 
         if spec.shape != (N_FRAMES, N_MEL):
             raise ValueError(
-                f"Unexpected spectrogram shape for {occurrence_id}: "
-                f"{spec.shape}"
+                f"Unexpected spectrogram shape for {occurrence_id}: " f"{spec.shape}"
             )
 
         S_occurrences.append(spec)
@@ -281,10 +251,7 @@ def align_matrices(scores_by_id, spectrograms_by_id):
     print(f"D (mock scores): {D.shape}")
 
     # Remove invalid frame pairs.
-    valid_rows = (
-        np.isfinite(S).all(axis=1) &
-        np.isfinite(D).all(axis=1)
-    )
+    valid_rows = np.isfinite(S).all(axis=1) & np.isfinite(D).all(axis=1)
 
     removed = len(valid_rows) - valid_rows.sum()
 
@@ -318,9 +285,7 @@ def calculate_transformation(S, D):
         raise ValueError("S and D must be 2D matrices.")
 
     if S.shape[0] != D.shape[0]:
-        raise ValueError(
-            f"Row mismatch: S={S.shape}, D={D.shape}"
-        )
+        raise ValueError(f"Row mismatch: S={S.shape}, D={D.shape}")
 
     if not np.isfinite(S).all() or not np.isfinite(D).all():
         raise ValueError("Matrices contain NaN or infinity.")
@@ -331,9 +296,7 @@ def calculate_transformation(S, D):
 
     condition_number = np.linalg.cond(S)
 
-    print(
-        f"Condition number of S: {condition_number:.6e}"
-    )
+    print(f"Condition number of S: {condition_number:.6e}")
 
     A = S.T @ S
     B = S.T @ D
@@ -354,15 +317,12 @@ def calculate_transformation(S, D):
 
         print("Cholesky failed. Using SVD least squares.")
 
-        T, residuals, rank, singular_values = np.linalg.lstsq(
-            S,
-            D,
-            rcond=None
-        )
+        T, residuals, rank, singular_values = np.linalg.lstsq(S, D, rcond=None)
 
         print(f"Matrix rank: {rank}")
 
     return T
+
 
 def evaluate_transformation(actual, predicted):
 
@@ -381,16 +341,18 @@ def evaluate_transformation(actual, predicted):
 
         r2 = 1 - ss_res / ss_tot if ss_tot > 0 else np.nan
 
-        results.append({
-            "feature": feature_name,
-            "MSE": mse,
-            "RMSE": rmse,
-            "R2": r2,
-            "actual_mean": np.mean(y_true),
-            "actual_std": np.std(y_true),
-            "predicted_mean": np.mean(y_pred),
-            "predicted_std": np.std(y_pred)
-        })
+        results.append(
+            {
+                "feature": feature_name,
+                "MSE": mse,
+                "RMSE": rmse,
+                "R2": r2,
+                "actual_mean": np.mean(y_true),
+                "actual_std": np.std(y_true),
+                "predicted_mean": np.mean(y_pred),
+                "predicted_std": np.std(y_pred),
+            }
+        )
 
     results_df = pd.DataFrame(results)
 
@@ -398,10 +360,7 @@ def evaluate_transformation(actual, predicted):
     print("PER-FEATURE REGRESSION METRICS")
     print("=" * 120)
 
-    print(results_df.to_string(
-        index=False,
-        float_format=lambda x: f"{x:.6f}"
-    ))
+    print(results_df.to_string(index=False, float_format=lambda x: f"{x:.6f}"))
 
     print("\nOVERALL METRICS")
     print("-" * 60)
@@ -411,6 +370,7 @@ def evaluate_transformation(actual, predicted):
     print(f"Mean R2:   {results_df['R2'].mean():.6f}")
 
     return results_df
+
 
 def main():
 
@@ -422,24 +382,18 @@ def main():
     )
 
     parser.add_argument(
-        "--scores",
-        type=Path,
-        default=SCORES_FILE,
-        help="Path to mock_scores.npz."
+        "--scores", type=Path, default=SCORES_FILE, help="Path to mock_scores.npz."
     )
 
     parser.add_argument(
         "--spectrograms",
         type=Path,
         default=SPECTROGRAM_DIR,
-        help="Directory containing spectrogram batches."
+        help="Directory containing spectrogram batches.",
     )
 
     parser.add_argument(
-        "--output",
-        type=Path,
-        default=OUTPUT_FILE,
-        help="Output transformation matrix."
+        "--output", type=Path, default=OUTPUT_FILE, help="Output transformation matrix."
     )
 
     args = parser.parse_args()
@@ -452,18 +406,13 @@ def main():
     scores_by_id = load_mock_scores(args.scores)
 
     print("\nLoading spectrograms...")
-    spectrograms_by_id = load_spectrograms(
-        args.spectrograms
-    )
+    spectrograms_by_id = load_spectrograms(args.spectrograms)
 
     print("\n" + "=" * 60)
     print("ALIGNING DATASETS")
     print("=" * 60)
 
-    S, D = align_matrices(
-        scores_by_id,
-        spectrograms_by_id
-    )
+    S, D = align_matrices(scores_by_id, spectrograms_by_id)
 
     print("\n" + "=" * 60)
     print("SOLVING S @ T = D")
@@ -489,39 +438,27 @@ def main():
     print("TRANSFORMATION MATRIX (T)")
     print("=" * 60)
 
-    np.set_printoptions(
-        precision=6,
-        suppress=True,
-        linewidth=200
-    )
+    np.set_printoptions(precision=6, suppress=True, linewidth=200)
 
     # print(T)
     T_df = pd.DataFrame(
-        T,
-        index=[f"mel_{i + 1}" for i in range(T.shape[0])],
-        columns=FEATURE_NAMES
+        T, index=[f"mel_{i + 1}" for i in range(T.shape[0])], columns=FEATURE_NAMES
     )
 
     print("\n" + "=" * 120)
     print("TRANSFORMATION MATRIX (T)")
     print("=" * 120)
 
-    print(T_df.to_string(
-        float_format=lambda x: f"{x:.6f}"
-    ))
+    print(T_df.to_string(float_format=lambda x: f"{x:.6f}"))
 
     # Save a labelled CSV version as well
-    T_df.to_csv(
-        args.output.with_name("transformation_score_labelled.csv")
-    )
-
+    T_df.to_csv(args.output.with_name("transformation_score_labelled.csv"))
 
     # Save metrics
     metrics_file = args.output.parent / "transformation_metrics.csv"
     metrics.to_csv(metrics_file, index=False)
 
     print(f"\nMetrics saved to: {metrics_file}")
-
 
 
 if __name__ == "__main__":

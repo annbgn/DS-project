@@ -3,7 +3,9 @@ import parselmouth
 import numpy as np
 
 
-def get_intensity_and_f0(word:str , gender_dir = "female"): # for now gender is hardcoded for teseting on 1st user but we can use what jules sent later
+def get_intensity_and_f0(
+    word: str, gender_dir="female"
+):  # for now gender is hardcoded for teseting on 1st user but we can use what jules sent later
 
     if gender_dir == "female":
         pitch_floor = 75
@@ -12,21 +14,24 @@ def get_intensity_and_f0(word:str , gender_dir = "female"): # for now gender is 
         pitch_floor = 50
         pitch_ceiling = 300
 
-
-    textgrid_file = "./s01/s0101a/s0101a_words.TextGrid" # hardcode
+    textgrid_file = "./s01/s0101a/s0101a_words.TextGrid"  # hardcode
 
     file_name = textgrid_file.replace(".TextGrid", "")
-    wav_file = "/Users/anna/projects/uni/julia_work/py_scripts/s01/s0101a/s0101a.wav" # hardcode
-    words_path = "/Users/anna/projects/uni/julia_work/py_scripts/s01/s0101a/s0101a.words"
+    wav_file = "/Users/anna/projects/uni/julia_work/py_scripts/s01/s0101a/s0101a.wav"  # hardcode
+    words_path = (
+        "/Users/anna/projects/uni/julia_work/py_scripts/s01/s0101a/s0101a.words"
+    )
     sound = parselmouth.Sound(wav_file)
 
-    pitch = sound.to_pitch(time_step=0.01, pitch_floor=pitch_floor, pitch_ceiling=pitch_ceiling)
-    intensity = sound.to_intensity(time_step=None, minimum_pitch=100.0, subtract_mean=True)
+    pitch = sound.to_pitch(
+        time_step=0.01, pitch_floor=pitch_floor, pitch_ceiling=pitch_ceiling
+    )
+    intensity = sound.to_intensity(
+        time_step=None, minimum_pitch=100.0, subtract_mean=True
+    )
     # import pdb;pdb.set_trace()
 
-    start_time, end_time = find_word_times(
-        words_path, word
-    )
+    start_time, end_time = find_word_times(words_path, word)
 
     point_num = 50
     time_points = np.linspace(start_time, end_time, point_num)
@@ -41,7 +46,9 @@ def get_intensity_and_f0(word:str , gender_dir = "female"): # for now gender is 
     return pitch_values, intensity_values
 
 
-def find_word_times(annotation_path, target_word): # later mabe adjust it to get all word occurances from all files?
+def find_word_times(
+    annotation_path, target_word
+):  # later mabe adjust it to get all word occurances from all files?
     """
     Returns (start_time, end_time).
     """
@@ -54,7 +61,9 @@ def find_word_times(annotation_path, target_word): # later mabe adjust it to get
             # Skip headers and empty lines
             if not line or line.startswith("#") or line.startswith("comment"):
                 continue
-            if line.startswith(("signal ", "type ", "color ", "font ", "separator ", "nfields ")):
+            if line.startswith(
+                ("signal ", "type ", "color ", "font ", "separator ", "nfields ")
+            ):
                 continue
 
             # Example:
@@ -77,4 +86,3 @@ def find_word_times(annotation_path, target_word): # later mabe adjust it to get
             previous_time = end_time
 
     raise ValueError(f"Word '{target_word}' not found in {annotation_path}")
-

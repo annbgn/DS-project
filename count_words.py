@@ -1,4 +1,3 @@
-
 from pathlib import Path
 from collections import Counter
 import csv
@@ -37,29 +36,16 @@ def main(n=100):
                     word_counter[word] += 1
 
     # Get top n words
-    top_words = sorted(
-        word_counter.items(),
-        key=lambda x: (-x[1], x[0])
-    )[:n]
+    top_words = sorted(word_counter.items(), key=lambda x: (-x[1], x[0]))[:n]
 
     # File 1: words + counts
-    with open(
-        ROOT / f"top_{n}_words.csv",
-        "w",
-        newline="",
-        encoding="utf-8"
-    ) as f:
+    with open(ROOT / f"top_{n}_words.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(["word", "count"])
         writer.writerows(top_words)
 
     # File 2: words only
-    with open(
-        ROOT / f"top_{n}_words_only.csv",
-        "w",
-        newline="",
-        encoding="utf-8"
-    ) as f:
+    with open(ROOT / f"top_{n}_words_only.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(["word"])
         writer.writerows([[word] for word, count in top_words])
@@ -79,7 +65,7 @@ if __name__ == "__main__":
         "-n",
         type=int,
         default=100,
-        help="Number of most frequent words to extract (default: 100)"
+        help="Number of most frequent words to extract (default: 100)",
     )
 
     args = parser.parse_args()

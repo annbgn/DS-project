@@ -11,26 +11,13 @@ def plot_feature_heatmap(df):
     '-'  -> white
     other -> blue
     """
-    data = df.map(
-        lambda x: 2 if x == '+'
-        else 0 if x == '-'
-        else 1
-    ).values
+    data = df.map(lambda x: 2 if x == "+" else 0 if x == "-" else 1).values
 
-    cmap = ListedColormap([
-        "white",  # -
-        "blue",   # other
-        "black"   # +
-    ])
+    cmap = ListedColormap(["white", "blue", "black"])  # -  # other  # +
 
     fig, ax = plt.subplots(figsize=(12, 8))
 
-    ax.imshow(
-        data,
-        aspect="auto",
-        interpolation="nearest",
-        cmap=cmap
-    )
+    ax.imshow(data, aspect="auto", interpolation="nearest", cmap=cmap)
 
     # Feature names on x-axis
     ax.set_xticks(np.arange(len(df.columns)))
