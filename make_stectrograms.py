@@ -14,6 +14,20 @@ N_FRAMES = 50
 N_MEL = 21
 WIN_LENGTH_MS = 10
 BATCH_SIZE = 1000
+import shutil
+
+
+def clear_output_directory(directory):
+    directory = Path(directory)
+    directory.mkdir(parents=True, exist_ok=True)
+
+    for item in directory.iterdir():
+        if item.is_dir():
+            shutil.rmtree(item)
+        else:
+            item.unlink()
+
+    print(f"Cleared output directory: {directory}")
 
 
 def get_occurrence_id(directory, start, end):
@@ -314,6 +328,54 @@ def process_words_file(words_file, selected_words, writer):
     return saved
 
 
+def save_all_batches_to_csv(output_dir):
+
+    output_dir = Path(output_dir)
+    csv_file = output_dir / "spectrograms.csv"
+
+    batch_files = sorted(output_dir.glob("batch_*.npz"))
+
+    if not batch_files:
+        print("No spectrogram batches found.")
+        return
+
+    first_batch = True
+    total_saved = 0
+
+    for batch_file in batch_files:
+
+        print(f"Reading {batch_file.name}...")
+
+        with np.load(batch_file) as data:
+
+            ids = data["ids"]
+            spectrograms = data["spectrograms"]
+
+            # Flatten each (21, 50) spectrogram into 1050 values
+            flattened = spectrograms.reshape(len(ids), -1)
+
+            # Create dataframe
+            df = pd.DataFrame(flattened)
+
+            # Add occurrence IDs
+            df.insert(0, "id", ids)
+
+            # Append to CSV
+            df.to_csv(
+                csv_file,
+                mode="w" if first_batch else "a",
+                header=first_batch,
+                index=False,
+            )
+
+            first_batch = False
+            total_saved += len(ids)
+
+    print(f"\nSaved combined spectrograms: {total_saved}")
+    print(f"Matrix shape: {df.shape}")
+    print(f"Output: {csv_file}")
+
+
 def main(n=100):
 
     selected_words = load_top_words(n)
@@ -325,6 +387,8 @@ def main(n=100):
     print(f"Found {len(words_files)} .words files.")
 
     output_dir = ROOT / "spectograms"
+
+    clear_output_directory(output_dir)
 
     writer = SpectrogramBatchWriter(output_dir, batch_size=BATCH_SIZE)
 
@@ -345,6 +409,7 @@ def main(n=100):
 
     finally:
         writer.close()
+        save_all_batches_to_csv(output_dir)
 
     print("\nFinished!")
     print(f"Total occurrences processed: {total_occurrences}")
