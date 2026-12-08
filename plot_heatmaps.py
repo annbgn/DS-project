@@ -1,5 +1,5 @@
 from pathlib import Path
-
+import shutil
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -15,6 +15,7 @@ N_MEL = 21
 def plot_spectrograms():
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    clear_output_directory(OUTPUT_DIR)
 
     # Read CSV
     df = pd.read_csv(CSV_FILE)
@@ -95,6 +96,19 @@ def plot_spectrograms():
     print("\nFinished!")
     print(f"Total spectrograms plotted: {len(matrix)}")
     print(f"Output directory: {OUTPUT_DIR}")
+
+
+def clear_output_directory(directory):
+    directory = Path(directory)
+    directory.mkdir(parents=True, exist_ok=True)
+
+    for item in directory.iterdir():
+        if item.is_dir():
+            shutil.rmtree(item)
+        else:
+            item.unlink()
+
+    print(f"Cleared output directory: {directory}")
 
 
 if __name__ == "__main__":
