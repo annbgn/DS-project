@@ -540,7 +540,7 @@ def save_flattened_occurrences(all_occurrences):
 
     matrix = np.stack(flattened_rows)
 
-    # Save NPZ
+    # Save original NPZ (unchanged)
     np.savez_compressed(
         output_file, scores=matrix, ids=np.asarray(occurrence_ids, dtype=str)
     )
@@ -548,6 +548,10 @@ def save_flattened_occurrences(all_occurrences):
     # Save CSV
     df = pd.DataFrame(matrix)
     df.insert(0, "id", occurrence_ids)
+
+    # Replace "+" with 1 and "-" with 0 for csv only
+    df = df.replace({"+": 1, "-": 0})
+
     df.to_csv(csv_file, index=False)
 
     print(f"Saved scores: {matrix.shape}")
