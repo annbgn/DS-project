@@ -1,4 +1,3 @@
-
 import pandas as pd
 
 from pathlib import Path
@@ -25,36 +24,25 @@ def get_occurrence_id(directory, start, end):
     start_str = f"{start:.3f}".replace(".", "")
     end_str = f"{end:.3f}".replace(".", "")
 
-    return (
-        f"{gender}_{speaker_id}_{recording_id}_"
-        f"{start_str}_{end_str}"
-    )
+    return f"{gender}_{speaker_id}_{recording_id}_" f"{start_str}_{end_str}"
+
+
 def load_top_words(n=100):
 
     csv_file = ROOT / f"top_{n}_words_only.csv"
 
     if not csv_file.exists():
-        raise FileNotFoundError(
-            f"Top words file not found: {csv_file}"
-        )
+        raise FileNotFoundError(f"Top words file not found: {csv_file}")
 
     with open(csv_file, "r", encoding="utf-8") as f:
         reader = csv.DictReader(f)
 
-        return {
-            row["word"].strip().casefold()
-            for row in reader
-            if row.get("word")
-        }
+        return {row["word"].strip().casefold() for row in reader if row.get("word")}
 
 
 def determine_hop(wav, win, T):
     if len(wav) < win + T - 1:
-        wav = np.pad(
-            wav,
-            (0, win + T - 1 - len(wav)),
-            mode="constant"
-        )
+        wav = np.pad(wav, (0, win + T - 1 - len(wav)), mode="constant")
 
     return max(1, (len(wav) - win) // (T - 1))
 
@@ -65,7 +53,7 @@ def make_vhops(
     win_length_ms=10,
     T=50,
     n_mel=21,
-    strategy: Literal["pad", "truncate"] = "truncate"
+    strategy: Literal["pad", "truncate"] = "truncate",
 ):
     eps = np.finfo(float).eps
 
@@ -74,11 +62,7 @@ def make_vhops(
     min_length = win + (T - 1)
 
     if len(wav) < min_length:
-        wav = np.pad(
-            wav,
-            (0, min_length - len(wav)),
-            mode="constant"
-        )
+        wav = np.pad(wav, (0, min_length - len(wav)), mode="constant")
 
     hop = determine_hop(wav, win, T)
 
@@ -90,7 +74,7 @@ def make_vhops(
         n_mels=n_mel,
         sr=sr,
         center=False,
-        fmax=sr // 2
+        fmax=sr // 2,
     )
 
     melspec = np.log10(melspec + eps)
@@ -99,11 +83,7 @@ def make_vhops(
         melspec = melspec[:, :T]
 
     elif melspec.shape[1] < T:
-        melspec = np.pad(
-            melspec,
-            ((0, 0), (0, T - melspec.shape[1])),
-            mode="constant"
-        )
+        melspec = np.pad(melspec, ((0, 0), (0, T - melspec.shape[1])), mode="constant")
 
     assert melspec.shape == (n_mel, T)
 
@@ -115,12 +95,7 @@ def read_word_occurrences(words_file, selected_words):
     occurrences = []
     previous_timestamp = 0.0
 
-    with open(
-        words_file,
-        "r",
-        encoding="utf-8",
-        errors="replace"
-    ) as f:
+    with open(words_file, "r", encoding="utf-8", errors="replace") as f:
 
         for line in f:
             line = line.strip()
@@ -128,10 +103,17 @@ def read_word_occurrences(words_file, selected_words):
             if not line or line.startswith("#"):
                 continue
 
-            if line.startswith((
-                "signal ", "type ", "comment ", "color ",
-                "font ", "separator ", "nfields "
-            )):
+            if line.startswith(
+                (
+                    "signal ",
+                    "type ",
+                    "comment ",
+                    "color ",
+                    "font ",
+                    "separator ",
+                    "nfields ",
+                )
+            ):
                 continue
 
             parts = line.split(None, 2)
@@ -147,11 +129,13 @@ def read_word_occurrences(words_file, selected_words):
             word = parts[2].split(";", 1)[0].strip()
 
             if word.casefold() in selected_words:
-                occurrences.append({
-                    "word": word,
-                    "start_timestamp": previous_timestamp,
-                    "end_timestamp": end_timestamp
-                })
+                occurrences.append(
+                    {
+                        "word": word,
+                        "start_timestamp": previous_timestamp,
+                        "end_timestamp": end_timestamp,
+                    }
+                )
 
             previous_timestamp = end_timestamp
 
@@ -175,9 +159,7 @@ class SpectrogramBatchWriter:
         self.total_saved = 0
 
         # Avoid overwriting batches from previous runs
-        existing_batches = list(
-            self.output_dir.glob("batch_*.npz")
-        )
+        existing_batches = list(self.output_dir.glob("batch_*.npz"))
 
         if existing_batches:
             indices = [
@@ -203,35 +185,19 @@ class SpectrogramBatchWriter:
         ids = [item["id"] for item in self.buffer]
         words = [item["word"] for item in self.buffer]
 
-        starts = [
-            item["start_timestamp"]
-            for item in self.buffer
-        ]
+        starts = [item["start_timestamp"] for item in self.buffer]
 
-        ends = [
-            item["end_timestamp"]
-            for item in self.buffer
-        ]
+        ends = [item["end_timestamp"] for item in self.buffer]
 
-        spectrograms = np.stack([
-            item["spectrogram"]
-            for item in self.buffer
-        ]).astype(np.float32)
-
-        hops = [
-            item["hop"]
-            for item in self.buffer
-        ]
-
-        wav_files = [
-            item["wav_file"]
-            for item in self.buffer
-        ]
-
-        output_file = (
-            self.output_dir /
-            f"batch_{self.batch_index:05d}.npz"
+        spectrograms = np.stack([item["spectrogram"] for item in self.buffer]).astype(
+            np.float32
         )
+
+        hops = [item["hop"] for item in self.buffer]
+
+        wav_files = [item["wav_file"] for item in self.buffer]
+
+        output_file = self.output_dir / f"batch_{self.batch_index:05d}.npz"
 
         np.savez_compressed(
             output_file,
@@ -241,50 +207,42 @@ class SpectrogramBatchWriter:
             ends=np.asarray(ends, dtype=np.float64),
             spectrograms=spectrograms,
             hops=np.asarray(hops, dtype=np.int32),
-            wav_files=np.asarray(wav_files, dtype=str)
+            wav_files=np.asarray(wav_files, dtype=str),
         )
 
-        print(
-            f"Saved {output_file.name}: "
-            f"{len(self.buffer)} occurrences"
-        )
+        print(f"Saved {output_file.name}: " f"{len(self.buffer)} occurrences")
 
         self.total_saved += len(self.buffer)
         self.batch_index += 1
 
         for i, item in enumerate(self.buffer):
-            self.index_records.append({
-                "occurrence_id": item["id"],
-                "word": item["word"],
-                "batch_file": output_file.name,
-                "index": i,
-                "start_timestamp": item["start_timestamp"],
-                "end_timestamp": item["end_timestamp"],
-                "wav_file": item["wav_file"]
-            })
+            self.index_records.append(
+                {
+                    "occurrence_id": item["id"],
+                    "word": item["word"],
+                    "batch_file": output_file.name,
+                    "index": i,
+                    "start_timestamp": item["start_timestamp"],
+                    "end_timestamp": item["end_timestamp"],
+                    "wav_file": item["wav_file"],
+                }
+            )
         self.buffer.clear()
 
     def save_index(self):
-            index_file = self.output_dir / "spectrogram_index.csv"
+        index_file = self.output_dir / "spectrogram_index.csv"
 
-            new_index = pd.DataFrame(self.index_records)
+        new_index = pd.DataFrame(self.index_records)
 
-            if index_file.exists():
-                old_index = pd.read_csv(index_file)
-                new_index = pd.concat(
-                    [old_index, new_index],
-                    ignore_index=True
-                )
+        if index_file.exists():
+            old_index = pd.read_csv(index_file)
+            new_index = pd.concat([old_index, new_index], ignore_index=True)
 
-            new_index.drop_duplicates(
-                subset=["occurrence_id"],
-                keep="last",
-                inplace=True
-            )
+        new_index.drop_duplicates(subset=["occurrence_id"], keep="last", inplace=True)
 
-            new_index.to_csv(index_file, index=False)
+        new_index.to_csv(index_file, index=False)
 
-            print(f"Saved metadata index: {index_file}")
+        print(f"Saved metadata index: {index_file}")
 
     def close(self):
         self.flush()
@@ -302,18 +260,12 @@ def process_words_file(words_file, selected_words, writer):
         print(f"Missing WAV: {wav_file}")
         return 0
 
-    occurrences = read_word_occurrences(
-        words_file,
-        selected_words
-    )
+    occurrences = read_word_occurrences(words_file, selected_words)
 
     if not occurrences:
         return 0
 
-    wav, sr = librosa.load(
-        str(wav_file),
-        sr=None
-    )
+    wav, sr = librosa.load(str(wav_file), sr=None)
 
     saved = 0
 
@@ -340,28 +292,27 @@ def process_words_file(words_file, selected_words, writer):
             win_length_ms=WIN_LENGTH_MS,
             T=N_FRAMES,
             n_mel=N_MEL,
-            strategy="truncate"
+            strategy="truncate",
         )
 
-        occurrence_id = get_occurrence_id(
-            words_file.parent,
-            start,
-            end
-        )
+        occurrence_id = get_occurrence_id(words_file.parent, start, end)
 
-        writer.add({
-            "id": occurrence_id,
-            "word": word,
-            "start_timestamp": start,
-            "end_timestamp": end,
-            "spectrogram": spec,
-            "hop": hop,
-            "wav_file": str(wav_file)
-        })
+        writer.add(
+            {
+                "id": occurrence_id,
+                "word": word,
+                "start_timestamp": start,
+                "end_timestamp": end,
+                "spectrogram": spec,
+                "hop": hop,
+                "wav_file": str(wav_file),
+            }
+        )
 
         saved += 1
 
     return saved
+
 
 def main(n=100):
 
@@ -375,27 +326,17 @@ def main(n=100):
 
     output_dir = ROOT / "spectograms"
 
-    writer = SpectrogramBatchWriter(
-        output_dir,
-        batch_size=BATCH_SIZE
-    )
+    writer = SpectrogramBatchWriter(output_dir, batch_size=BATCH_SIZE)
 
     total_occurrences = 0
 
     try:
         for i, words_file in enumerate(words_files, 1):
 
-            print(
-                f"[{i}/{len(words_files)}] "
-                f"Processing: {words_file}"
-            )
+            print(f"[{i}/{len(words_files)}] " f"Processing: {words_file}")
 
             try:
-                saved = process_words_file(
-                    words_file,
-                    selected_words,
-                    writer
-                )
+                saved = process_words_file(words_file, selected_words, writer)
 
                 total_occurrences += saved
 
@@ -411,16 +352,14 @@ def main(n=100):
 
 if __name__ == "__main__":
 
-    parser = argparse.ArgumentParser(
-        description="Generate batched mel spectrograms."
-    )
+    parser = argparse.ArgumentParser(description="Generate batched mel spectrograms.")
 
     parser.add_argument(
         "-n",
         "--n",
         type=int,
         default=100,
-        help="Number of top frequent words to process (default: 100)."
+        help="Number of top frequent words to process (default: 100).",
     )
 
     args = parser.parse_args()
