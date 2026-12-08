@@ -3,51 +3,96 @@ from pathlib import Path
 import argparse
 import numpy as np
 import pandas as pd
-
+FEATURE_NAMES = [
+    "syl",
+    "son",
+    "cons",
+    "cont",
+    "delrel",
+    "lat",
+    "nas",
+    "strid",
+    "voi",
+    "sg",
+    "cg",
+    "ant",
+    "cor",
+    "distr",
+    "lab",
+    "hi",
+    "lo",
+    "back",
+    "round",
+    "tense",
+    "f0",
+    "intensity"
+]
 
 ROOT = Path(__file__).resolve().parent / "corpus"
 
-SCORES_FILE = ROOT / "mock_scores.npy"
+SCORES_FILE = ROOT / "mock_scores.npz"
 SPECTROGRAM_DIR = ROOT / "spectograms"
 OUTPUT_FILE = ROOT / "transformation_score.npy"
 
 N_FRAMES = 50
 N_MEL = 21
 N_SCORE_FEATURES = 22
+N_ORIGINAL_FEATURES = 25
 
 
-def load_mock_scores(filename):
+def load_mock_scores(filename):  # todo cache me
     """
-    Load flattened mock scores.
+    Load mock scores and occurrence IDs.
 
-    Original shape:
-        (occurrences, 50 * 25)
+    Expected NPZ contents:
+        scores: (occurrences, 1250)
+        ids:    (occurrences,)
 
-    Result:
+    Returns:
         Dictionary:
             occurrence_id -> (50, 22)
 
-    Removes:
+    Removes the first three metadata columns:
         phoneme
         phone_start_timestamp
         phone_end_timestamp
     """
 
-    raw = np.load(filename, allow_pickle=True)
+    data = np.load(filename, allow_pickle=True)
 
-    if raw.ndim != 2 or raw.shape[1] != N_FRAMES * 25:
+    if "scores" not in data or "ids" not in data:
         raise ValueError(
-            f"Unexpected mock-score shape: {raw.shape}"
+            "Mock scores NPZ must contain 'scores' and 'ids'."
         )
 
-    raw = raw.reshape(-1, N_FRAMES, 25)
+    raw = data["scores"]
+    ids = data["ids"]
+
+    if raw.ndim != 2 or raw.shape[1] != N_FRAMES * N_ORIGINAL_FEATURES:
+        raise ValueError(
+            f"Unexpected mock-score shape: {raw.shape}. "
+            f"Expected (*, {N_FRAMES * N_ORIGINAL_FEATURES})."
+        )
+
+    if len(raw) != len(ids):
+        raise ValueError(
+            f"Mock score ID count mismatch: "
+            f"{len(ids)} IDs, {len(raw)} score occurrences."
+        )
+
+    # Reconstruct individual occurrences.
+    raw = raw.reshape(
+        -1,
+        N_FRAMES,
+        N_ORIGINAL_FEATURES
+    )
 
     # Remove metadata columns.
     features = raw[:, :, 3:]
 
-    # Encode categorical PanPhon features.
+    # Encode categorical PanPhon values.
     df = pd.DataFrame(
-        features.reshape(-1, 22)
+        features.reshape(-1, N_SCORE_FEATURES)
     )
 
     df.replace({
@@ -59,28 +104,42 @@ def load_mock_scores(filename):
     df = df.apply(pd.to_numeric, errors="coerce")
 
     features = df.to_numpy(dtype=np.float64)
-    features = features.reshape(-1, N_FRAMES, 22)
 
-    # F0 is column 20 and may contain NaN.
-    # Keep NaN here; handle missing values during alignment.
-    if np.isnan(features[:, :, :20]).any():
-        raise ValueError(
-            "Unexpected missing values in PanPhon features."
-        )
-
-    print(
-        f"Loaded mock scores: "
-        f"{features.shape[0]} occurrences"
+    features = features.reshape(
+        -1,
+        N_FRAMES,
+        N_SCORE_FEATURES
     )
 
-    return features
+    scores_by_id = {}
 
-def load_spectrograms(directory):
+    duplicates = 0
+
+    for occurrence_id, occurrence_features in zip(ids, features):
+
+        occurrence_id = str(occurrence_id).strip()
+
+        if occurrence_id in scores_by_id:
+            duplicates += 1
+            continue
+
+        # PanPhon features are columns 0-19.
+        if not np.isfinite(occurrence_features[:, :20]).all():
+            continue
+
+        scores_by_id[occurrence_id] = occurrence_features
+
+    print("\nMock scores loading summary:")
+    print(f"Total occurrences: {len(raw)}")
+    print(f"Unique valid occurrences: {len(scores_by_id)}")
+    print(f"Duplicate IDs skipped: {duplicates}")
+
+    return scores_by_id
+
+
+def load_spectrograms(directory):   # todo cache me
     """
     Load spectrogram batches.
-
-    Duplicate occurrence IDs are skipped.
-    The first occurrence is retained.
 
     Returns:
         Dictionary:
@@ -117,19 +176,24 @@ def load_spectrograms(directory):
 
         if specs.shape[1:] != (N_MEL, N_FRAMES):
             raise ValueError(
-                f"Unexpected spectrogram shape: {specs.shape}"
+                f"Unexpected spectrogram shape: {specs.shape}. "
+                f"Expected (*, {N_MEL}, {N_FRAMES})."
             )
-
-        specs = np.transpose(specs, (0, 2, 1))
 
         if len(ids) != len(specs):
             raise ValueError(
                 f"ID count mismatch in {batch_file}"
             )
 
+        # (occurrences, 21, 50)
+        # ->
+        # (occurrences, 50, 21)
+        specs = np.transpose(specs, (0, 2, 1))
+
         for occurrence_id, spec in zip(ids, specs):
 
-            occurrence_id = str(occurrence_id)
+            occurrence_id = str(occurrence_id).strip()
+
             total_loaded += 1
 
             if occurrence_id in spectrograms_by_id:
@@ -143,57 +207,98 @@ def load_spectrograms(directory):
     print("\nSpectrogram loading summary:")
     print(f"Total loaded: {total_loaded}")
     print(f"Unique occurrences: {len(spectrograms_by_id)}")
-    print(f"Duplicates skipped: {duplicates}")
+    print(f"Duplicate IDs skipped: {duplicates}")
 
     return spectrograms_by_id
-def align_matrices(S, D):
+
+
+def align_matrices(scores_by_id, spectrograms_by_id):
     """
-    Align matrices by occurrence order.
+    Align datasets using occurrence IDs.
 
-    IMPORTANT:
-    This function assumes that mock-score occurrences
-    and spectrogram occurrences have identical ordering.
+    S = spectrograms
+    D = mock scores
 
-    If mock_scores.npy does not contain occurrence IDs,
-    exact alignment cannot be verified automatically.
+    Each occurrence contributes 50 frame-level rows.
+
+    Returns:
+        S: (N, 21)
+        D: (N, 22)
     """
 
-    if len(S) != len(D):
+    score_ids = set(scores_by_id)
+    spectrogram_ids = set(spectrograms_by_id)
+
+    common_ids = score_ids & spectrogram_ids
+
+    scores_only = score_ids - spectrogram_ids
+    spectrograms_only = spectrogram_ids - score_ids
+
+    print("\nAlignment summary:")
+    print(f"Mock score occurrences: {len(score_ids)}")
+    print(f"Spectrogram occurrences: {len(spectrogram_ids)}")
+    print(f"Matching occurrences: {len(common_ids)}")
+    print(f"Only in mock scores: {len(scores_only)}")
+    print(f"Only in spectrograms: {len(spectrograms_only)}")
+
+    if not common_ids:
         raise ValueError(
-            "Occurrence count mismatch:\n"
-            f"Mock scores: {len(S)}\n"
-            f"Spectrograms: {len(D)}"
+            "No matching occurrence IDs found."
         )
 
-    S_aligned = []
-    D_aligned = []
+    S_occurrences = []
+    D_occurrences = []
 
-    removed = 0
+    # Preserve the insertion order of mock scores.
+    for occurrence_id, score in scores_by_id.items():
 
-    for score, spec in zip(S, D):
-
-        if not np.isfinite(score).all():
-            removed += 1
+        if occurrence_id not in spectrograms_by_id:
             continue
 
-        if not np.isfinite(spec).all():
-            removed += 1
-            continue
+        spec = spectrograms_by_id[occurrence_id]
 
-        S_aligned.append(spec)
-        D_aligned.append(score)
+        if score.shape != (N_FRAMES, N_SCORE_FEATURES):
+            raise ValueError(
+                f"Unexpected score shape for {occurrence_id}: "
+                f"{score.shape}"
+            )
 
-    if not S_aligned:
-        raise ValueError("No valid aligned occurrences.")
+        if spec.shape != (N_FRAMES, N_MEL):
+            raise ValueError(
+                f"Unexpected spectrogram shape for {occurrence_id}: "
+                f"{spec.shape}"
+            )
 
-    S_aligned = np.concatenate(S_aligned, axis=0)
-    D_aligned = np.concatenate(D_aligned, axis=0)
+        S_occurrences.append(spec)
+        D_occurrences.append(score)
 
-    print(f"Removed occurrences: {removed}")
-    print(f"Aligned S: {S_aligned.shape}")
-    print(f"Aligned D: {D_aligned.shape}")
+    # Flatten occurrences vertically into frame-level matrices.
+    S = np.concatenate(S_occurrences, axis=0)
+    D = np.concatenate(D_occurrences, axis=0)
 
-    return S_aligned, D_aligned
+    print("\nMatrices before cleaning:")
+    print(f"S (spectrograms): {S.shape}")
+    print(f"D (mock scores): {D.shape}")
+
+    # Remove invalid frame pairs.
+    valid_rows = (
+        np.isfinite(S).all(axis=1) &
+        np.isfinite(D).all(axis=1)
+    )
+
+    removed = len(valid_rows) - valid_rows.sum()
+
+    S = S[valid_rows]
+    D = D[valid_rows]
+
+    print(f"\nInvalid frame pairs removed: {removed}")
+    print(f"Final S shape: {S.shape}")
+    print(f"Final D shape: {D.shape}")
+
+    if len(S) == 0:
+        raise ValueError("No valid aligned frames remain.")
+
+    return S, D
 
 
 def calculate_transformation(S, D):
@@ -226,7 +331,9 @@ def calculate_transformation(S, D):
 
     condition_number = np.linalg.cond(S)
 
-    print(f"Condition number of S: {condition_number:.6e}")
+    print(
+        f"Condition number of S: {condition_number:.6e}"
+    )
 
     A = S.T @ S
     B = S.T @ D
@@ -257,19 +364,68 @@ def calculate_transformation(S, D):
 
     return T
 
+def evaluate_transformation(actual, predicted):
+
+    results = []
+
+    for i, feature_name in enumerate(FEATURE_NAMES):
+
+        y_true = actual[:, i]
+        y_pred = predicted[:, i]
+
+        mse = np.mean((y_true - y_pred) ** 2)
+        rmse = np.sqrt(mse)
+
+        ss_res = np.sum((y_true - y_pred) ** 2)
+        ss_tot = np.sum((y_true - np.mean(y_true)) ** 2)
+
+        r2 = 1 - ss_res / ss_tot if ss_tot > 0 else np.nan
+
+        results.append({
+            "feature": feature_name,
+            "MSE": mse,
+            "RMSE": rmse,
+            "R2": r2,
+            "actual_mean": np.mean(y_true),
+            "actual_std": np.std(y_true),
+            "predicted_mean": np.mean(y_pred),
+            "predicted_std": np.std(y_pred)
+        })
+
+    results_df = pd.DataFrame(results)
+
+    print("\n" + "=" * 120)
+    print("PER-FEATURE REGRESSION METRICS")
+    print("=" * 120)
+
+    print(results_df.to_string(
+        index=False,
+        float_format=lambda x: f"{x:.6f}"
+    ))
+
+    print("\nOVERALL METRICS")
+    print("-" * 60)
+
+    print(f"Mean MSE:  {results_df['MSE'].mean():.6f}")
+    print(f"Mean RMSE: {results_df['RMSE'].mean():.6f}")
+    print(f"Mean R2:   {results_df['R2'].mean():.6f}")
+
+    return results_df
 
 def main():
 
     parser = argparse.ArgumentParser(
-        description="Calculate transformation from "
-                    "spectrograms to mock scores."
+        description=(
+            "Calculate the linear transformation from "
+            "spectrograms to mock phonetic/acoustic scores."
+        )
     )
 
     parser.add_argument(
         "--scores",
         type=Path,
         default=SCORES_FILE,
-        help="Path to mock_scores.npy"
+        help="Path to mock_scores.npz."
     )
 
     parser.add_argument(
@@ -288,45 +444,84 @@ def main():
 
     args = parser.parse_args()
 
-    print("Loading mock scores...")
-    D = load_mock_scores(args.scores)
+    print("=" * 60)
+    print("LOADING DATA")
+    print("=" * 60)
+
+    print("\nLoading mock scores...")
+    scores_by_id = load_mock_scores(args.scores)
 
     print("\nLoading spectrograms...")
-    spectrograms = load_spectrograms(args.spectrograms)
+    spectrograms_by_id = load_spectrograms(
+        args.spectrograms
+    )
 
-    # IMPORTANT:
-    # The original mock_scores.npy contains no occurrence IDs.
-    # Therefore, this assumes its occurrence order matches
-    # the order of the spectrogram batches.
+    print("\n" + "=" * 60)
+    print("ALIGNING DATASETS")
+    print("=" * 60)
 
-    S = list(spectrograms.values())
+    S, D = align_matrices(
+        scores_by_id,
+        spectrograms_by_id
+    )
 
-    print("\nAligning matrices...")
-
-    S, D = align_matrices(S, D)
-
-    print("\nSolving S @ T = D...")
+    print("\n" + "=" * 60)
+    print("SOLVING S @ T = D")
+    print("=" * 60)
 
     T = calculate_transformation(S, D)
+    # Generate predictions
+    predicted = S @ T
 
-    reconstructed = S @ T
+    print("\n" + "=" * 60)
+    print("RESULTS")
+    print("=" * 60)
 
-    mse = np.mean((reconstructed - D) ** 2)
-
-    print("\nResults:")
     print(f"S shape: {S.shape}")
     print(f"D shape: {D.shape}")
     print(f"T shape: {T.shape}")
-    print(f"Reconstruction MSE: {mse:.8f}")
 
-    args.output.parent.mkdir(
-        parents=True,
-        exist_ok=True
+    # Evaluate individual target features
+    metrics = evaluate_transformation(D, predicted)
+
+    # Print transformation matrix
+    print("\n" + "=" * 60)
+    print("TRANSFORMATION MATRIX (T)")
+    print("=" * 60)
+
+    np.set_printoptions(
+        precision=6,
+        suppress=True,
+        linewidth=200
     )
 
-    np.save(args.output, T)
+    # print(T)
+    T_df = pd.DataFrame(
+        T,
+        index=[f"mel_{i + 1}" for i in range(T.shape[0])],
+        columns=FEATURE_NAMES
+    )
 
-    print(f"\nTransformation saved to: {args.output}")
+    print("\n" + "=" * 120)
+    print("TRANSFORMATION MATRIX (T)")
+    print("=" * 120)
+
+    print(T_df.to_string(
+        float_format=lambda x: f"{x:.6f}"
+    ))
+
+    # Save a labelled CSV version as well
+    T_df.to_csv(
+        args.output.with_name("transformation_score_labelled.csv")
+    )
+
+
+    # Save metrics
+    metrics_file = args.output.parent / "transformation_metrics.csv"
+    metrics.to_csv(metrics_file, index=False)
+
+    print(f"\nMetrics saved to: {metrics_file}")
+
 
 
 if __name__ == "__main__":

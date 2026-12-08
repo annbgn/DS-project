@@ -473,8 +473,17 @@ def process_directory(directory):
             columns=FEATURES_TO_DROP,
             inplace=True
         )
+        relative_path = directory.relative_to(ROOT)
+
+        gender, speaker_id, recording_id = relative_path.parts[:3]
+
+        occurrence_id = (
+            f"{gender}_{speaker_id}_{recording_id}_"
+            f"{word_start:.3f}_{word_end:.3f}"
+        ).replace(".", "")
 
         occurrence_dataframes.append({
+            "id": occurrence_id,
             "word": word,
             "start_timestamp": word_start,
             "end_timestamp": word_end,
@@ -514,43 +523,35 @@ def save_occurrences(occurrences, directory):
             output_file,
             index=False
         )
-
 def save_flattened_occurrences(all_occurrences):
-    """
-    Flatten every word occurrence dataframe into one row
-    and combine all rows into a single matrix.
 
-    Each occurrence has 50 frames and 25 features,
-    resulting in 1250 values per row.
-    """
-
-    output_file = ROOT / "mock_scores.npy"
+    output_file = ROOT / "mock_scores.npz"
 
     flattened_rows = []
+    occurrence_ids = []
 
     for occurrence in all_occurrences:
 
-        df = occurrence["dataframe"]
-
-        # Flatten the 50x25 dataframe into a 1D array
-        flattened = df.to_numpy().flatten()
+        flattened = occurrence["dataframe"].to_numpy().flatten()
 
         flattened_rows.append(flattened)
+        occurrence_ids.append(occurrence["id"])
 
     if not flattened_rows:
         print("No occurrences to save.")
         return
 
-    # Stack all occurrences into one matrix
     matrix = np.stack(flattened_rows)
 
-    # Save matrix
-    np.save(output_file, matrix)
+    np.savez_compressed(
+        output_file,
+        scores=matrix,
+        ids=np.asarray(occurrence_ids, dtype=str)
+    )
 
-
-    print(f"Saved matrix with shape: {matrix.shape}")
-    print(f"Output file: {output_file}")
-
+    print(f"Saved scores: {matrix.shape}")
+    print(f"Saved occurrence IDs: {len(occurrence_ids)}")
+    print(f"Output: {output_file}")
 
 def main():
 
