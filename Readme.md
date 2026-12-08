@@ -149,6 +149,16 @@ For each word occurrence:
 - Return two arrays, each containing exactly 50 values.
 - Add these arrays to the corresponding dataframe.
 
+**Missing F0 value processing:**
+
+- F0 values that cannot be detected may be returned as missing (`None`/`NaN`).
+- By default, missing F0 values are replaced using the closest valid values on their left and right:
+  - If valid values exist on both sides, replace the missing value with their arithmetic mean.
+  - If only one valid neighboring value exists, use that value.
+  - If no valid F0 values exist in the entire array, replace all missing values with `0`.
+- This processing ensures that the resulting F0 array contains no missing values.
+- Original, unprocessed F0 values can optionally be retrieved by disabling missing-value processing (`process_missing_f0=False`).
+
 Gender-specific pitch boundaries:
 
 | Gender | Pitch floor | Pitch ceiling |
